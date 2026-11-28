@@ -3,6 +3,28 @@ import type { Post } from "../components/content/mock";
 /** Published articles only. Mock posts remain on their existing noindex demo URLs. */
 export const publishedPosts: Post[] = [
   {
+    slug: "nykma-guide",
+    title: "לערוך סרטונים כמו שלי, בחינם: מדריך מלא ל־nykma, עורך הווידאו שעובד עם ה־AI שלכם",
+    description: "nykma הוא סט של Skills ודשבורד שבניתי, שנותנים ל־Claude Code ליצור ולערוך סרטונים: פרסומות למוצר, סרטוני טוקינג הד עם כתוביות בעברית, ותלת־ממד עם Blender. מדריך צעד אחר צעד, מההתקנה ועד הפרסום, עם מה שצריך ומה שזה עולה.",
+    date: "2026-11-28",
+    readMinutes: 13,
+    tags: ["AI", "וידאו", "מדריך"],
+    cover: "code",
+    image: "/blog/nykma-guide-cover.webp",
+    body: [],
+  },
+  {
+    slug: "nykma-guide-en",
+    title: "Edit Videos Like Mine, for Free: A Complete Guide to nykma, the Video Editor That Runs on Your Own AI",
+    description: "nykma is a set of Skills and a desk I built that let Claude Code make and edit videos: product ads, talking-head videos with captions in Hebrew or English, and 3D with Blender. A step-by-step guide from install to posting, with what you need and what it costs.",
+    date: "2026-11-28",
+    readMinutes: 13,
+    tags: ["AI", "Video", "English"],
+    cover: "code",
+    image: "/blog/nykma-guide-cover.webp",
+    body: [],
+  },
+  {
     slug: "own-base44",
     title: "Base44 משלכם: מדריך מלא להקמת פלטפורמת אפליקציות על שרת שלכם, עם סוכן AI ובלי לכתוב קוד",
     description: "כל מה ש־Base44 נותן, על שרת שלכם ובפחות משלושים דולר בחודש: שרת, דומיין, Claude Code, אפליקציה עם התחברות ומסד נתונים, מיילים, תשלומים מישראל, אנליטיקס, גיבויים ומודעות בפייסבוק. צעד אחר צעד, עם כל הפרומפטים להעתקה.",
@@ -225,7 +247,7 @@ export const publishedPosts: Post[] = [
 ];
 
 /** English translations are reachable only from their Hebrew article, so they stay out of the index and RSS. */
-const translationSlugs = new Set(["ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en"]);
+const translationSlugs = new Set(["ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en"]);
 export const listedPosts = publishedPosts.filter((post) => !translationSlugs.has(post.slug));
 
 export const blogTags = [...new Set(listedPosts.flatMap((post) => post.tags))];
