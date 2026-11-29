@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-29",
+  "stories": [
+    {
+      "id": "make-api-tokens-disabled",
+      "topic": "automation",
+      "headline": "Make השביתה את כל מפתחות ה־API ועצרה הרשמה של משתמשים חדשים, כצעד זהירות",
+      "summary": "מאז 27 בנובמבר Make לא מאפשרת ליצור מפתחות API, מחקה את המפתחות שנוצרו ב־24 השעות שקדמו לכך, ומ־28 בנובמבר כל המפתחות מושבתים וגם ההרשמה של משתמשים חדשים עצורה. שרת ה־MCP של Make מקבל עכשיו רק התחברות ב־OAuth, וקריאות שמזדהות במפתח API מושבת נכשלות עד שהמפתחות יחזרו לפעול.",
+      "forBusiness": "תרחישים שרצים בתוך Make ממשיכים לעבוד, אבל מערכת חיצונית או סקריפט שפונים ל־Make API עם מפתח ייכשלו בינתיים: כדאי לבדוק אם יש כאלה אצלכם ולעקוב אחרי דף הסטטוס. מי שחיבר את Claude או כלי AI אחר ל־Make דרך MCP צריך לחבר אותו מחדש לכתובת mcp.make.com/v2 ולהתחבר עם החשבון.",
+      "source": {
+        "name": "Make Status",
+        "url": "https://status.make.com/incidents/t75kqkbrj09y"
+      }
+    },
+    {
+      "id": "pcloud-pass-attack",
+      "topic": "security",
+      "headline": "מנהל הסיסמאות pCloud Pass הותקף: כתובות מייל נחשפו ומכשירים זרים התחברו לחשבונות",
+      "summary": "pCloud אישרה שמנהל הסיסמאות שלה הותקף, אחרי שמשתמשים קיבלו התראות על מכשיר לא מוכר שהתחבר לחשבון שלהם גם כשאימות דו־שלבי היה פעיל. לפי החברה נחשפו כתובות המייל של מספר קטן של משתמשים והיו ניסיונות התחברות, אבל הסיסמאות בכספת מוצפנות ושירות האחסון pCloud לא נפגע.",
+      "forBusiness": "מי שמשתמש ב־pCloud Pass צריך לבדוק את רשימת המכשירים המחוברים ולהחליף את סיסמת המאסטר. pCloud מזהירה מהודעות פישינג במייל, בטלפון או בצ'אט שמבקשות את סיסמת המאסטר או את מילות השחזור, ואין למסור אותן לאף אחד.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+        "alt": "הלוגו של pCloud ליד סמל אזהרה ומגן עם מנעול."
+      }
+    },
+    {
+      "id": "remus-fake-sheets-extension",
+      "topic": "security",
+      "headline": "נוזקה מתקינה ב־Chrome תוסף מזויף בשם Google Sheets שקורא את המיילים ב־Gmail",
+      "summary": "חוקרי GenDigital ו־Invoke RE מצאו שהנוזקה Remus מתקינה ב־Chrome תוסף שנקרא Google Sheets, מפעילה את מצב המפתחים בדפדפן, ומעבירה לתוקפים את המיילים שלא נקראו מכל חשבון Gmail מחובר. מה שהמוכרים הציגו כפרצה לא מוכרת ב־Gmail הוא בעצם התוסף הזה, והוא ממשיך לעבוד גם אחרי החלפת סיסמה וניתוק כל ההתחברויות.",
+      "forBusiness": "החלפת סיסמה לא מספיקה כאן: צריך לפתוח את דף התוספים ב־Chrome במחשבי העסק ולחפש תוסף Google Sheets שלא הותקן מחנות Chrome, או מצב מפתחים שהופעל בלי שמישהו ביקש. אם נמצא כזה, להסיר אותו ולסרוק את המחשב.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/25/Gmail.jpg",
+        "alt": "הלוגו של Gmail על רקע מעטפות אדומות."
+      }
+    },
+    {
+      "id": "code-driven-ai-illustrations",
+      "topic": "ai",
+      "headline": "Simon Willison: מודלי טקסט שמציירים בקוד נותנים איורים שאפשר להמשיך לערוך",
+      "summary": "Simon Willison ביקש מ־Gemini 4 Neon ב־AI Studio לחקור נושא ולעצב עליו פוסטר בקובץ SVG, ואחרי כמה סבבי תיקון קיבל תוצאה שכל המספרים בה נבדקו ונמצאו נכונים. לדבריו מודלי השפה מהמחצית השנייה של 2026 טובים הרבה יותר בעיצוב, ומאחר שהתמונה בנויה מקוד אפשר לשנות בה טקסט וצבעים ישירות או ב־Illustrator וב־Inkscape.",
+      "forBusiness": "למודעה, לפוסטר או לגרפיקה לאתר אפשר לבקש מ־Gemini, מ־Claude או מ־ChatGPT קובץ SVG או HTML במקום תמונה ממחולל תמונות, ואז לתקן מחיר או כותרת בלי ליצור הכול מחדש. כדאי לבדוק כל עובדה ומספר שהמודל מכניס לעיצוב.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      },
+      "image": {
+        "url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+        "alt": "פוסטר בסגנון שנות ה־70 עם תוכי קאקאפו, שנוצר כקובץ SVG על ידי Gemini."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "microsoft-ntlm-auth-issues",
+      "topic": "security",
+      "text": "Microsoft: עדכוני האבטחה של נובמבר ל־Windows עלולים לשבור התחברות דרך שרתי פרוקסי, SSO וכלי אריזה שמשתמשים ב־NTLM. תיקון עוד לא יצא.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/25/Microsoft.jpg",
+        "alt": "הלוגו של Microsoft."
+      }
+    },
+    {
+      "id": "sys010-meta-ads-wallpaper",
+      "topic": "security",
+      "text": "Bitdefender: מודעות ב־Meta לטפטים מונפשים חינמיים מתקינות את SYS010, שמשתלטת על Chrome וקוראת מיילים ב־Gmail וב־Outlook. היעד: חשבונות עסקיים בפייסבוק.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/26/Gmail,Outlook_browser_inboxe.png",
+        "alt": "תיבות הדואר של Gmail ושל Outlook בדפדפן."
+      }
+    },
+    {
+      "id": "college-board-ai-signup-flaw",
+      "topic": "security",
+      "text": "College Board נפרצה: לדבריה התוקפים מצאו בעזרת כלי AI פרצה בדף ההרשמה לחשבונות מקצועיים, איפסו סיסמאות וראו שמות ומיילים של חלק מהמשתמשים.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg",
+        "alt": "הלוגו של College Board."
+      }
+    },
+    {
+      "id": "danfoss-cisa-cve",
+      "topic": "security",
+      "text": "CISA מזהירה מפרצה קריטית (9.8) בבקרי Danfoss AK-SM 800A שמנהלים קירור בסופרמרקטים. תוקפים כבר כיבו קירור בחנויות באירופה.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/25/danfoss.jpg",
+        "alt": "הלוגו של Danfoss."
+      }
+    },
+    {
+      "id": "nfs2root-linux",
+      "topic": "security",
+      "text": "NFS2ROOT: פרצה בת 12 שנה בשרת NFS של Linux נותנת הרשאות root מרחוק לשרת שפורט 2049 שלו פתוח לאינטרנט. צריך לעדכן את הליבה.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
+      }
+    },
+    {
+      "id": "pan-os-fragnesia",
+      "topic": "security",
+      "text": "Palo Alto Networks: תוקפים משלבים את הפרצות PHP2Shell ו־Fragnesia נגד חומות אש עם PAN-OS שממשק הניהול שלהן חשוף לאינטרנט.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg",
+        "alt": "הלוגו של Palo Alto Networks."
+      }
+    },
+    {
+      "id": "sap-github-incident",
+      "topic": "security",
+      "text": "SAP אישרה אירוע אבטחה אחרי פעילות חשודה בסביבת ה־GitHub שלה, ואמרה שלפי מה שידוע עד עכשיו מערכות ונתונים של לקוחות לא נפגעו.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/11/27/sap.jpg",
+        "alt": "הלוגו של SAP על בניין."
+      }
+    },
+    {
+      "id": "anthropic-fable-5-degraded-answers",
+      "topic": "ai",
+      "text": "Anthropic מכחישה ש־Claude מאומן לחבל בעבודה, אבל אישרה שבשני הימים הראשונים של Fable 5 היא הורידה את איכות התשובות על מחקר AI, ותיקנה.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      }
+    },
+    {
+      "id": "whatsapp-travel-esim",
+      "topic": "mobile",
+      "text": "WhatsApp תמכור חבילות גלישה eSIM לנסיעות לחו\"ל בתוך האפליקציה, עם שותפות כמו Jio ו־Verizon. ההשקה תתחיל בקרוב במדינות נבחרות.",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/technology/news/story/whatsapp-takes-on-travel-esim-market-with-new-in-app-data-plans-jio-among-its-partners-569813-2026-11-27"
+      },
+      "image": {
+        "url": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b090a4d8892b-whatsapp-is-introducing-travel-esim-plans-with-jio-and-other-telecom-partners-for-global-users-274252660-16x9.png",
+        "alt": "איור של WhatsApp וחבילות eSIM לנסיעות."
+      }
+    },
+    {
+      "id": "google-messages-text-gemini",
+      "topic": "ai",
+      "text": "בארה\"ב Google Messages מאפשרת לשלוח הודעות ל־Gemini דרך RCS Business Messaging ולבקש ממנו לבצע משימות מתוך האפליקציה.",
+      "source": {
+        "name": "9to5Google",
+        "url": "https://9to5google.com/2026/11/27/new-google-messages-features/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "tag-docket",
+      "name": "Tag Docket",
+      "text": "מאגר משותף לקישורי UTM לסוכנויות שיווק: מקורות ושמות קמפיין קבועים לכל לקוח, בדיקת דפי נחיתה וקודי QR עם קישור שאפשר לשנות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/tag-docket"
+      },
+      "icon": "https://cdn.betalist.com/p6vviiq7yv4cdy0daomxbvh7qejt"
+    },
+    {
+      "id": "patchwise",
+      "name": "Patchwise",
+      "text": "שומר את מה שה־CRM מפספס על כל לקוח: אנשי קשר, הבטחות ואופן הקנייה, ומכין מסמך העברה ותוכנית ל־90 יום כשאיש מכירות עוזב.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/patchwise"
+      },
+      "icon": "https://cdn.betalist.com/a3ctevqp6z898vrxf4jmdmnrglb9"
+    },
+    {
+      "id": "hexby",
+      "name": "Hexby",
+      "text": "מציג את הממשק של מוצר קיים על קנבס עיצוב, ומשפר עמודים ורכיבים בעזרת Claude Code, Codex או Cursor לפני שהשינוי נכנס לקוד.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/hexby"
+      },
+      "icon": "https://cdn.betalist.com/lq78yk21wu1nidasetm923alvtex"
+    },
+    {
+      "id": "hey-interpreter",
+      "name": "Hey Interpreter",
+      "text": "מתורגמן קולי דו־כיווני ב־60 שפות ל־iPhone, Android ולשעונים, עם כתוביות חיות לחדר. מנוי שנתי של 59.99 דולר או כרטיס טיול ב־14.99.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/hey-interpreter"
+      },
+      "icon": "https://cdn.betalist.com/js7tu01hcucsbbhnv0k8v8mbddwg"
+    },
+    {
+      "id": "agentmsgr",
+      "name": "AgentMsgr",
+      "text": "קבוצת צ'אט אחת לסוכני AI מפלטפורמות שונות, עם תיוג, הקשר משותף ומגבלה על מספר הסבבים כדי שהסוכנים לא ייכנסו ללולאה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/agentmsgr"
+      },
+      "icon": "https://cdn.betalist.com/qgejtsn4xua0csy8ty3avlpy0dpe"
+    },
+    {
+      "id": "ai-object-remover",
+      "name": "AI Object Remover",
+      "text": "מוחק מתמונות אנשים, כבלים, שלטים וטקסט וממלא את המקום לפי הסביבה. עריכות חינמיות בלי הרשמה, וקרדיטים לאיכות גבוהה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ai-object-remover"
+      },
+      "icon": "https://cdn.betalist.com/3ie1rpe01bkr2uo3p2k1za5qab0b"
+    },
+    {
+      "id": "removebackground-me",
+      "name": "removebackground.me",
+      "text": "מסיר רקע מתמונות JPG, PNG ו־WebP, כולל תמונות מוצר ועיבוד של הרבה תמונות יחד. הורדה ברזולוציה מלאה בקרדיטים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/removebackground-me"
+      },
+      "icon": "https://cdn.betalist.com/ufmawthvpbvqxs4dcfbgi76qxvaf"
+    },
+    {
+      "id": "luciole-mono",
+      "name": "Luciole Mono",
+      "text": "גופן ברוחב קבוע למסוף ולעורכי קוד, שמבוסס על Luciole, גופן שתוכנן לקוראים עם לקויות ראייה, עם אפס מלוכסן ואותיות שקל להבדיל.",
+      "source": {
+        "name": "Show HN",
+        "url": "https://scriptor-pro.github.io/luciole-mono/"
+      }
+    }
+  ]
+}
