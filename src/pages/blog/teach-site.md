@@ -7,6 +7,7 @@ translation: teach-site-en
 layout: ../../layouts/ArticleLayout.astro
 author: תום כהן
 researchedThrough: "2026-11-17"
+design: binder
 tags: ["הוראה", "AI", "three.js"]
 ---
 

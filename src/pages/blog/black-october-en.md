@@ -7,6 +7,7 @@ translation: black-october
 layout: ../../layouts/ArticleLayout.astro
 author: Tom Cohen
 researchedThrough: "2026-11-09"
+accent: yellow
 tags: ["AI", "Security", "Building products"]
 ---
 
