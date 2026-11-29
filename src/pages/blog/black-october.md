@@ -7,6 +7,7 @@ translation: black-october-en
 layout: ../../layouts/ArticleLayout.astro
 author: תום כהן
 researchedThrough: "2026-11-09"
+accent: yellow
 tags: ["AI", "אבטחת מידע", "בניית מוצרים"]
 ---
 

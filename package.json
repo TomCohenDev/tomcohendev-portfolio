@@ -9,6 +9,7 @@
     "sync-assets": "node scripts/sync-case-study-assets.mjs",
     "build": "npm run sync-assets && astro build",
     "lint": "eslint .",
+    "test": "node --test \"src/lib/*.test.mjs\"",
     "preview": "astro preview",
     "deploy": "npm run build && wrangler deploy",
     "hero:strokes": "node scripts/hero-strokes.mjs",

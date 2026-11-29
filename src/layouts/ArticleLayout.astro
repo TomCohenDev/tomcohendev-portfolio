@@ -5,11 +5,21 @@ import { PostCover } from "../components/content/PostCover";
 import { publishedPosts } from "../data/blog";
 import "../components/automation/automation.css";
 import "../components/content/content.css";
+import "../components/content/post-designs.css";
 
+type Step = { n: number; id: string; title: string };
 interface Props {
-  frontmatter: { slug: string; lang: "he" | "en"; translation: string };
+  /** design, accent and steps are filled in by src/lib/rehype-post-design.mjs. */
+  frontmatter: {
+    slug: string;
+    lang: "he" | "en";
+    translation: string;
+    design?: "binder" | "magazine" | "route";
+    accent?: string;
+    steps?: Step[];
+  };
 }
-const { slug, lang, translation } = Astro.props.frontmatter;
+const { slug, lang, translation, design = "magazine", accent = "purple", steps = [] } = Astro.props.frontmatter;
 const post = publishedPosts.find((entry) => entry.slug === slug);
 if (!post) throw new Error(`Missing article metadata: ${slug}`);
 const english = lang === "en";
@@ -30,6 +40,17 @@ const jsonLd = {
   author: { "@type": "Person", name: author, url: "https://tomcohen.dev" },
   mainEntityOfPage: `https://tomcohen.dev${path}`,
 };
+
+// "Main: subtitle" titles get a big line and a subtitle.
+const colon = post.title.indexOf(":");
+const titleMain = colon > 0 ? post.title.slice(0, colon) : "";
+const titleSub = colon > 0 ? post.title.slice(colon + 1).trim() : "";
+// "English" only marks the language of the English posts; it isn't a topic.
+const tags = post.tags.filter((tag) => tag !== "English");
+const route = design === "route" && steps.length > 0;
+const t = english
+  ? { nav: "Article navigation", all: "All articles", other: "לקריאה בעברית", otherChip: "HE", min: "min read", map: "Steps", steps: `${steps.length} steps`, done: `0 of ${steps.length} done`, first: steps[0] ? `Step 1: ${steps[0].title}` : "", chapters: "Sections" }
+  : { nav: "ניווט במאמר", all: "לכל המאמרים", other: "Read in English", otherChip: "EN", min: "דקות קריאה", map: "מפת השלבים", steps: `${steps.length} שלבים`, done: `0 מתוך ${steps.length} הושלמו`, first: steps[0] ? `שלב 1: ${steps[0].title}` : "", chapters: "פרקים" };
 ---
 
 <HebrewLayout lang={lang} title={`${post.title} | ${author}`} description={post.description} path={path} jsonLd={jsonLd} ogType="article" ogImage={post.image} ogImageAlt={post.title}>
@@ -42,39 +63,50 @@ const jsonLd = {
   <div class="automation-page min-h-screen" lang={lang} dir={english ? "ltr" : "rtl"}>
     <div lang="he" dir="rtl"><AutomationHeader onLanding={false} site="home" client:load /></div>
     <main id="main">
-      <article>
-        <header class="a-grid-bg border-b border-[var(--a-line)]">
-          <div class="mx-auto max-w-4xl px-5 pb-12 pt-10 md:px-8 md:pt-14">
-            <nav aria-label={english ? "Article navigation" : "ניווט במאמר"} class="flex flex-wrap justify-between gap-4 text-[15px] text-[var(--a-accent)]">
-              <a href="/blog">{english ? "All articles" : "לכל המאמרים"}</a>
-              <a href={translationPath} lang={english ? "he" : "en"} hreflang={english ? "he" : "en"} class="inline-flex items-center gap-2">
-                <span class="rounded-full border border-[var(--a-accent)] px-2.5 py-0.5 text-[13px] font-semibold leading-none tracking-wide" aria-hidden="true">{english ? "HE" : "EN"}</span>
-                {english ? "לקריאה בעברית" : "Read in English"}
-              </a>
-            </nav>
-            <h1 class="mt-8 text-[clamp(2rem,5vw,3.2rem)] font-medium leading-[1.15] text-[var(--a-ink)]">{post.title}</h1>
-            <p class="mt-5 text-xl leading-relaxed text-[var(--a-muted)]">{post.description}</p>
-            <p class="mt-6 text-[15px] text-[var(--a-muted)]">{author} · <time datetime={post.date}>{date}</time> · {post.readMinutes} {english ? "min read" : "דקות קריאה"}</p>
+      <article class={`pd pd--${design}`} data-design={design} data-slug={slug} data-lang={lang} style={`--accent: var(--pd-${accent})`}>
+        {route && (
+          <div class="pd-routebar" aria-hidden="true">
+            <div class="pd-routebar-in"><div class="pd-wrap"><div class="pd-routebar-label"></div><div class="pd-segs">{steps.map(() => <i />)}</div></div></div>
           </div>
-        </header>
-        <div class="mx-auto max-w-4xl px-5 md:px-8"><PostCover post={post} className="rounded-b-[1.5rem] border border-t-0 border-[var(--a-line)]" /></div>
-        <div class="c-prose c-published mx-auto max-w-4xl px-5 pb-16 pt-12 md:px-8"><slot /></div>
+        )}
+        <div class={design === "magazine" ? "pd-band" : undefined}>
+          <header class="pd-wrap">
+            <nav aria-label={t.nav} class="pd-nav">
+              <a href="/blog">{t.all}</a>
+              <a href={translationPath} lang={english ? "he" : "en"} hreflang={english ? "he" : "en"}><span class="pd-chip" aria-hidden="true">{t.otherChip}</span>{t.other}</a>
+            </nav>
+            {tags.length > 0 && <ul class="pd-tags" aria-label="Tags">{tags.map((tag) => <li>{tag}</li>)}</ul>}
+            <h1 class="pd-title">
+              {titleMain ? (<><span class="pd-title-main">{titleMain}</span><span class="pd-title-sub">{titleSub}</span></>) : <span class="pd-title-only">{post.title}</span>}
+            </h1>
+            <p class="pd-dek">{post.description}</p>
+            <p class="pd-meta">{author} · <time datetime={post.date}>{date}</time> · {post.readMinutes} {t.min}</p>
+            {route && (
+              <nav class="pd-map" aria-label={t.map}>
+                <div class="pd-map-head"><b>{t.steps}</b><span class="pd-map-count">{t.done}</span></div>
+                <ol style={`--n: ${steps.length}`}>
+                  {steps.map((step) => (
+                    <li data-n={step.n}><a href={`#${step.id}`} title={step.title}><span class="dot">{step.n}</span><span class="t">{step.title}</span></a></li>
+                  ))}
+                </ol>
+                <div class="pd-map-now">{t.first}</div>
+              </nav>
+            )}
+            {design !== "magazine" && <div class="pd-cover"><PostCover post={post} /></div>}
+          </header>
+        </div>
+        {design === "magazine" && <div class="pd-cover"><PostCover post={post} /></div>}
+        <div class={design === "binder" ? "pd-layout" : "pd-wrap"}>
+          <div class="pd-body"><slot /></div>
+          {design === "binder" && <nav class="pd-index" aria-label={t.chapters}></nav>}
+        </div>
       </article>
     </main>
     <div lang="he" dir="rtl"><AutomationFooter site="home" /></div>
   </div>
 </HebrewLayout>
 
-<style is:global>
-  .c-published a { color: var(--a-accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
-  .c-published strong { color: var(--a-ink); }
-  .c-published ol { list-style: decimal; padding-inline-start: 1.5rem; }
-  .c-published ol li { padding-inline-start: 0.3rem; }
-  .automation-page .c-prose.c-published ol li::before { content: none; }
-  .c-published .article-table { overflow-x: auto; max-width: 100%; border: 1px solid var(--a-line); border-radius: 0.75rem; }
-  .c-published table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 0.95rem; line-height: 1.65; }
-  .c-published th, .c-published td { padding: 0.8rem; text-align: start; vertical-align: top; border-bottom: 1px solid var(--a-line); }
-  .c-published th { color: var(--a-ink); }
-  .c-published tr:last-child td { border-bottom: 0; }
-  .c-published sup { margin-inline-start: 0.2rem; font-size: 0.75em; }
-</style>
+<script>
+  import { initPostDesign } from "../components/content/post-designs.client";
+  initPostDesign();
+</script>

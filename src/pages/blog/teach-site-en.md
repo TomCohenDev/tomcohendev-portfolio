@@ -7,6 +7,7 @@ translation: teach-site
 layout: ../../layouts/ArticleLayout.astro
 author: Tom Cohen
 researchedThrough: "2026-11-17"
+design: binder
 tags: ["Teaching", "AI", "three.js"]
 ---
 
