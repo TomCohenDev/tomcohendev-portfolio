@@ -1,7 +1,9 @@
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
+import { rehypeHeadingIds } from "@astrojs/markdown-remark";
 import seoIntegration from "./scripts/seo-integration.mjs";
+import rehypePostDesign from "./src/lib/rehype-post-design.mjs";
 
 export default defineConfig({
   site: "https://tomcohen.dev",
@@ -11,6 +13,8 @@ export default defineConfig({
   trailingSlash: "never",
   integrations: [react(), seoIntegration()],
   devToolbar: { enabled: false },
+  // Blog posts: heading ids first, so the post-design plugin can link to them.
+  markdown: { rehypePlugins: [rehypeHeadingIds, rehypePostDesign] },
   server: { port: 8080, host: true },
   vite: {
     // The existing VITE_PUBLIC_* variables keep working.
