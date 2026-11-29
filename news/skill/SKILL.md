@@ -16,12 +16,15 @@ In order of priority:
 1. **Mobile apps** (`mobile`): iOS and Android, Flutter, the App Store and Google Play (rules, fees, reviews), payments in apps, Firebase.
 2. **AI** (`ai`): tools and models a business can use now, prices, availability in Israel and in Hebrew, AI in tools they already use (Google, Microsoft, WhatsApp).
 3. **Automation** (`automation`): n8n, Zapier, Make, Google Workspace, WhatsApp Business and Meta APIs, connections between systems.
-4. **Security** (`security`): threats and fixes that affect small businesses: phishing waves, critical bugs in common software, account protection.
-5. **Business** (`business`): Israeli tech news that changes something for local businesses.
-6. **Research** (`research`): studies and data on how AI and automation change work in businesses: productivity, costs, what works and
+4. **Business** (`business`): Israeli tech news that changes something for local businesses.
+5. **Research** (`research`): studies and data on how AI and automation change work in businesses: productivity, costs, what works and
    what does not. Only published research or data (a paper, a survey, an experiment), not opinion pieces.
 
 Each issue covers at least two of the first three topics when the day has material for them. The lead story (first) is the one most useful to a business owner.
+
+**Security** (`security`) goes in the flashes only, never in a story: threats and fixes that affect small businesses, such as phishing waves,
+critical bugs in common software and account protection. Up to 4 security flashes an issue; choose the ones a small business is most likely to be hit by.
+A security item is never a reason to have fewer stories: fill the stories from the other topics.
 
 Skip:
 
@@ -61,6 +64,7 @@ They run in a carousel on the home page and in a list on /news.
 
 - 6 to 12 a day when the feeds have them; fewer is fine. Never pad.
 - Same choice rules as the stories (the Skip list applies), but the bar is lower: useful to know, even if there is nothing to do yet.
+- Security news lives here, up to 4 a day (see "What to choose"). The rest of the flashes come from the other topics.
 - **text**: one sentence in Hebrew, up to 160 characters, the fact itself with its number or name. No "מה זה אומר לעסק" part.
 - Each flash has its own source, and that source is not a story in the same issue or in an earlier one.
 - Read the source page before writing, as with stories. Same rules for names, numbers and maqaf.
@@ -134,4 +138,4 @@ Tom may add `news/updates/<date>.json` with `{ "title": "...", "text": "...", "h
 - `continues` is optional. `publish.mjs` checks that the earlier story exists and fills in its headline.
 
 `publish.mjs` stops the issue when a field is missing or not Hebrew, a headline is over 110 characters or a summary over 420,
-a source does not answer, a source already appeared, a word from `news/deny.txt` appears, or there are fewer than 3 or more than 6 stories, more than 12 flashes or more than 12 releases.
+a source does not answer, a source already appeared, a word from `news/deny.txt` appears, a story has the topic `security`, or there are fewer than 3 or more than 6 stories, more than 12 flashes, more than 4 security flashes or more than 12 releases.

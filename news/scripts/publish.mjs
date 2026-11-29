@@ -49,6 +49,7 @@ for (const [n, s] of stories.entries()) {
   if (ids.has(s.id)) fail(`${at}: id appears twice`);
   ids.add(s.id);
   if (!TOPICS.includes(s.topic)) fail(`${at}: topic must be one of ${TOPICS.join(", ")}`);
+  if (s.topic === "security") fail(`${at}: security news goes in the flashes only, never in a story`);
   for (const field of ["headline", "summary", "forBusiness"]) if (!hebrew(s[field])) fail(`${at}: ${field} is missing or not in Hebrew`);
   if ((s.headline || "").length > 110) fail(`${at}: headline is longer than 110 characters`);
   if ((s.summary || "").length > 420) fail(`${at}: summary is longer than 420 characters`);
@@ -69,6 +70,8 @@ for (const [n, s] of stories.entries()) {
 
 const flashes = picks.flashes || [];
 if (flashes.length > 12) fail(`${flashes.length} flashes; an issue has up to 12`);
+const securityFlashes = flashes.filter((f) => f.topic === "security").length;
+if (securityFlashes > 4) fail(`${securityFlashes} security flashes; an issue has up to 4`);
 const storyUrls = new Set(stories.map((s) => s.source?.url));
 for (const [n, f] of flashes.entries()) {
   const at = `flash ${n + 1} (${f.id || "no id"})`;
