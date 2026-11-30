@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "id": "google-account-suspension-sms",
+      "topic": "ai",
+      "headline": "גוגל: חסימת חשבון של מפתח שניסה את Antigravity הייתה טעות, ואימות ב־SMS יורחב",
+      "summary": "ב־28 בנובמבר מפתח פרסם שחשבון ה־Google שלו נחסם בזמן שניסה להשתמש ב־Antigravity, ומפתחים רבים חששו ששימוש ב־Gemini יכול להפיל חשבון שלם עם Gmail, Drive ו־Photos. גוגל הודיעה שהחסימה נגרמה ממערכת אוטומטית נגד השתלטות על חשבונות ולא מהשימוש ב־AI, שהפרה של כללי Gemini או Antigravity חוסמת רק את השירות עצמו אחרי אזהרה, ושהיא מרחיבה משמעותית את האימות ב־SMS כדי שמשתמשים יוכלו לשחרר חסימה בעצמם.",
+      "forBusiness": "עסק שכל המייל, הקבצים והכניסות לשירותים אחרים שלו יושבים על חשבון Google אחד תלוי בו לגמרי: כדאי לוודא שמספר טלפון לשחזור מעודכן בחשבון ולשמור גיבוי של המידע החשוב. מי שבודק כלי AI חדשים יכול לעשות זאת בחשבון נפרד מהחשבון העסקי הראשי.",
+      "source": {
+        "name": "Android Authority",
+        "url": "https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/"
+      },
+      "image": {
+        "url": "https://www.androidauthority.com/wp-content/uploads/2026/10/IMG_0027-scaled.jpg",
+        "alt": "מסך הגדרות חשבון Google בטלפון אנדרואיד."
+      }
+    },
+    {
+      "id": "rocket-vibe-coding-shutdown",
+      "topic": "ai",
+      "headline": "פלטפורמת בניית האפליקציות Rocket נסגרת ב־31 בדצמבר, והמשתמשים צריכים להוריד את הקוד",
+      "summary": "Rocket, חברה הודית שמתחרה ב־Lovable וב־Replit בבניית אפליקציות בעזרת AI, הודיעה למשתמשים שתיסגר ב־31 בדצמבר וביקשה מהם להוריד את הקוד והנתונים שלהם עד אז. החברה כבר הפסיקה למכור מנויים חדשים, ולפי TechCrunch הסגירה באה אחרי שהמשקיעים ביטלו סבב גיוס מתוכנן.",
+      "forBusiness": "מי שבנה אתר או אפליקציה ב־Rocket צריך להוריד עכשיו את הקוד והנתונים ולתכנן לאן להעביר אותם לפני סוף דצמבר. לכל כלי כזה כדאי לבדוק מראש שאפשר לייצא ממנו את הקוד ולשמור עותק אצלכם.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      }
+    },
+    {
+      "id": "stripe-black-friday-agents",
+      "topic": "ai",
+      "headline": "נתוני Stripe: בלאק פריידיי היה היום העמוס ביותר עד כה בקניות דרך סוכני AI",
+      "summary": "לפי נתוני Stripe ו־Link שפרסם עובד החברה Ernie Tedeschi, נפח העסקאות של סוכני קנייה ב־AI בבלאק פריידיי היה גבוה ב־36% מהשיא הקודם, ומספר המשתמשים עלה ב־49% לעומת השבוע הקודם. שליש מהקונים השתמשו בסוכן בפעם הראשונה, אבל Stripe לא פרסמה סכומים מוחלטים או את החלק של הסוכנים מכלל המסחר המקוון.",
+      "forBusiness": "הקנייה דרך סוכני AI עדיין קטנה, אבל היא גדלה מהר: חנות מקוונת שרוצה להיות מוכנה צריכה מידע ברור על המוצרים, מחירים ומלאי מעודכנים ותשלום שעובד בלי צעדים מיותרים. בינתיים אין צורך בשינוי גדול.",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "aisi-agent-monitor-study",
+      "topic": "research",
+      "text": "מחקר של מכון בטיחות ה־AI הבריטי: מערכת ניטור לסוכני AI פספסה 0.2% עד 0.5% מהפעולות המזיקות במבחנים רגילים, ועד 23% מול התקפות משופרות.",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+      },
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png",
+        "alt": "איור של מגן כחול שנקרע בפסים צבעוניים."
+      }
+    },
+    {
+      "id": "humanitys-first-exam",
+      "topic": "research",
+      "text": "מבחן חדש של Google DeepMind בודק אמינות: המודלים המובילים פותרים כמעט כל סוג משימה לפחות פעם אחת, אבל אף אחד לא מצליח בלי טעויות בכל ההרצות החוזרות.",
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+      }
+    },
+    {
+      "id": "smart-glasses-restrictions",
+      "topic": "business",
+      "text": "Wired מונה ממשלות, בתי ספר, בתי משפט ועסקים בעולם שמגבילים שימוש במשקפיים חכמים כמו Ray-Ban של Meta, בגלל צילום אנשים בלי הסכמתם.",
+      "source": {
+        "name": "Wired",
+        "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+      },
+      "image": {
+        "url": "https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/191:100/w_1280,c_limit/Security_Here%E2%80%99s%20Everywhere%20That%E2%80%99s%20Banned%20Meta%E2%80%99s%20Smartglasses.jpg",
+        "alt": "איור של משקפיים חכמים עם איקס אדום על העדשות."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "supermailbox",
+      "name": "SuperMailbox",
+      "text": "מאחד חשבונות Gmail, Outlook, iCloud ו־IMAP אחרים לתיבה אחת, עם חיפוש לפי משמעות בכמה שפות וסיכום שרשורים ב־AI.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/supermailbox"
+      },
+      "icon": "https://cdn.betalist.com/iswoiatyd6mntmdjwl3lik6sh6t8"
+    },
+    {
+      "id": "solor-stream",
+      "name": "Solor Stream",
+      "text": "יומן להחלטות עסקיות, כמו העלאת מחירים, שקורא את הכלים של העסק בהרשאת קריאה בלבד ובודק אחר כך אם ההחלטה עבדה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/solor-stream"
+      },
+      "icon": "https://cdn.betalist.com/aei95nbatoxw9t3bdpqgf4t4toi4"
+    },
+    {
+      "id": "vcare-health",
+      "name": "VCare Health",
+      "text": "מזכירה מבוססת AI למרפאות: עונה לשיחות, קובעת תורים במערכת הרשומות ושולחת תזכורות ב־SMS, במייל ובשיחה קולית.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/vcare-health"
+      },
+      "icon": "https://cdn.betalist.com/fg2qiocf77ory07wd0m2bm4y5u7l"
+    },
+    {
+      "id": "creobolt",
+      "name": "Creobolt",
+      "text": "מתחבר לקטלוג המוצרים ב־Shopify, WooCommerce או BigCommerce ומייצר ומנהל מודעות קטלוג בעיצוב של המותג.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/creobolt"
+      },
+      "icon": "https://cdn.betalist.com/7m9hd6womrul8btxh8vhyjh2ra2z"
+    },
+    {
+      "id": "gavel",
+      "name": "Gavel",
+      "text": "בדיקת חוזים ב־AI בתוך Microsoft Word ובאתר, ואוטומציה של מסמכים משפטיים לצוותים משפטיים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/gavel-2"
+      },
+      "icon": "https://cdn.betalist.com/33a4xher8nniwb04w051zq2epcbo"
+    },
+    {
+      "id": "price-watch",
+      "name": "Price Watch",
+      "text": "מעקב אחרי מחירי מתחרים לחנויות מקוונות קטנות: בודק את האתרים שבחרתם כל 24 שעות ושולח מייל כשמחיר משתנה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/price-watch"
+      },
+      "icon": "https://cdn.betalist.com/c3tkgckdzck88cr6vcopzxsr4yhs"
+    },
+    {
+      "id": "valibrio",
+      "name": "Valibrio",
+      "text": "שואלים שאלה ממוקדת על רעיון, עיצוב או מסר, משתפים קישור אחד ואוספים תשובות מסודרות מאנשים לפני שמשקיעים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/valibrio"
+      },
+      "icon": "https://cdn.betalist.com/gv90k08dt7h7uo4pzrlwibpdhd5f"
+    },
+    {
+      "id": "soliton-id",
+      "name": "Soliton ID",
+      "text": "בדיקה בדפדפן שאדם אמיתי נמצא מול המצלמה, תוך שניות ובלי תנועות מיוחדות או הורדת אפליקציה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/soliton-id"
+      },
+      "icon": "https://cdn.betalist.com/ernb2e4z0f5p6ulht1exohqbh5dr"
+    }
+  ]
+}
