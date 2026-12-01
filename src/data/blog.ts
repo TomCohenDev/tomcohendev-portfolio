@@ -3,6 +3,28 @@ import type { Post } from "../components/content/mock";
 /** Published articles only. Mock posts remain on their existing noindex demo URLs. */
 export const publishedPosts: Post[] = [
   {
+    slug: "lead-madbir",
+    title: "מכונת לידים לעסק אמיתי: בניתי אחת למדביר מגוש דן",
+    description: "המשך למדריך מכונת הלידים: מדביר שמטפל גם במסעדות, מערכת שכל בוקר מוצאת מסעדות שנפתחו באזור, כותבת אותן לגוגל שיטס, ומציגה אותן בדשבורד בטלפון.",
+    date: "2026-12-01",
+    readMinutes: 6,
+    tags: ["אוטומציה", "AI", "מדריך"],
+    cover: "code",
+    image: "/blog/lead-madbir-cover.webp",
+    body: [],
+  },
+  {
+    slug: "lead-madbir-en",
+    title: "A Small-Business Lead System with Claude ? From Search to Dashboard",
+    description: "The companion guide to my exterminator demo. Copy the prompts for lead research, a daily task, Google Sheets and a dashboard, and check each stage as you go.",
+    date: "2026-12-01",
+    readMinutes: 6,
+    tags: ["Automation", "AI", "English"],
+    cover: "code",
+    image: "/blog/lead-madbir-cover.webp",
+    body: [],
+  },
+  {
     slug: "nykma-start",
     title: "ביי אדובי, ביי קאפקט: לערוך סרטונים עם nykma בחמישה צעדים",
     description: "המסלול הקצר ל־nykma, עורך הווידאו שעובד עם Claude Code: מה צריך, איך מתקינים, ואיך מקבלים סרטון ערוך מטייק אחד בטלפון. חינם לשימוש אישי.",
@@ -291,7 +313,7 @@ export const publishedPosts: Post[] = [
 ];
 
 /** English translations are reachable only from their Hebrew article, so they stay out of the index and RSS. */
-const translationSlugs = new Set(["nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
+const translationSlugs = new Set(["lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
 export const listedPosts = publishedPosts.filter((post) => !translationSlugs.has(post.slug));
 
 export const blogTags = [...new Set(listedPosts.flatMap((post) => post.tags))];
