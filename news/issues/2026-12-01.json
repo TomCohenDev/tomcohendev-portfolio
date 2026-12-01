@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-01",
+  "stories": [
+    {
+      "id": "google-search-ai-training-control",
+      "topic": "ai",
+      "headline": "גוגל מאפשרת לשמור את היסטוריית החיפוש בלי שתשמש לאימון מודלי AI",
+      "summary": "גוגל מוסיפה הגדרה חדשה בהיסטוריית Search Services: אפשר להשאיר את ההיסטוריה פעילה ובכל זאת לבקש שהפעילות העתידית ב־Search, ב־Maps וב־Shopping לא תשמש לאימון מודלי AI גנרטיביים. ההגדרה תגיע לכל העולם בהדרגה בחודשים הקרובים, ולפי TechCrunch עד עכשיו הדרך היחידה להימנע מהאימון הייתה לכבות את ההיסטוריה כולה.",
+      "forBusiness": "מי שמחפש בחשבון ה־Google של העסק מידע על לקוחות, ספקים או מחירים יכול להחליט אם הפעילות הזו תשמש לאימון. כשההגדרה תופיע בדף Search Services History בחשבון, כדאי להיכנס ולבחור.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+        "alt": "איור של מחשב נייד עם מתגי הפעלה, זכוכית מגדלת וגלגל הגדרות."
+      }
+    },
+    {
+      "id": "aws-quick-docs-sheets-slides",
+      "topic": "ai",
+      "headline": "אמזון משיקה מסמכים, גיליונות ומצגות עם סוכני AI שעורכים בתוך הקובץ",
+      "summary": "AWS מוסיפה ל־AWS Quick את Quick Docs, Quick Sheets ו־Quick Slides, שבהם סוכן AI מעדכן תוכן, משאיר הערות ומציע שינויים במעקב בתוך הקובץ, עם סמן משלו שמראה איפה הוא עובד. Quick Docs ייכנס לתצוגה מקדימה בדצמבר, Sheets ו־Slides בינואר 2027, והמחיר של AWS Quick מתחיל ב־20 דולר למשתמש לחודש.",
+      "forBusiness": "עסק שעובד ב־Google Workspace או ב־Microsoft 365 לא צריך לעשות כלום כרגע. מי שכבר משתמש ב־AWS יכול לעקוב אחרי התצוגה המקדימה ולבדוק אם סוכן שעורך ישירות במסמכים חוסך לו עבודה.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      }
+    },
+    {
+      "id": "make-locked-connections",
+      "topic": "automation",
+      "headline": "Make מאפשרת לנעול חיבור עם מפתח API כך שחברי הצוות לא יוכלו להשתמש בו בתרחישים חדשים",
+      "summary": "ב־Make אפשר עכשיו לנעול חיבור שיצרתם, כך שרק אתם יכולים להוסיף אותו לתרחישים חדשים, לאשר אותו מחדש או לשנות את שמו, וחברי הצוות לא יכולים לערוך מודולים שמשתמשים בו. הם עדיין יכולים להריץ את התרחישים ולראות את התוצאות, הבעלים מקבל התראה ומייל כשמישהו מסיר את החיבור, והאפשרות זמינה בכל התוכניות, כולל החינמית.",
+      "forBusiness": "אם כמה אנשים עובדים על אותם תרחישים ב־Make, כדאי לנעול את החיבורים שמחזיקים מפתחות של מערכות אמיתיות כמו CRM, תשלומים או WhatsApp. עושים את זה ב־Credentials, Connections, בתפריט שליד החיבור.",
+      "source": {
+        "name": "Make",
+        "url": "https://community.make.com/t/feature-spotlight-locked-connections/121003"
+      },
+      "image": {
+        "url": "https://europe1.discourse-cdn.com/flex013/uploads/make/optimized/3X/5/4/54dc58592028f794bf158a639b367090e0179e25_2_819x1024.jpeg",
+        "alt": "חלון יצירת חיבור ל־Slack ב־Make, עם האפשרות Locked בהרשאות הצוות."
+      }
+    },
+    {
+      "id": "granite-docling-v2",
+      "topic": "ai",
+      "headline": "IBM משחררת שני מודלים פתוחים שהופכים עמודי מסמכים לנתונים מסודרים",
+      "summary": "צוות Docling של IBM שחרר את Granite Docling V2 בשני גדלים, 2B ו־500M, שקוראים עמוד שלם ומחזירים אותו כמסמך מובנה עם כותרות, טבלאות, נוסחאות ותמונות בסדר הקריאה, וממנו אפשר להמיר ל־Markdown, ל־HTML או ל־JSON. לפי IBM המודל הקטן מעבד 18.49 עמודים בשנייה על GPU אחד, ושניהם פתוחים ברישיון Apache 2.0.",
+      "forBusiness": "עסק שמקבל הרבה טפסים, דוחות או חשבוניות כ־PDF יכול להשתמש במודל כזה כדי להוציא מהם טבלאות ונתונים לאוטומציה, ולהריץ אותו על שרת משלו. צריך מישהו טכני שיקים את זה, ואפשר לנסות קודם במסמך לדוגמה ב־Playground של Hugging Face.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+        "alt": "כרזת ההשקה של Granite Docling V2 עם איור של ברווזים שמפסלים פסל."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "easydns-aws-keys-breach",
+      "topic": "security",
+      "text": "רשם הדומיינים easyDNS נפרץ: מפתחות AWS שלקוחות שמרו בלוח הבקרה נחשפו וחלקם כבר נוצלו. החברה מבקשת להחליף את המפתחות מיד ולשנות סיסמה ב־easyMail.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+        "alt": "איור לכתבה על הפריצה ל־easyDNS."
+      }
+    },
+    {
+      "id": "godfather-tech-android-banking",
+      "topic": "security",
+      "text": "CloudSEK חשפה את Godfather Tech, נוזקת Android שמתחזה ל־182 בנקים ומעבירה הודעות SMS של הקורבן למודל שפה כדי להעריך כמה כסף יש לו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
+        "alt": "איור לכתבה על נוזקת Android שתוקפת אפליקציות בנקים."
+      }
+    },
+    {
+      "id": "rabbitmq-oauth2-token-flaw",
+      "topic": "security",
+      "text": "פרצה קריטית (9.1) ב־RabbitMQ עם התחברות OAuth2 לממשק הניהול מאפשרת להנפיק אסימוני גישה בלי סיסמה. התיקון בגרסאות 4.4.1 ו־4.3.8.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
+        "alt": "איור לכתבה על הפרצה ב־RabbitMQ."
+      }
+    },
+    {
+      "id": "greedyrat-android-tv-boxes",
+      "topic": "security",
+      "text": "XLab: הבוטנט GreedyRat משתלט על ממירי Android TV זולים ומוכר את רוחב הפס של הבעלים, עם יותר מ־100,000 מכשירים פעילים ביום.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg",
+        "alt": "איור לכתבה על בוטנט של מכשירי Android."
+      }
+    },
+    {
+      "id": "n8n-2-50-5-self-healing",
+      "topic": "automation",
+      "text": "בגרסת הבטא n8n 2.50.5 הצעות לתהליכים ותיקון עצמי של תהליכים פועלים כברירת מחדל. הגרסה היציבה היא 2.49.9.",
+      "source": {
+        "name": "n8n releases",
+        "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.5"
+      }
+    },
+    {
+      "id": "apple-siri-news-partners",
+      "topic": "ai",
+      "text": "Apple חתמה על שיתופי פעולה עם גופי חדשות, ביניהם AP, BBC ו־CNN, כדי ש־Siri AI תענה עם מידע עדכני מהדיווחים שלהם.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0.17391304347827%2C0%2C99.652173913043%2C100&w=1200",
+        "alt": "אנימציית Siri בראש המסך של iPhone."
+      }
+    },
+    {
+      "id": "olmicro-open-models",
+      "topic": "ai",
+      "text": "Ai2 שחררה את Olmicro, חמישה מודלי שפה פתוחים לגמרי בגדלים 275M עד 2.7B, עם הקשר של עד 64K טוקנים, נתוני האימון והקוד.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/allenai/olmicro"
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+        "alt": "כרזת ההשקה של Olmicro."
+      }
+    },
+    {
+      "id": "hf-state-of-open-source-fall-2026",
+      "topic": "research",
+      "text": "Hugging Face: ב־Hub יש יותר משלושה מיליון מודלים ציבוריים, והמודלים הפתוחים המובילים מפגרים רק בשניים עד חמישה חודשים אחרי המודלים הסגורים.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+        "alt": "כרזת הדוח על מצב הקוד הפתוח ב־Hugging Face בסתיו 2026."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "shopgeo",
+      "name": "Shopgeo",
+      "text": "בודק אם ChatGPT ו־Perplexity ממליצים על חנות Shopify שלכם כשקונים שואלים שאלות, ומראה למה מתחרים מופיעים במקומכם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/shopgeo"
+      },
+      "icon": "https://cdn.betalist.com/vrg1ys8va8h5m55x7ppl60ac42ot"
+    },
+    {
+      "id": "alisa",
+      "name": "Alisa",
+      "text": "עוזרת AI לנייד ולרשת שכותבת טיוטות למיילים, עונה לשיחות במספר משלה ומתכננת את היום ביומן.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/alisa"
+      },
+      "icon": "https://cdn.betalist.com/v5rc25etefvym31vr57r4gyagc8e"
+    },
+    {
+      "id": "trackingtime",
+      "name": "TrackingTime",
+      "text": "מעקב שעות לסוכנויות ולנותני שירותים שמחייבים לפי שעה, עם רישום זמן מהדפדפן, מהמחשב ומהיומן.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/trackingtime"
+      },
+      "icon": "https://cdn.betalist.com/7q8i2p1qg0jmmxrid1o74top09q3"
+    },
+    {
+      "id": "louvain",
+      "name": "Louvain",
+      "text": "מתחבר למייל, ל־Slack, ל־Teams, ל־Google Drive ולהקלטות פגישות, ועונה על שאלות ומשימות של הצוות עם מקורות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/louvain"
+      },
+      "icon": "https://cdn.betalist.com/ed9gl7t7nkkuw3owaxxebe6j7ow2"
+    },
+    {
+      "id": "signthis",
+      "name": "SignThis",
+      "text": "שולחים קובץ PDF או Word לחתימה אלקטרונית בלי שהחותמים יפתחו חשבון, ומקבלים עותק חתום עם חותמת זמן.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/signthis"
+      },
+      "icon": "https://cdn.betalist.com/hfwukhpo2lkxwv2gp9vg0gk33y1w"
+    },
+    {
+      "id": "rankedsoft",
+      "name": "RankedSoft",
+      "text": "משווה תוכנות לעסקים קטנים לפי העלות החודשית בפועל, עם מחירים שנלקחו מדפי המחירים של החברות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/rankedsoft"
+      },
+      "icon": "https://cdn.betalist.com/35mvhnpt7lh5c163kmitbae24zxl"
+    },
+    {
+      "id": "submerse",
+      "name": "Submerse",
+      "text": "אפליקציית סימניות לקישורים, תמונות ו־PDF שמוסיפה לכל פריט סיכום ותוויות, ומתמללת טקסט מצילומי מסך לחיפוש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/submerse"
+      },
+      "icon": "https://cdn.betalist.com/ab0d5hdeir6e49aoowrfd3h71n2n"
+    },
+    {
+      "id": "grove",
+      "name": "Grove",
+      "text": "כלי לניהול מוצר לצוותים שעובדים עם סוכני קוד: שואל שאלות על רעיון, מגדיר את היקף העבודה וכותב אפיון מוכן לבנייה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/grove"
+      },
+      "icon": "https://cdn.betalist.com/xmzhq8widqw015pfrhtrda2ze6dv"
+    }
+  ]
+}
