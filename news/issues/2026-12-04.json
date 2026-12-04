@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-04",
+  "stories": [
+    {
+      "id": "emergent-replit-google-ads",
+      "topic": "ai",
+      "headline": "פלטפורמות לבניית אתרים ב־AI מתחילות להריץ גם קמפיינים ב־Google Ads",
+      "summary": "Emergent השיקה סוכן AI שיוצר, מריץ ומשפר קמפיינים ב־Google Ads, בינתיים רק ללקוחות שבנו אצלה את האתר או האפליקציה. Replit התחילה בחודש שעבר לאפשר הפעלת קמפיינים כאלה ישירות מהפלטפורמה, ו־Emergent אומרת שהיא עוד בודקת תמחור ומתכננת לפתוח את הכלי גם לעסקים מבחוץ, אולי כבר ברבעון הראשון של 2027.",
+      "forBusiness": "מי שבנה אתר באחת הפלטפורמות האלה יוכל לנהל ממנה גם את הפרסום, אבל חוקר הונאות פרסום שצוטט בכתבה מזהיר שאוטומציה של קנייה בלי אותות טובים יותר פשוט מבזבזת כסף מהר יותר. כדאי להגדיר תקציב יומי נמוך ולבדוק את התוצאות לבד לפני שנותנים לסוכן להגדיל אותו.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      },
+      "image": {
+        "url": "https://i0.wp.com/techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+        "alt": "המילה SPAM על רקע של קוד HTML כחול."
+      }
+    },
+    {
+      "id": "android-17-qpr2-aosp",
+      "topic": "mobile",
+      "headline": "Android 17 QPR2 פורסם בקוד פתוח, עם שלושה שינויים שחלים על כל האפליקציות",
+      "summary": "גוגל העלתה את Android 17 QPR2 (SDK 37.2) ל־AOSP, עם ממשקים חדשים לטלפונים, למתקפלים ולטאבלטים, ביניהם תקציבי זיכרון לאפליקציות ו־Picture-in-Picture מעוצב מחדש. לפי גוגל העדכון לא משנה התנהגות לפי target SDK, אבל שלושה שינויים בזמן ריצה חלים על כל האפליקציות: מסירת broadcast לאפליקציה עצמה, בקשות USSD להעברת שיחות ועקיפת בהירות מה־Quick Settings.",
+      "forBusiness": "לעסק עם אפליקציית Android אין חובה לעדכן עכשיו, אבל כדאי לבקש מהמפתח לבדוק את האפליקציה מול שלושת השינויים האלה לפני שהעדכון יגיע למכשירים של הלקוחות.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp"
+      }
+    },
+    {
+      "id": "gemini-api-mid-conversation",
+      "topic": "ai",
+      "headline": "ב־Gemini API אפשר לשנות הוראות מערכת וכלים באמצע שיחה בלי לאבד את המטמון",
+      "summary": "גוגל פתחה בתצוגה מקדימה, דרך ה־Interactions API, אפשרות לשלוח הוראת מערכת חדשה או לשנות את הכלים של סוכן בכל שלב בשיחה. עד עכשיו שינוי כזה ביטל את המטמון של הפרומפט והמודל קרא מחדש את כל השיחה, מה שהוסיף עלות וזמן; ההוראה החדשה גוברת על הודעות המשתמש, והמודל מעדיף את ההוראה האחרונה כשיש סתירה.",
+      "forBusiness": "לעסקים שמפעילים סוכן AI בשיחות ארוכות, למשל בשירות לקוחות, זה מאפשר לעדכן כללים או הרשאות באמצע שיחה בלי לשלם שוב על כל ההיסטוריה. כרגע זו תצוגה מקדימה למפתחים, אז מתאים לניסוי ולא למערכת שרצה מול לקוחות.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+        "alt": "איור של שלבים בשיחה עם Gemini, שבאחד מהם הוראה מוחלפת בהוראה חדשה."
+      }
+    },
+    {
+      "id": "qwen-4-open-model",
+      "topic": "ai",
+      "headline": "Alibaba משחררת את Qwen 4, מודל פתוח שמבין טקסט, תמונות ווידאו",
+      "summary": "צוות Qwen של Alibaba שחרר את Qwen4-35B-A3B ב־Hugging Face ברישיון Apache-2.0, מודל שמקבל טקסט, תמונות ווידאו ומחזיר טקסט, עם חלון הקשר של מיליון טוקנים. מכ־35 מיליארד הפרמטרים הראשיים רק כ־3.8 מיליארד פעילים בכל טוקן, והוא זמין מהיום הראשון ב־llama.cpp, ב־MLX, ב־vLLM ובשירותי ה־inference של Hugging Face.",
+      "forBusiness": "הרישיון מאפשר שימוש מסחרי, ומודל כזה אפשר להריץ על שרת של העסק כדי שמסמכים ותמונות לא ייצאו לספק חיצוני. זה דורש מפתח או ספק שיתקין ויבדוק אותו, ולא מחליף מחר בבוקר מנוי ל־ChatGPT.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "image": {
+        "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+        "alt": "כרטיס עם השם Qwen4-35B-A3B והלוגו הכחול של Qwen."
+      }
+    },
+    {
+      "id": "linkedin-ai-posts-gptzero",
+      "topic": "research",
+      "headline": "GPTZero: כ־42% מהפוסטים ב־LinkedIn נכתבו כולם ב־AI, למרות המגבלות של הרשת",
+      "summary": "לפי GPTZero, שבדקה פוסטים של משתמשי תוסף הדפדפן שלה, שיעור הפוסטים ב־LinkedIn שנכתבו כולם ב־AI עלה מכ־30% במרץ ל־42% ביולי, ובאוקטובר עמד על 41%. LinkedIn אמרה ל־Bloomberg שמאז אפריל הורידה ב־40% את הצפיות בפוסטים שהיא מגדירה כ־“AI slop”, ובתגובות כאלה ב־20%.",
+      "forBusiness": "LinkedIn אומרת שהיא מקדמת פחות תוכן גנרי בלי נקודת מבט, לא תוכן שנעזר ב־AI. מי שמפרסם שם בשם העסק ירוויח יותר מפוסט עם ניסיון ומספרים משלו מאשר מטקסט שהמודל כתב לבד.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "acronis-cpanel-exploited",
+      "topic": "security",
+      "text": "CISA: פרצה (CVE-2026-87887) בתוסף הגיבוי של Acronis ל־cPanel ול־Plesk מנוצלת בתקיפות. Acronis ממליצה לחזור לגרסה 1.9.3 עם התיקון עד שתצא גרסה מתוקנת.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
+        "alt": "איור לכתבה על פרצה בתוסף הגיבוי של Acronis ל־cPanel."
+      }
+    },
+    {
+      "id": "fake-mcp-servers-github",
+      "topic": "security",
+      "text": "Apiiro: שרתי MCP מזויפים ב־GitHub מריצים נוזקה ב־Windows ברגע שסוכן כמו Claude או Cursor מפעיל אותם, עוד לפני הקריאה הראשונה לכלי.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+        "alt": "איור לכתבה על שרתי MCP זדוניים שמכוונים למשתמשי סוכני קוד."
+      }
+    },
+    {
+      "id": "lunex-hospitality-extension",
+      "topic": "security",
+      "text": "ThreatDown: הנוזקה Lunex תוקפת עסקי אירוח באירופה ומתקינה ב־Chrome וב־Edge תוסף שמתחזה ל־Google Translate ונותן לתוקף שליטה בדפדפן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
+        "alt": "איור לכתבה על נוזקה שתוקפת חברות אירוח."
+      }
+    },
+    {
+      "id": "post-quantum-joint-statement",
+      "topic": "security",
+      "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ו־Oracle קוראות לארגונים לעבור מהר להצפנה פוסט־קוונטית לפי תקני NIST, בעקבות אזהרת ה־NSA.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "alt": "איור של מחשוב קוונטי."
+      }
+    },
+    {
+      "id": "agent-shopping-bfcm-numbers",
+      "topic": "business",
+      "text": "לפי NYT, סוכני AI שקנו דרך הארנק Link של Stripe הוציאו רק 20 מיליון דולר בין בלאק פריידיי לסייבר מאנדיי, מול 48.6 מיליארד דולר בקניות אונליין לפי Adobe.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "alt": "איור של סוכן AI שעושה קניות."
+      }
+    },
+    {
+      "id": "dew-browser-agents",
+      "topic": "ai",
+      "text": "הדפדפן Dew, חלופה ל־Arc עם סוכני AI שמחפשים ופועלים בדפדפן, יצא ל־Mac עם שבבי Apple: חינם עם 500 קרדיטים בחודש, ומ־20 דולר לחודש ל־2,000.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+      },
+      "image": {
+        "url": "https://i0.wp.com/techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+        "alt": "מסך החיפוש של הדפדפן Dew."
+      }
+    },
+    {
+      "id": "molmo-3-open-vision",
+      "topic": "ai",
+      "text": "Ai2 שחררה את Molmo 3, משפחת מודלי ראייה פתוחים (משקלים, נתונים וקוד) שמעריכים מרחק לאובייקט, מזהים משטחים ומאתרים את אותה נקודה בכמה זוויות צילום.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+        "alt": "שלוש קוביות עם נקודה מסומנת שעוברת ביניהן, והכיתוב Molmo 3."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "testingbuddy",
+      "name": "TestingBuddy",
+      "text": "מחבר מפתחים לבודקים אמיתיים שמנסים את האפליקציה, מדווחים על באגים ומקבלים תשלום אחרי אישור, עם סינון לפי קהל ומכשיר.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/testingbuddy"
+      },
+      "icon": "https://cdn.betalist.com/12fnxnz94w4mpxtcj983vgr0vpla"
+    },
+    {
+      "id": "talkbar",
+      "name": "TalkBar",
+      "text": "מקליט ומתמלל שיחות Zoom, Teams ו־Meet בלי בוט בשיחה, עם סיכומים ומודלים שרצים מקומית על המחשב, ל־Mac ול־Windows.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/talkbar"
+      },
+      "icon": "https://cdn.betalist.com/hwqnkm8xryc9uzj6aoe18zrib05n"
+    },
+    {
+      "id": "ondeck",
+      "name": "OnDeck",
+      "text": "מערכת הזמנות לסלונים, מספרות ומתקני אימון: אתר הזמנות ממותג, תשלום דרך Stripe, טופסי ויתור ותזכורות אוטומטיות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ondeck"
+      },
+      "icon": "https://cdn.betalist.com/silwc4j3aqmhdfc9vw4oyl1wc4nj"
+    },
+    {
+      "id": "scoutlio",
+      "name": "Scoutlio",
+      "text": "עוקב אחרי שינויים בדפי אינטרנט, למשל מחירים של מתחרים, ושולח במייל מה נוסף ומה נמחק. עד שלושה דפים בחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/scoutlio"
+      },
+      "icon": "https://cdn.betalist.com/7jfy24anbykrm7258xu7o1kov3rf"
+    },
+    {
+      "id": "quilt",
+      "name": "Quilt",
+      "text": "סביבת עבודה משותפת למפתחים ולסוכני AI, שמראה מה כל סוכן שינה וממזגת עריכות בזמן אמת בלי לדרוס קוד.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/quilt"
+      },
+      "icon": "https://cdn.betalist.com/iow32hte96p2kp6kz4lh5nni2qn8"
+    },
+    {
+      "id": "flowbar",
+      "name": "FlowBar",
+      "text": "שורת כפתורים מתחת ל־Claude Code שמריצה בלחיצה את הצעד הבא שהסוכן מציע, ומאפשרת לצרף לשיחה גם מודלים אחרים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/flowbar"
+      },
+      "icon": "https://cdn.betalist.com/4xlb0ddbc3639lvh5k4feix9vda6"
+    }
+  ]
+}
