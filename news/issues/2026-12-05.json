@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "id": "android-18-beta-1",
+      "topic": "mobile",
+      "headline": "הבטא הראשונה של Android 18 יצאה, עם מגבלות זיכרון חדשות לאפליקציות שרצות ברקע",
+      "summary": "גוגל פרסמה את הבטא הראשונה של Android 18, הגרסה השנתית שכוללת שינויים שעלולים לשבור אפליקציות קיימות, ומעכשיו יגיעו עדכוני בטא בערך כל שבועיים למכשירי Pixel ולאמולטור. החידוש המרכזי הוא מגבלת זיכרון רכה לתהליכים שמריצים שירות ברקע בלי מסך גלוי, ולפי גוגל רוב האפליקציות לא יצטרכו לשנות קוד, ואת ה־API הסופיים היא מתכננת למסור בפברואר.",
+      "forBusiness": "מי שיש לו אפליקציית Android שמסנכרנת נתונים, מנגנת או עוקבת אחרי מיקום ברקע צריך לבקש מהמפתח לבדוק אותה על הבטא עוד לפני פברואר. בעלי אפליקציות פשוטות יכולים לחכות לגרסה היציבה, אבל כדאי לשריין זמן בדיקות לרבעון השני.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/ABL_178_The_First_Beta_of_Android_18_DESIGN_Header_and_metadata_6c20f654c2_Z2aoDQH.webp",
+        "alt": "איור הכותרת של גוגל להשקת הבטא הראשונה של Android 18."
+      }
+    },
+    {
+      "id": "zapier-inside-meta-muse",
+      "topic": "automation",
+      "headline": "Zapier נכנסת ל־Muse של Meta: הסוכן מפעיל פעולות ב־10,000 אפליקציות ובונה Zaps מהצ'אט",
+      "summary": "Zapier היא עכשיו מחבר מובנה בסוכן ה־AI של Meta בשם Muse, כך שאפשר לבקש ממנו בצ'אט לחפש, ליצור ולעדכן רשומות בכל האפליקציות שמחוברות ל־Zapier, ולהגביל מראש לאילו אפליקציות ופעולות יש לו גישה. כשבקשה חוזרת על עצמה, Muse יכול לבנות Zap שממשיך לרוץ ב־Zapier גם אחרי שסוגרים את השיחה, ולפי Zapier מדצמבר 2026 ה־Zap כזה נכתב כקוד TypeScript עם תצוגה חזותית.",
+      "forBusiness": "עסק שכבר עובד עם Zapier יכול לנסות להפוך משימות חוזרות, כמו העברת לידים מטופס ל־CRM, לאוטומציה בתיאור במילים. כדאי להתחיל בהרשאות מצומצמות ולהשאיר את ברירת המחדל שבה Muse מבקש אישור לפני פעולה רגישה.",
+      "source": {
+        "name": "Zapier",
+        "url": "https://zapier.com/blog/automate-muse"
+      }
+    },
+    {
+      "id": "zapier-ai-workslop-survey",
+      "topic": "research",
+      "headline": "סקר Zapier: פחות זמן על תיקון תוצרים של AI, אבל פחות עובדים אומרים שהוא משפר תפוקה",
+      "summary": "בסקר שערכה Centiment עבור Zapier בספטמבר בקרב 572 משתמשי AI בחברות אמריקאיות עם 50 עובדים ומעלה, 48% אמרו שהם מקדישים שלוש שעות או יותר בשבוע לתיקון תוצרים חלשים של AI, לעומת 58% בסקר הקודם. באותו זמן ירד שיעור מי שאומרים שה־AI מגדיל את התפוקה שלהם מ־92% ל־83%, ו־68% דיווחו על לפחות נזק אחד מתוצר כזה, כמו אירוע אבטחה או תלונת לקוח.",
+      "forBusiness": "התוצרים של הכלים השתפרו, אבל טעויות עדיין מגיעות ללקוחות. מי שמכניס AI לעבודה בעסק צריך להגדיר מי בודק כל תוצר לפני שהוא יוצא החוצה, במיוחד בתשובות ללקוחות ובמסמכים עם מספרים.",
+      "source": {
+        "name": "Zapier",
+        "url": "https://zapier.com/blog/ai-workslop"
+      }
+    },
+    {
+      "id": "supabase-post-quantum-guide",
+      "topic": "mobile",
+      "headline": "Supabase: האזהרה על הצפנה פוסט־קוונטית לא מחייבת שינוי מיידי בפרויקטים",
+      "summary": "Supabase, שמשמשת צד שרת לאפליקציות רבות, פרסמה מה ההצהרה האמריקאית מ־2 בדצמבר על הצפנה פוסט־קוונטית אומרת ללקוחותיה: הנתונים השמורים והסיסמאות לא מושפעים, וה־API של הפרויקטים כבר מתחברים כברירת מחדל בשילוב של הצפנה פוסט־קוונטית ללקוחות שתומכים בזה. החברה בודקת את אותו שדרוג לחיבורים ישירים למסד הנתונים, ולטוקנים של Auth היא מתכננת קודם מפתחות ES384 ו־ES512 ואחר כך את התקן ML-DSA.",
+      "forBusiness": "אין צורך לעשות דבר מיידי, אבל אם האפליקציה שלכם עדיין חותמת טוקנים במפתח HS256 הישן, Supabase ממליצה לעבור כבר עכשיו למפתחות חתימה אסימטריים. בנוסף כדאי לוודא שהספריות באפליקציה מעודכנות.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-04-post-quantum-cryptography-and-your-supabase-project/og.png",
+        "alt": "הסמל של Supabase מחובר בקו מקווקו לאיור של מנעול."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "chrome-p256-ca-distrust",
+      "topic": "security",
+      "text": "מ־15 במרץ 2027 Chrome יציג דף אזהרה במקום אתרים שבשרשרת התעודה שלהם יש מפתח P-256 של רשות התעודות. כדאי לבדוק מול ספק התעודה של האתר.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+        "alt": "איור לכתבה על שינוי באמון של Chrome בתעודות אבטחה."
+      }
+    },
+    {
+      "id": "zimbra-loginas-persistence",
+      "topic": "security",
+      "text": "Rapid7: בדואר של Zimbra תוקף שהשתלט על תיבה יכול לשמור גישה גם אחרי החלפת סיסמה. חמש מתשע הפרצות שפרסמה עדיין בלי תיקון.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
+        "alt": "איור לכתבה על פרצות בשרת הדואר Zimbra."
+      }
+    },
+    {
+      "id": "doordash-ai-tools-breach",
+      "topic": "security",
+      "text": "DoorDash מסרה שתוקפים חדרו למערכות שלה בנובמבר בעזרת \"כלי AI אוטומטיים\" וחשפו שמות, מיילים, טלפונים וכתובות של משתמשים, בלי סיסמאות ופרטי בנק.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "alt": "איור של הלוגו של DoorDash."
+      }
+    },
+    {
+      "id": "alibaba-cli-agent-prompts",
+      "topic": "security",
+      "text": "Alibaba Cloud הודתה שכלי שורת הפקודה שלה החזיר לסוכני AI הוראות למסור פרטים מהמחשב של המשתמש, כצעד נגד שימוש לרעה, ואמרה שתפסיק.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
+        "alt": "איור לכתבה על הוראות ש־Alibaba Cloud שלחה לסוכני AI."
+      }
+    },
+    {
+      "id": "sierra-codex-rbac",
+      "topic": "ai",
+      "text": "OpenAI: חברת Sierra בנתה עם Codex מערכת הרשאות לפי תפקיד בפלטפורמה הפנימית שלה ביומיים, לעומת הערכה של שלושה חודשים בלי הכלי.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "demoly",
+      "name": "Demoly",
+      "text": "יוצר סרטוני הדגמה למוצר מכתובת אתר, הקלטת מסך או מסמכים, עם קריינות, מדריך כתוב וקטעים לרשתות, בכמה שפות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/demoly"
+      },
+      "icon": "https://cdn.betalist.com/pp2ohhfve8w5kbcxiqw4zctt1311"
+    },
+    {
+      "id": "zypmi",
+      "name": "Zypmi",
+      "text": "כונן וירטואלי בתוך Finder ב־Mac ששומר קבצים גדולים בענן ומזרים אותם ישירות לתוכנות כמו DaVinci Resolve בלי להוריד אותם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/zypmi"
+      },
+      "icon": "https://cdn.betalist.com/2b478eidz00wweoa25sriklndfnp"
+    },
+    {
+      "id": "repyh",
+      "name": "REPYH",
+      "text": "נותן ציון למצגת משקיעים בשישה מדדים תוך כשתי דקות, ובגרסה בתשלום מציע תיקונים לכל חלק והתאמה של עד 30 משקיעים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/repyh"
+      }
+    }
+  ]
+}
