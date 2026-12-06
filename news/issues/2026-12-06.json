@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "id": "iphone-duo-400k-apps",
+      "topic": "mobile",
+      "headline": "יותר מ־400,000 אפליקציות כבר מותאמות למסך המתקפל של iPhone Duo",
+      "summary": "לפי Greg Joswiak מ־Apple, מספר האפליקציות שמותאמות ל־iPhone Duo עבר את 400,000, כשישה שבועות אחרי שהמכשיר יצא, אחרי 100,000 ב־6 בנובמבר ו־200,000 עשרה ימים אחר כך. אפליקציה מקבלת ב־App Store את התג Made for iPhone Duo כשהיא נבנית עם iOS 27.1 SDK וממלאת את כל המסך הפנימי, ואפליקציות כמו Gmail, Teams ו־LinkedIn עדיין לא שם.",
+      "forBusiness": "אם יש לעסק אפליקציית iOS, כדאי לבדוק איך היא נראית במסך הפנימי ולתכנן עדכון שנבנה עם iOS 27.1 SDK. Apple לא מטילה כרגע קנס על מי שלא מתעדכן, אבל לקוחות עם המכשיר רואים מי מותאם ומי מוצג בחלון ממורכז.",
+      "source": {
+        "name": "Android Headlines",
+        "url": "https://androidheadlines.com/2026/12/over-400000-apps-optimized-for-iphone-duo.html"
+      },
+      "image": {
+        "url": "https://www.androidheadlines.com/wp-content/uploads/2026/12/Apple-iPhone-Duo-AH-6.jpg",
+        "alt": "יד מחזיקה iPhone Duo פתוח עם מסך הבית ואייקונים של אפליקציות."
+      }
+    },
+    {
+      "id": "google-forms-file-upload-shared-drives",
+      "topic": "automation",
+      "headline": "ב־Google Forms אפשר עכשיו לקבל קבצים גם בטפסים שנמצאים בתיקייה משותפת",
+      "summary": "שאלות העלאת קובץ ב־Google Forms עובדות עכשיו גם בטפסים שנשמרים ב־Shared drive, והקבצים נשמרים באותה תיקייה משותפת, בתיקיית תגובות עם תת־תיקייה לכל שאלה. ההשקה הדרגתית: בדומיינים של Rapid Release מ־2 בדצמבר, ב־Scheduled Release מ־6 בינואר 2027, ובמסלולי Business Starter, Standard ו־Plus.",
+      "forBusiness": "טופס לקליטת חשבוניות, קורות חיים או מסמכי ספקים יכול לשמור את הקבצים ישירות בתיקייה של הצוות, כך שהם לא נעלמים כשעובד עוזב. מי שמעביר טופס קיים מ־My Drive צריך להעביר איתו גם את תיקיית ההעלאות.",
+      "source": {
+        "name": "Google Workspace",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkAkhwO4FldouPjW-2ZrZsRYxXyjFeDm_yuaWyoUsCaHdPRFLZ-kQ6TvMO85YjkLw0EwWP4_145CgvuXRJjjy2vn2J2JlovHNeH2zxqydB4x1eLTZ4mRH5-HKEhHh2dPDQ_q6NuE5vD1FzfeMGi1phjusbypinxOHn7ycWVUc2Pj6WMlGgZJQzUJqrGCw/w1200-h630-p-k-no-nu/Use%20file%20upload%20questions%20in%20Google%20Forms%20stored%20in%20shared%20drives%20-%207001.gif",
+        "alt": "תיקייה משותפת ב־Google Drive עם טופס מועמדות לעבודה."
+      }
+    },
+    {
+      "id": "google-meet-video-recaps",
+      "topic": "ai",
+      "headline": "Google Meet יוצרת סרטון סיכום קצר עם קריינות AI לפגישות שהוקלטו",
+      "summary": "כשמפעילים בפגישה הקלטה ואת Take notes for me, Google Meet מכינה סרטון קצר של הרגעים המרכזיים עם סיכום בקריינות AI, והקישור מגיע במייל שאחרי הפגישה וביומן. בהשקה זה עובד רק בפגישות באנגלית, במסלולי Business Standard ו־Plus ובחלק ממסלולי Enterprise, והפריסה ההדרגתית התחילה ב־2 בדצמבר.",
+      "forBusiness": "לצוות שעובד באנגלית, למשל מול לקוחות בחו\"ל, זו דרך להשלים פגישה שפוספסה בכמה דקות. בעברית זה עוד לא עובד, ואם לא רוצים סרטון אפשר לכבות אותו בכל פגישה.",
+      "source": {
+        "name": "Google Workspace",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFGeRS1zQhmf1EO96wH0kKrp_Zxt0rOF-jO_b9QewbA5o-4zFM7X74sZTbFUCMzj9XMeBwsIYmdKn4zaEzwKkptWtuIBgNQyxYph4udVH21C5yakXLXqk0TziJ-IXF4dnL2Y2vLouGHDIvf1lv0iRcle6r3uOb-P1DvBRcWF7gLIGQ7VobC6n7K4EPugs/w1200-h630-p-k-no-nu/Catch%20up%20on%20missed%20meetings%20with%20video%20recaps%20in%20Google%20Meet%20-%207047.gif",
+        "alt": "מייל ב־Gmail עם סיכום פגישה וכפתור לצפייה בסרטון הסיכום."
+      }
+    },
+    {
+      "id": "youtube-fully-ai-music-payouts",
+      "topic": "ai",
+      "headline": "YouTube לא תשלם מכספי המנויים על שירים שנוצרו כולם ב־AI",
+      "summary": "YouTube הודיעה שמוזיקה שנוצרה כולה ב־AI לא תקבל חלק מהכסף של מנויי המוזיקה, אבל היא לא מסירה שירים כאלה ולא אמרה דבר על הכנסות מפרסומות. היא גם משיקה כלי שבו אמנים יכולים למצוא שירים שמחקים את הקול שלהם ב־AI ולבקש להסיר אותם.",
+      "forBusiness": "לרוב העסקים אין כאן מה לשנות. מי שמשתמש בשירים מכלי AI בסרטונים או בפרסומות צריך לזכור שהפלטפורמות מתחילות להבדיל בין יצירה אנושית ליצירת AI, ולוודא שיש לו רישיון שימוש מסחרי.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "openai-anthropic-crypto-weaknesses",
+      "topic": "security",
+      "text": "OpenAI ו־Anthropic: בבדיקות של מודלים שטרם יצאו מצאו חולשות בהצפנה שמגינה על האינטרנט; התקנים הפוסט־קוונטיים של NIST לא נפגעים.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+        "alt": "כותרת ההצהרה המשותפת של OpenAI ו־Anthropic על רקע סגול־כחול."
+      }
+    },
+    {
+      "id": "ultramob-app-store-spyware",
+      "topic": "security",
+      "text": "רוגלה בשם UltraMob עברה את בדיקות ה־App Store ונשארה שם שישה חודשים כאפליקציה MySupport, שהתחזתה לכלי לבדיקת קליטה בטלפון באיטליה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+        "alt": "דף האפליקציה MySupport ב־App Store."
+      }
+    },
+    {
+      "id": "veeam-spc-exploited",
+      "topic": "security",
+      "text": "שתי פרצות ב־Veeam Service Provider Console, שתוקנו באוגוסט בגרסה 9.3.0.35057, מנוצלות עכשיו בתקיפות. מי שמנהל גיבויים דרכה צריך לוודא שעדכן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      }
+    },
+    {
+      "id": "fbi-ai-attack-frameworks",
+      "topic": "security",
+      "text": "ה־FBI מזהיר שתוקפים משתמשים בכלי תקיפה אוטונומיים מבוססי AI, ביניהם ARTEX, שמבצעים לבד את השלבים מסריקה ועד גניבת מידע, כשאדם עדיין מכוון אותם.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
+        "alt": "סמל ה־FBI לצד מסך פקודות של כלי תקיפה."
+      }
+    },
+    {
+      "id": "meet-gemini-4-live-translate",
+      "topic": "ai",
+      "text": "התרגום הקולי בזמן אמת ב־Google Meet עובר למודל Gemini 4 Live Translate, שמקצר כמעט בחצי את ההמתנה עד תחילת התרגום. התכונה תומכת ב־63 שפות.",
+      "source": {
+        "name": "Google Workspace",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+      }
+    },
+    {
+      "id": "datasette-agent",
+      "topic": "ai",
+      "text": "Simon Willison הציג את Datasette Agent, עוזר AI שעונה על שאלות על נתונים במסד SQLite ובונה גרפים. יש גרסת ניסיון פתוחה עם התחברות דרך GitHub.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      },
+      "image": {
+        "url": "https://img.youtube.com/vi/K3cf-0cBg9A/maxresdefault.jpg",
+        "alt": "מסך של Datasette Agent עם שיחה וגרף הורדות לפי חודש."
+      }
+    }
+  ]
+}
