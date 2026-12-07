@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "stories": [
+    {
+      "id": "anything-app-builder-shutdown",
+      "topic": "business",
+      "headline": "פלטפורמת בניית האפליקציות Anything נסגרת, והאפליקציות שעליה יירדו ב־4 בינואר",
+      "summary": "Anything, שבונה אפליקציות מתיאור במילים, הודיעה שהעורך שלה ייסגר ב־11 בדצמבר והאחסון יופסק ב־4 בינואר 2027, ואז האפליקציות שרצות עליה יפסיקו לעבוד. עד 4 במרץ אפשר לייצא את הקוד, מסדי הנתונים והקבצים בקובץ ZIP אחד או לעבור ל־Replit, שהחברה ממליצה עליה, ואחר כך הכול יימחק.",
+      "forBusiness": "עסק שבנה אפליקציה ב־Anything צריך לייצא אותה עכשיו, לבחור לה אחסון חדש ולהעביר את הדומיין לפני 4 בינואר. זו הפלטפורמה השנייה מסוגה שנסגרת בתוך כשבוע, ולכן כדאי לבדוק בכל כלי כזה שאפשר להוציא ממנו את הקוד והנתונים.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      }
+    },
+    {
+      "id": "amazon-chronos-3",
+      "topic": "ai",
+      "headline": "Amazon משחררת את Chronos-3, מודל חיזוי פתוח שאפשר לכוון בהערות בשפה רגילה",
+      "summary": "Amazon שחררה את Chronos-3, מודל לחיזוי נתונים לאורך זמן, כמו ביקושים או צריכת חשמל, בחמישה גדלים להורדה, ולדבריה הוא מדורג ראשון בשלושה מבחני השוואה. חדש בו שאפשר לצרף הערה בטקסט, למשל שיום שני הקרוב הוא חג ושבחגים קודמים הצריכה ירדה, ובדוגמה של Amazon הערה כזו הורידה את שגיאת החיזוי ב־53%.",
+      "forBusiness": "עסק עם נתוני מכירות או מלאי יכול לבקש ממפתח לנסות את המודל על הנתונים שלו, בלי לאמן מודל משלו. זה עדיין כלי למפתחים ולא מוצר מוכן, ולכן אין מה לשנות עד שיגיע לכלים שהעסק כבר משתמש בהם.",
+      "source": {
+        "name": "Amazon Science",
+        "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+      },
+      "image": {
+        "url": "https://cdn.amazon.science/dims4/default/a9037ec/2147483647/strip/true/crop/1200x630+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F90%2F2f%2F3662f2714528ab0c8b2b70911dff%2F02-text-forecast-easter-monday.gif",
+        "alt": "גרף מונפש של צריכת החשמל באוסטריה בשבוע של חג הפסחא, עם חיזוי של המודל."
+      }
+    },
+    {
+      "id": "microsoft-sico-gui",
+      "topic": "mobile",
+      "headline": "Microsoft משחררת מודלים פתוחים שמפעילים אפליקציות Android לפי צילומי מסך",
+      "summary": "Sico-GUI הם ארבעה מודלים בגדלים 0.8B עד 9B שמסתכלים על צילום מסך של הטלפון ומבצעים בעצמם הקשות, הקלדה וגלילה כדי להשלים משימה, והם שוחררו ב־4 בדצמבר ברישיון MIT. במבחן AndroidWorld הגדול שבהם השלים 61.5% מהמשימות, לעומת 45.4% במודל Qwen3.5 שעליו הוא מבוסס.",
+      "forBusiness": "סוכנים כאלה יוכלו בעתיד לבדוק אפליקציות או לבצע פעולות חוזרות בטלפון, אבל כרגע הם כלי מחקר שמצליח בפחות משני שלישים מהמשימות. בעל אפליקציה לא צריך לעשות דבר עכשיו.",
+      "source": {
+        "name": "Microsoft",
+        "url": "https://huggingface.co/microsoft/Sico-GUI-9B"
+      },
+      "image": {
+        "url": "https://huggingface.co/microsoft/Sico-GUI-9B/resolve/main/assets/tsr_loop1_7.png",
+        "alt": "גרף שמראה את שיעור ההצלחה של המודל עולה מ־45.4% ל־60.3% לאורך שבעה סבבי אימון."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "datasette-apps",
+      "topic": "automation",
+      "text": "Simon Willison הציג את Datasette Apps: אפליקציות HTML ו־JavaScript שרצות בתוך Datasette בסביבה מוגבלת ומריצות שאילתות על מסדי הנתונים שלו.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "vibemellow",
+      "name": "VibeMellow",
+      "text": "סטודיו וידאו עם עוזר AI שיוצר סרטוני מוצר ושיווק מתבנית או מתיאור, עם עריכה של כל פריים וטקסט.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/vibemellow"
+      },
+      "image": {
+        "url": "https://resize.imagekit.co/g0PtC0PhisRhq_6swf_6YOJdheGfBh0M0bLtaSe2Gvk/plain/s3://betalist-production/0wjex8z7sfa5wqgpx9bhuas8wkr3",
+        "alt": "עורך הווידאו של VibeMellow עם צ'אט AI וציר זמן של סצנות."
+      }
+    },
+    {
+      "id": "litefilehub",
+      "name": "LiteFileHub",
+      "text": "אחסון קבצים בדפדפן עם חיפוש בתוך מסמכים, תצוגה מקדימה של PDF ותמונות ושיתוף בקישור מוגן בסיסמה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/litefilehub"
+      },
+      "image": {
+        "url": "https://resize.imagekit.co/q7tUrAh6_nq8rGRIPEiZgxk63e1r9-BTv3kmUx012oE/plain/s3://betalist-production/t960e1ixyw4f1zk1tfju2tmgj4m9",
+        "alt": "מסך התיקיות של LiteFileHub עם רשימת קובצי PDF."
+      }
+    }
+  ]
+}
