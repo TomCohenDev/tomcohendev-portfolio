@@ -3,6 +3,28 @@ import type { Post } from "../components/content/mock";
 /** Published articles only. Mock posts remain on their existing noindex demo URLs. */
 export const publishedPosts: Post[] = [
   {
+    slug: "class-in-the-feed",
+    title: "החומר בא אליהם: איך בניתי מערכת שמעלה את הקורס שלי לטיקטוק ולאינסטגרם",
+    description: "המדריך שמלווה את הסרטון. איך עובדת המערכת שהופכת חומר מהקורס לסרטונים וקרוסלות ומעלה אותם כל יום לבד, אילו הרשאות צריך ממטא, מטיקטוק ומיוטיוב, ואיך מתחילים בגרסה קטנה.",
+    date: "2026-12-07",
+    readMinutes: 9,
+    tags: ["הוראה", "AI", "מדריך"],
+    cover: "code",
+    image: "/blog/class-in-the-feed-cover.webp",
+    body: [],
+  },
+  {
+    slug: "class-in-the-feed-en",
+    title: "Bring the Material to Them: How I Built a System That Posts My Course to TikTok and Instagram",
+    description: "The guide that goes with the video. How the system turns course topics into short videos and carousels and posts them every day on its own, which permissions you need from Meta, TikTok and YouTube, and how to start with a small version.",
+    date: "2026-12-07",
+    readMinutes: 9,
+    tags: ["Teaching", "AI", "English"],
+    cover: "code",
+    image: "/blog/class-in-the-feed-cover.webp",
+    body: [],
+  },
+  {
     slug: "lead-madbir",
     title: "מכונת לידים לעסק אמיתי: בניתי אחת למדביר מגוש דן",
     description: "המשך למדריך מכונת הלידים: מדביר שמטפל גם במסעדות, מערכת שכל בוקר מוצאת מסעדות שנפתחו באזור, כותבת אותן לגוגל שיטס, ומציגה אותן בדשבורד בטלפון.",
@@ -313,7 +335,7 @@ export const publishedPosts: Post[] = [
 ];
 
 /** English translations are reachable only from their Hebrew article, so they stay out of the index and RSS. */
-const translationSlugs = new Set(["lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
+const translationSlugs = new Set(["class-in-the-feed-en", "lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
 export const listedPosts = publishedPosts.filter((post) => !translationSlugs.has(post.slug));
 
 export const blogTags = [...new Set(listedPosts.flatMap((post) => post.tags))];
