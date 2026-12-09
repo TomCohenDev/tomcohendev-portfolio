@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "id": "nano-banana-3",
+      "topic": "ai",
+      "headline": "Google משחררת את Nano Banana 3, מודל תמונות שמפרק תמונה לשכבות שאפשר לערוך",
+      "summary": "המודל החדש של Google מזהה אובייקטים בתמונה, מפריד אותה לשכבות של רקע, אובייקטים וטקסט, ומאפשר לשנות צבע לפי קוד hex, להחליף גופן וליצור רקע שקוף. הוא נפתח מהיום בכל העולם ב־Gemini, בחיפוש של Google וב־Gemini Notebook, ולמנויי Google AI Pro ו־Ultra גם ב־Docs, ב־Slides וב־Drive.",
+      "forBusiness": "עסק שמכין לבד פוסטים, באנרים או תמונות מוצר יכול לתקן כותרת או צבע בתמונה קיימת בלי לייצר אותה מחדש. כל תמונה שנוצרת או נערכת במודל מסומנת בסימן מים בלתי נראה של SynthID ובתווית C2PA.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+        "alt": "תמונה של אישה בשדה מתחת לשטיחים צבעוניים, לצד חיתוכים מוגדלים של הדוגמאות."
+      }
+    },
+    {
+      "id": "canva-cora",
+      "topic": "ai",
+      "headline": "Canva מחליפה את עוזר ה־AI שלה בסוכן Cora, שמעצב מצגות, אתרים ופוסטים מהנחיה אחת",
+      "summary": "Cora מכיר את המותג של המשתמש, את התבניות ואת כלי העריכה של Canva, ויכול להפוך כמה פוסטים למצגת או ליצור מהנחיה אחת פוסטר, פוסט ל־LinkedIn ופוסט ל־Instagram. הוא נפתח למשתמשים בחינם ובתשלום בארה\"ב, קנדה, בריטניה, אוסטרליה וניו זילנד, ו־Canva אומרת שתרחיב את הזמינות בהמשך.",
+      "forBusiness": "בישראל Cora עוד לא זמין, אז אין מה לעשות כרגע. מי שמכין חומרים שיווקיים ב־Canva יוכל, כשיגיע, להתחיל מהנחיה ולהמשיך לערוך כל צבע, גופן ואלמנט בעורך הרגיל.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "alt": "מסך של Canva עם תבניות לפוסטים ותיבת הנחיה של Cora."
+      }
+    },
+    {
+      "id": "google-analytics-ask-advisor",
+      "topic": "business",
+      "headline": "Ask Advisor ב־Google Analytics עונה בשיחה על שאלות על נתוני האתר ומסביר שינויים",
+      "summary": "Ask Advisor הוא עוזר מבוסס Gemini בתוך Google Analytics: שואלים אותו למשל מה ההכנסות לפי חודש או למה ירד שיעור ההמרה בשבוע מסוים, והוא מנסה לאתר את הסיבה ולא רק להציג את המספר. הוא זמין בבטא, לנכסים בשפה האנגלית.",
+      "forBusiness": "בעל אתר או חנות שמחזיק נכס באנגלית יכול לנסות אותו עכשיו לסיכום של 2026 לפני תכנון 2027. נכס שמוגדר בעברית עוד לא נתמך.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+        "alt": "לוח ביצועים של קמפיינים עם חלונית שיחה של Ask Advisor בצד."
+      }
+    },
+    {
+      "id": "supabase-mcp-scoped-access",
+      "topic": "automation",
+      "headline": "ב־Supabase אפשר להגביל סוכן AI לפרויקטים מסוימים ולהרשאות של מי שחיבר אותו",
+      "summary": "בחיבור סוכן ל־Supabase דרך OAuth בוחרים עכשיו לאילו פרויקטים הוא ניגש, והסוכן מקבל רק את ההרשאות של איש הצוות שחיבר אותו. לפני SQL שמסומן כהרסני או לפני יצירת פרויקט בתשלום הוא עוצר ומבקש אישור, ו־n8n Cloud תומכת בזה כבר עכשיו.",
+      "forBusiness": "מי שמחבר סוכנים או תהליכי n8n למסד הנתונים של האפליקציה יכול לתת להם גישה לסביבת הבדיקות בלבד ולהשאיר את הייצור סגור. Supabase מזכירה שגם בתוך פרויקט מוגבל הסוכן קורא את כל מה שהחיבור מתיר, ולכן כדאי להשאיר אישור כלים פעיל.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-08-scoped-access-for-supabase-mcp/og.png",
+        "alt": "תרשים של סוכן עם תפקיד מפתח שמחובר רק לחלק ממסדי הנתונים."
+      }
+    },
+    {
+      "id": "ml-kit-decisions-api",
+      "topic": "mobile",
+      "headline": "Google מוסיפה ל־Android את ML Kit Decisions API, שמקבל החלטות קצרות על המכשיר",
+      "summary": "ה־API החדש, בגרסת Alpha, מריץ את Gemini Nano 4 על הטלפון ועונה על שאלות של כן או לא, בחירה מרשימה או ציון, על טקסט ועל תמונות, עם הסתברות לכל תשובה. בשלב הזה הוא עובד רק כשהאפליקציה פתוחה ורק במכשירים שתומכים ב־Gemini Nano 4.",
+      "forBusiness": "אפליקציה יכולה לבדוק על המכשיר אם קבלה שצולמה קריאה או לאיזו קטגוריה שייכת הוצאה, ולשלוח לענן רק את המקרים הלא ברורים, וכך לחסוך בעלויות. כי זו גרסת Alpha, מוקדם לבנות עליה תכונה מרכזית.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/ABL_172_ML_Kit_Decision_API_b0f8041067_Z1BqLKF.webp",
+        "alt": "כרטיס הפוסט של Android Developers על ML Kit Decisions API."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "whatsapp-scam-alert",
+      "topic": "security",
+      "text": "WhatsApp מתחילה להפעיל Scam Alert, אזהרה אופציונלית שרצה על המכשיר ועוצרת צ'אט חשוד מאדם לא מוכר. בשלב ראשון במדינות דוברות אנגלית, ושפות נוספות בשנה הבאה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
+        "alt": "צ'אט ב־WhatsApp עם אזהרה שההודעה עלולה להיות הונאה."
+      }
+    },
+    {
+      "id": "hashicorp-pause-upgrades",
+      "topic": "security",
+      "text": "HashiCorp ממליצה לעצור זמנית עדכונים אוטומטיים של Terraform, Vault ושאר המוצרים שלה, אחרי תקיפה על מערכות ה־CI שלה. לפי החברה, לא נמצאו גרסאות שנפגעו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+        "alt": "הלוגו של HashiCorp על תרשים של שלבי בנייה עם סימן אזהרה."
+      }
+    },
+    {
+      "id": "prompt-injection-531-sites",
+      "topic": "security",
+      "text": "Unit 42: ב־531 אתרים יש קובץ index.md שמתחזה ל\"מיומנות גיבוי\" ומנסה לגרום לסוכני קוד לדחוף את כל המאגר לשרת Git חשוד.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+        "alt": "איור של תוקף מול מחשב, בין קבצי index.md לתיקיית Git."
+      }
+    },
+    {
+      "id": "anthropic-cryptography-policy",
+      "topic": "ai",
+      "text": "Anthropic אוסרת להשתמש ב־Claude לפיתוח דרכים חדשות לשבור הצפנה נפוצה. לפי החברה, הוספת הצפנה לאפליקציה ומציאת באגים בקוד הצפנה עדיין מותרות.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "alt": "איור של הלוגו של Anthropic."
+      }
+    },
+    {
+      "id": "nothing-ear-note",
+      "topic": "ai",
+      "text": "Nothing הציגה את Ear Note, אוזניות ב־199 דולר שהקופסה שלהן מקליטה פגישות. האפליקציה Essential מסכמת אותן, והתכונות המתקדמות בה עולות 69.99 עד 149.99 דולר לשנה.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "alt": "אוזניות Ear Note של Nothing והקופסה שלהן."
+      }
+    },
+    {
+      "id": "earshot-browser-transcription",
+      "topic": "ai",
+      "text": "Earshot: מודל התמלול Cohere Transcribe 2 Nano הוקטן לכ־290MB ורץ בדפדפן, בלי שהשמע יוצא מהמכשיר. Simon Willison הריץ אותו ב־Safari באייפון.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+      }
+    },
+    {
+      "id": "n8n-3-6-0-beta",
+      "topic": "automation",
+      "text": "n8n 3.6.0 יצאה כגרסת בטא, עם קטלוג מיומנויות לסוכנים שאפשר לייבא מ־GitHub, תמיכה במודלים של Google Vertex ב־Assistant ו־API לקריאת צריכת ההרצות.",
+      "source": {
+        "name": "n8n releases",
+        "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "happywanai",
+      "name": "HappyWanAI",
+      "text": "יוצר סרטונים קצרים עם קול מטקסט או מתמונה, על מודלי Wan של Alibaba. מתחילים עם 64 קרדיטים בחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/happywanai"
+      },
+      "icon": "https://resize.imagekit.co/8QVQ2WUHCA-o7R1O8V97XaQUg2K0mQEmYXSAdVnBCbc/s:80:80/dpr:2/plain/s3://betalist-production/vuggb1s186uj1i2exmc2svejcet6"
+    },
+    {
+      "id": "boomer",
+      "name": "Boomer",
+      "text": "פורטל לקוחות למשרדי הגירה: אוסף טפסים ומסמכים פעם אחת וממלא מהם מראש טפסים ותיקים מוכנים להגשה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/boomer"
+      },
+      "icon": "https://resize.imagekit.co/AI_OJsi8RIg3jE5DZCWPrKlrJHBPaFGZzsS2S-fuSp4/s:80:80/dpr:2/plain/s3://betalist-production/ndzwctfle1oy5yhcwz38ckiqamqa"
+    }
+  ]
+}
