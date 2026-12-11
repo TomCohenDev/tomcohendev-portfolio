@@ -15,6 +15,8 @@
     { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "topic": "ai" },
     { "name": "Google for Developers", "url": "https://developers.googleblog.com/feeds/posts/default", "topic": "ai" },
     { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "topic": "ai" },
+    { "name": "Mistral", "url": "https://mistral.ai/news/rss", "topic": "ai" },
+    { "name": "Qwen", "url": "https://qwenlm.github.io/blog/index.xml", "topic": "ai" },
     { "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "topic": "ai" },
     { "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "topic": "ai" },
     { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "topic": "ai" },
