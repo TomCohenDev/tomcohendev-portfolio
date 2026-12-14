@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-14",
+  "stories": [
+    {
+      "id": "claude-duet-ga",
+      "topic": "ai",
+      "headline": "Claude Duet יוצא מתצוגה מקדימה ונפתח בלי רשימת המתנה ביותר מ־150 מדינות",
+      "summary": "Claude Duet, סוכן ה־AI של Anthropic שבודק את המייל, היומן וכלים מחוברים אחרים ולוקח משימות בלי שיבקשו ממנו, יצא ב־10 בדצמבר מתצוגה מקדימה ונפתח למנויי Pro, Max, Ultra ו־Team ביותר מ־150 מדינות. הוא עוד לא זמין באזור הכלכלי האירופי, בבריטניה ובשווייץ, ולפי Anthropic הוא מבקש אישור בערך שליש פחות פעמים, אבל עדיין שואל לפני תשלומים ומחיקות.",
+      "forBusiness": "אם אתם כבר משלמים על Claude, בדקו אם Duet זמין בחשבון שלכם ונסו אותו על המייל והיומן. כדאי להתחיל בהרשאות מצומצמות ולתת אישור קבוע רק לפעולות שגרתיות.",
+      "source": {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries"
+      },
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "סמל האפליקציה Claude Duet: קו שחור מסולסל על עיגול כתום ברקע סגול."
+      }
+    },
+    {
+      "id": "anthropic-490k-interviews",
+      "topic": "research",
+      "headline": "Anthropic ראיינה 490,074 משתמשי Claude: הבקשה הנפוצה ביותר היא AI בטוח יותר",
+      "summary": "באוקטובר 2026 ראיין Claude עבור Anthropic 490,074 משתמשים על מה שהם רוצים מ־AI, והבקשה הנפוצה ביותר הייתה AI בטוח יותר, חוץ מאפריקה ואמריקה הלטינית, שבהן ביקשו בעיקר גישה טובה יותר. 76% ממי שדיברו על השפעה כלכלית על חייהם אמרו ש־AI שיפר את מצבם, אבל יותר מ־80% מהסיפורים על אנשים אחרים היו על מי שנפגע.",
+      "forBusiness": "המשתתפים הם משתמשי Claude, כך שזו לא תמונה של כלל הציבור. מי שעובד באמנות, בעיצוב ובמדיה תיאר את ה־AI כמזיק פי שניים יותר מעובדים בתחומים אחרים, וכדאי לזכור את זה כשמכניסים AI לעבודה של צוות קריאייטיב.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai"
+      },
+      "image": {
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
+        "alt": "שורות של דמויות אנשים מנוקדות תחת הכותרת Your thoughts on AI 2026."
+      }
+    },
+    {
+      "id": "astra-video-by-code",
+      "topic": "ai",
+      "headline": "GPT-6.3 Astra מכין סרטוני אנימציה בעזרת קוד, לפי ניסויים של Simon Willison",
+      "summary": "Simon Willison ביקש מ־GPT-6.3 Astra Ultra באפליקציית ChatGPT סרטון, והמודל יצר שש תמונות במחולל התמונות של OpenAI וכתב מנוע אנימציה ב־C++ שהרכיב מהן סרטון של 30 שניות. לפי Willison, OpenAI הפסיקה השנה את מודל הווידאו Sora, ו־Astra בולט גם בבניית מודלים בתלת־ממד.",
+      "forBusiness": "סרטון קצר לרשתות אפשר לנסות להכין כבר עכשיו מתוך ChatGPT, בלי כלי וידאו נפרד. אם אתם עובדים בו על חומר של לקוחות, בדקו מה שמור בזיכרון: Willison מצא שהמודל הכניס לשיחה פרטים משיחות קודמות בלי שביקש.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      "image": {
+        "url": "https://static.simonwillison.net/static/2026/triptych.jpg",
+        "alt": "שלוש תמונות מהסרטון: שקנאי רוכב על אופניים במים וחתול בוכה מחזיק טלפון."
+      },
+      "continues": {
+        "date": "2026-12-12",
+        "id": "gpt-6-3-astra",
+        "headline": "OpenAI משיקה את GPT-6.3 Astra: מבין וידאו ושמע ישירות, ומכסת השימוש ב־ChatGPT גדלה פי 3"
+      }
+    },
+    {
+      "id": "google-business-profile-booking-off",
+      "topic": "business",
+      "headline": "בפרופיל העסק ב־Google אפשר עכשיו לכבות בעצמכם ספק הזמנות או תורים",
+      "summary": "Google הודיעה שמסעדות ועסקים שמקבלים הזמנות או תורים יכולים לכבות ספק הזמנות מסוים ישירות מלוח הבקרה של Google Business Profile, בלי לבקש מהפלטפורמה לנתק את החיבור. באותו עדכון נוסף Facebook Messenger כאפשרות צ'אט לצד WhatsApp והודעות טקסט, וקישורי הזמנת אוכל של מסעדות מציגים עכשיו את הלוגו שלהן.",
+      "forBusiness": "אם בפרופיל שלכם מופיע כפתור של פלטפורמת הזמנות שאתם כבר לא עובדים איתה, או שגובה עמלה שאתם לא רוצים לשלם, אפשר להסיר אותו בעצמכם. זה זמן טוב לבדוק אילו כפתורים מופיעים לעסק שלכם ב־Search וב־Maps.",
+      "source": {
+        "name": "PPC Land",
+        "url": "https://ppc.land/google-hands-local-businesses-the-off-switch-for-their-booking-partners/"
+      },
+      "image": {
+        "url": "https://ppc.land/content/images/size/w1200/2026/12/google-business-profile-booking-provider-off-switch-supper-club-toggle-panel-dark-clerk-desk.jpg",
+        "alt": "איור של אישה שמכבה מתג בלוח בכניסה למסעדה, ולידה שורת פקידים עם טלפונים."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "flux-3-1-video",
+      "topic": "ai",
+      "text": "Black Forest Labs השיקה את FLUX 3.1 Video, שמשלב תמונות, קטעי וידאו ושמע בבקשה אחת לסרטון עם סאונד ושומר על מראה המוצר בין שוטים.",
+      "source": {
+        "name": "Black Forest Labs",
+        "url": "https://bfl.ai/blog/flux-3-1-video"
+      },
+      "image": {
+        "url": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
+        "alt": "קולאז' של תמונות שנוצרו במודל, ובמרכזו כדור טניס עם הכיתוב FLUX 3."
+      }
+    },
+    {
+      "id": "firebase-apple-sdk-13-3",
+      "topic": "mobile",
+      "text": "Firebase Apple SDK 13.3.0 מתקן קריסה של אימות בטלפון באפליקציות SwiftUI ומוסיף ל־Firebase AI Logic תוויות לתמונות מצורפות.",
+      "source": {
+        "name": "Firebase",
+        "url": "https://firebase.google.com/support/release-notes/ios"
+      }
+    },
+    {
+      "id": "shot-scraper-video",
+      "topic": "ai",
+      "text": "Simon Willison הוסיף ל־shot-scraper פקודת video שמקליטה סרטון של אתר לפי רצף פעולות בקובץ YAML, בפורמט שסוכני AI יכולים לכתוב.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+      }
+    },
+    {
+      "id": "hcp-terraform-breach",
+      "topic": "security",
+      "text": "HashiCorp אישרה שהפריצה ל־HCP Terraform פגעה בחלק מהלקוחות והשירות עדיין מושבת; גרסאות Terraform ו־Vault שמותקנות אצלכם לא נפגעו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+    },
+    {
+      "id": "tracebit-games-ai-agents",
+      "topic": "security",
+      "text": "Tracebit שתלה משחקים כמו Tetris בסביבת AWS, וסוכני AI תוקפים השלימו 21% פחות יעדים ועבדו פי 2.7 יותר זמן.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "jiffylang",
+      "name": "JiffyLang",
+      "text": "מתרגם אתר לשפות אחרות בעזרת AI דרך סקריפט אחד או תוסף WordPress, בלי שינויי DNS, ושומר את התרגום מעודכן.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/jiffylang"
+      },
+      "icon": "https://resize.imagekit.co/cNWtCsW5xoFRyO2rb2Sa0M0QnEwfMjr7BoN00-Pn1BM/s:80:80/dpr:2/plain/s3://betalist-production/cac94nxxdj96we1pjyi0zd0whp6a"
+    },
+    {
+      "id": "hisably",
+      "name": "Hisably",
+      "text": "מעקב הוצאות בצ'אט ב־Telegram: שולחים צילום קבלה או תשלום, והוא מזהה סכום, תאריך, בית עסק וקטגוריה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/hisably"
+      },
+      "icon": "https://resize.imagekit.co/dV-lAzsCrOEhy8v_oUk5WGTrHFyQD8EOy0wcC_bE-q4/s:80:80/dpr:2/plain/s3://betalist-production/jqqabxuqu5t4rrjzalv6nq561ptx"
+    },
+    {
+      "id": "melpapp",
+      "name": "MelpApp",
+      "text": "פלטפורמת עבודה משותפת בין ארגונים עם תרגום בזמן אמת, שיחות וידאו והודעות במקום אחד.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/melp"
+      },
+      "icon": "https://resize.imagekit.co/3z9H2V9-M98ItiEsq_5hwciuUD2KLZ4Htrmo0oGhVQI/s:80:80/dpr:2/plain/s3://betalist-production/j81ulgey2laaz151ce8g7nzdrd70"
+    },
+    {
+      "id": "imagey",
+      "name": "imagey",
+      "text": "כלים בדפדפן לשינוי גודל, דחיסה, חיתוך והמרה של תמונות בין JPG, PNG, WebP, AVIF ו־PDF, כולל עריכת EXIF.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/imagey"
+      },
+      "icon": "https://resize.imagekit.co/ov-K3r6QlsojEwGVZzOBaqzDqFpzzwyZTL44iZhiRSU/s:80:80/dpr:2/plain/s3://betalist-production/1ahq0u85tro1cesuy671dk966l5t"
+    },
+    {
+      "id": "audioclear-ai",
+      "name": "Audioclear AI",
+      "text": "מנקה רעשים והד מהקלטות אודיו ווידאו בדפדפן, ומפריד שירים לערוצים נפרדים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/audioclear-ai"
+      },
+      "icon": "https://resize.imagekit.co/o1ci5erg_teacAGPl9ppukhEcyrqiW1mflwgkNCNl3Y/s:80:80/dpr:2/plain/s3://betalist-production/skg4qbwxf6cp405t66w32qjrt6xz"
+    },
+    {
+      "id": "vigilhold",
+      "name": "Vigilhold",
+      "text": "אבטחה לשרתי Linux שעוצרת התקפות אוטומטית בגבולות שקובעים לכל שרת, ומסבירה כל פעולה בשפה פשוטה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/vigilhold"
+      },
+      "icon": "https://resize.imagekit.co/49wrJbh5ad-Dk_3rtaFFcCHrdkoDXLoyalPlLt4mW4U/s:80:80/dpr:2/plain/s3://betalist-production/01rbvvnwshrqd0z9cw4p3r7lgkfw"
+    },
+    {
+      "id": "ai3d-studio",
+      "name": "AI3D Studio",
+      "text": "יוצר מודלים בתלת־ממד מתמונה, מטקסט, מכמה צילומים או משרטוט, ומאפשר לערוך ולייצא אותם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ai3d-studio"
+      },
+      "icon": "https://resize.imagekit.co/ziBubhVqvobo_6-MqeGWVtjTip8zGDzuSgcy1a89rIc/s:80:80/dpr:2/plain/s3://betalist-production/hvu5lvlgbs9oq1v67nlhmrcj6a1f"
+    },
+    {
+      "id": "raytonica",
+      "name": "Raytonica",
+      "text": "נגן וידאו וספריית מדיה ל־Mac שמאפשר לעבור על צילומים מהר עם המקלדת, כולל ProRes, HEVC ו־AV1, וחיפוש חזותי.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/raytonica"
+      },
+      "icon": "https://resize.imagekit.co/9rRAfGfZkeJ6bUcayG0ydRtL7F8u8fxrz_FwhylhMVs/s:80:80/dpr:2/plain/s3://betalist-production/h63ux8gddd0jc8cpxyx9ovgc88xy"
+    }
+  ]
+}
