@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-16",
+  "stories": [
+    {
+      "id": "firebase-ai-logic-security",
+      "topic": "mobile",
+      "headline": "Firebase מפרסמת מדריך להגנה על תכונות AI באפליקציות מפני ניצול וחשבונות מפתיעים",
+      "summary": "צוות Firebase פרסם מדריך עם שש שכבות הגנה לאפליקציות שמשתמשות ב־Gemini דרך Firebase AI Logic, ב־iOS, Android, ווב, Flutter ו־Unity: בלי מפתח API בתוך האפליקציה, אימות שהבקשה מגיעה מהאפליקציה האמיתית, מכסה לכל משתמש ותקרת הוצאה חודשית. לפי Firebase, ב־21 בינואר 2027 תופעל לצמיתות הבדיקה App Check בכל הפרויקטים שדחו אותה, ואי אפשר יהיה לבטל אותה.",
+      "forBusiness": "אם באפליקציה שלכם יש צ'אט או תכונת AI, בקשו מהמפתח לעבור על הרשימה לפני ינואר, ובמיוחד להגדיר תקרת הוצאה ומכסה לכל משתמש. בלי זה, מי שמנצל את האפליקציה יכול לייצר לכם חשבון גבוה.",
+      "source": {
+        "name": "Firebase",
+        "url": "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps"
+      },
+      "image": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/first-class-blog.appspot.com/o/blog-assets%2F2026%2F12%2Fsecure-gemini-api-client-apps%2Fog%2Fog-secure-gemini-api-client-apps.png?alt=media",
+        "alt": "כרטיס של Firebase עם הכותרת על שש שכבות אבטחה ל־Firebase AI Logic."
+      }
+    },
+    {
+      "id": "claude-widgets-mobile",
+      "topic": "ai",
+      "headline": "Claude בונה ווידג'טים למסך הבית ב־iPhone וב־Android לפי תיאור במילים",
+      "summary": "Anthropic הוסיפה ל־Claude אפשרות ליצור ווידג'טים למסך הבית: מתארים בצ'אט מה רוצים, Claude בונה אותו, והוא מופיע ברשימת הווידג'טים של הטלפון בלי לעבור בחנות אפליקציות. הווידג'ט יכול להיעזר באפליקציה או באתר שחוברו ל־Claude, והתכונה זמינה למנויי Pro, Max ו־Ultra ב־Android 12 ומעלה וב־iOS 26.4 ומעלה.",
+      "forBusiness": "מנהל שכבר משלם על Claude יכול לנסות ווידג'ט פשוט, למשל תצוגה של נתון שבודקים כל בוקר. זה לא מחליף אפליקציה ללקוחות, כי הווידג'ט נשאר בטלפון של מי שבנה אותו.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      }
+    },
+    {
+      "id": "cma-whatsapp-ai-agents",
+      "topic": "automation",
+      "headline": "הרגולטור הבריטי מורה ל־Meta לאפשר שוב סוכני AI של חברות אחרות ב־WhatsApp",
+      "summary": "רשות התחרות של בריטניה (CMA) הורתה ל־Meta לאפשר לסוכני AI של חברות אחרות לפעול ב־WhatsApp בזמן שהיא ממשיכה בחקירת תחרות, אחרי ש־Instinct נאלצה להפסיק לשרת משתמשים באפליקציה מ־14 בדצמבר. Meta מתנגדת וטוענת שהאיסור על צ'אטבוטים כלליים ב־WhatsApp Business API חל על כל עוזרי ה־AI, כולל Muse שלה.",
+      "forBusiness": "ההוראה חלה על בריטניה, ובשאר העולם המדיניות של Meta בעינה. בוט שעונה ללקוחות על נושאי העסק, כמו הזמנות ותורים, לא נפגע מהאיסור, שחל על עוזרים כלליים.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      },
+      "continues": {
+        "date": "2026-12-12",
+        "id": "whatsapp-personal-agents-restriction",
+        "headline": "WhatsApp מגבילה סוכני AI אישיים מ־14 בדצמבר, ו־Instinct ו־Twin יוצאים מהאפליקציה"
+      }
+    },
+    {
+      "id": "n8n-workflows-in-skills",
+      "topic": "automation",
+      "headline": "ב־n8n אפשר לחבר Workflow קבוע למיומנות של סוכן, כדי שהשלב החשוב יתבצע תמיד",
+      "summary": "n8n מאפשרת עכשיו, בתצוגה מקדימה, לסמן בתוך ההוראות של מיומנות (skill) Workflow מסוים, וכשהסוכן משתמש במיומנות הוא מקבל את ה־Workflow ככלי ומפעיל אותו באותו אופן בכל פעם. זה עובד בסוכנים של n8n, ב־n8n Assistant ובלקוחות MCP שתומכים בהרחבת המיומנויות, רק למיומנויות של פרויקט, וה־Workflow משתמש בחיבורים שלו בלי שהמודל רואה את פרטי הגישה.",
+      "forBusiness": "סוכן שעונה ללקוחות יכול לבדוק סטטוס הזמנה דרך Workflow שכבר עובד אצלכם, במקום לנחש. n8n עצמה ממליצה לא להסתמך על זה בסביבת ייצור עד שהתכונה תצא מתצוגה מקדימה.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/workflows-in-your-skills/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/workflows-in-skills-blog-header-2.png",
+        "alt": "איור כותרת של n8n על חיבור Workflows למיומנויות של סוכנים."
+      }
+    },
+    {
+      "id": "gemini-mac-computer-use-free",
+      "topic": "ai",
+      "headline": "Gemini ל־Mac מפעיל את המחשב בשבילכם גם בלי מנוי בתשלום, בינתיים לא בישראל",
+      "summary": "Google פתחה את הפעלת המחשב באפליקציית Gemini ל־macOS לחשבונות אישיים בחינם, באנגלית, למשתמשים מעל גיל 18 בארה\"ב, בהודו, ביפן ובקוריאה; עד עכשיו היא הייתה רק למנויי AI Plus, Pro ו־Ultra. Gemini עובד בחלון ברקע עם תצוגה חיה, למשל ממלא טפסים באתר לפי PDF או משווה הצעות מחיר למשלוח, והאפליקציה מתחברת עכשיו גם ל־Mail, Notes, Calendar ו־Messages של Apple.",
+      "forBusiness": "בישראל אין עדיין גישה חינמית, אז אין מה לעשות כרגע. כדאי לרשום לעצמכם משימות מחשב חוזרות, כמו העתקת נתונים מקבצים לטפסים, כי לשם הכלים האלה מכוונים.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
+        "alt": "אפליקציית Gemini פתוחה על מחשב Mac."
+      }
+    },
+    {
+      "id": "openai-frontier-gap",
+      "topic": "research",
+      "headline": "נתוני OpenAI: הפער בשימוש ב־AI בין החברות המובילות לחברה טיפוסית גדל ל־8.1",
+      "summary": "לפי נתוני השימוש של OpenAI בארגונים, חברות טיפוסיות יותר מהכפילו את השימוש ב־AI בשנה האחרונה, אבל ה־10% המובילות מייצרות פי 8.1 יותר תוכן למשתמש פעיל, לעומת פי 4.9 במאי. בנובמבר 2026 הגיעו 76% מהפלט בארגונים ממוצרים של סוכנים כמו Codex ו־ChatGPT Work, לעומת 38% חצי שנה קודם.",
+      "forBusiness": "הנתונים מגיעים מלקוחות של OpenAI ולא משקפים עסקים קטנים בישראל, אבל המגמה ברורה: היתרון עובר למי שמעביר לסוכנים משימות שלמות ולא רק שואל שאלות. כדאי לבחור תהליך אחד בעסק ולנסות להעביר אותו כולו.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/enterprise-ai-in-2027"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+        "alt": "כרטיס סגול עם כותרת הדוח של OpenAI על הפער בשימוש ב־AI בין חברות."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "androidx-biometric-1-4",
+      "topic": "mobile",
+      "text": "Google הוציאה את AndroidX Biometric 1.4.0 וספרייה חדשה ל־Compose: זיהוי טביעת אצבע ופנים ישירות מהמסך, עד ארבעה כפתורי חלופה כמו סיסמה או קוד QR.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/ABL_170_Refreshed_Android_X_Biometric_Libraries_Blog_DESIGN_Header_and_metadataai_17a76cfc68_ZGiPW9.webp",
+        "alt": "איור כותרת של Android על ספריות הזיהוי הביומטרי המחודשות."
+      }
+    },
+    {
+      "id": "android-cli-skills",
+      "topic": "mobile",
+      "text": "Android CLI מאפשר עכשיו לסוכני קוד לקרוא קריסות מ־Crashlytics ולצייר מסכי Compose בלי אמולטור, ומאגר המיומנויות של Android עבר את 40.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/ABL_186_1_24313f7522_LhuQg.webp",
+        "alt": "איור כותרת של Android על העדכונים ב־Android CLI."
+      }
+    },
+    {
+      "id": "apple-27-4-betas",
+      "topic": "mobile",
+      "text": "Apple פתחה למפתחים את גרסאות הבטא של iOS 27.4, iPadOS 27.4, macOS 27.4 ו־watchOS 27.4, וממליצה לבדוק את האפליקציות עליהן.",
+      "source": {
+        "name": "Apple Developer",
+        "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4"
+      }
+    },
+    {
+      "id": "gemini-decision-2",
+      "topic": "ai",
+      "text": "Google השיקה את Gemini Decision 2, מודל שמסווג טקסט, תמונות, שמע, וידאו ו־PDF מהר יותר מהגרסה הקודמת, ב־0.10 דולר למיליון טוקנים בקלט ובלי תשלום על פלט.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+        "alt": "איור ההשקה של Gemini Decision 2."
+      }
+    },
+    {
+      "id": "google-flow-agent",
+      "topic": "ai",
+      "text": "הסוכן ב־Google Flow בונה עכשיו סרטונים של עד 60 שניות עם כמה שוטים, קריינות ומוזיקה בשיחה אחת; גישה מוקדמת למנויי Google AI Ultra במחשב.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+        "alt": "איור ההשקה של הסוכן החדש ב־Google Flow."
+      }
+    },
+    {
+      "id": "google-atlas-2",
+      "topic": "research",
+      "text": "דוח ATLAS 2.0 של Google, על 60 מיליון שיחות AI ב־151 מדינות: בני 18 עד 34 משתמשים ב־AI פי שניים מבני 45 עד 64, ובמדינות OECD החציון הוא 43% מהמבוגרים.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.width-1300.png",
+        "alt": "איור כותרת של דוח ATLAS 2.0 של Google."
+      }
+    },
+    {
+      "id": "supabase-antigravity-plugin",
+      "topic": "automation",
+      "text": "תוסף של Supabase זמין ב־Antigravity: הסוכן יוצר פרויקטים, מריץ שאילתות ו־migrations וקורא לוגים בלחיצה אחת, בלי להגדיר MCP ידנית.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-16-supabase-plugin-antigravity-marketplace/og.png",
+        "alt": "כרטיס ההכרזה של Supabase על התוסף ל־Antigravity."
+      }
+    },
+    {
+      "id": "n8n-3-7-0",
+      "topic": "automation",
+      "text": "n8n 3.7.0 יצאה: ה־Assistant תומך עכשיו במודלים דרך Amazon Bedrock, Google Vertex AI ו־Microsoft Foundry, ונוספו הרשאות לגישה של סוכנים לצ'אט ב־Slack.",
+      "source": {
+        "name": "n8n releases",
+        "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.0"
+      }
+    },
+    {
+      "id": "nemesiis-worm",
+      "topic": "security",
+      "text": "ESET: תולעת סורקת את האינטרנט ומדביקה שרתי IIS עם ASP.NET דרך הפרצה הקריטית NemesIIS. מי שלא התקין את עדכון דצמבר של Microsoft צריך לעשות זאת עכשיו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      }
+    },
+    {
+      "id": "citrix-ai-agent-attack",
+      "topic": "security",
+      "text": "סוכן AI תוקף ניצל פרצה קריטית ב־Citrix NetScaler SVM, שתוקנה בשבוע שעבר, וגנב הגדרות במשך שש שעות. מי שמנהל NetScaler צריך לעדכן ולחסום את ממשק הניהול.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
+        "alt": "איור על תקיפה של סוכן AI על מערכות Citrix."
+      }
+    },
+    {
+      "id": "ai-hulud-coding-agents",
+      "topic": "security",
+      "text": "וירוס בשם AI-Hulud משנה קובצי הוראות לסוכני קוד כמו Agents.md ו־Claude.md, גונב פרטי גישה ומתפשט בין מאגרים; עד כה נפגעו 385 מאגרים.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      }
+    },
+    {
+      "id": "ios-27-3-private-relay",
+      "topic": "security",
+      "text": "iOS 27.3 החזיר באג שבו iCloud Private Relay חושף את כתובת ה־IP האמיתית של המכשיר דרך WebTransport, באג ש־Apple תיקנה באוגוסט.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN4tkekO8jaS3jwHrsY-hNnexOc4ue0Ow8k5Na_smjVcf4yDMwdirS_EDFfX-MxwKIQDB_MmFWM7_dK-RuA4djeLOe7KWHkI2I-f8fDz70cLxwdPM0soO4t1f_RXJYdAJtzaifq186n9wJFlfGimey1BRttpNWlVAu1tcXRgzpG5Xmx8jAJdtMgaMMZiCT/s1600/apple-ips.jpg",
+        "alt": "איור על דליפת כתובות IP במכשירי Apple."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "migaru",
+      "name": "Migaru",
+      "text": "CRM שמתעדכן לבד מ־Gmail, Outlook, היומן ו־Slack, מסכם שיחות ב־Zoom, Meet ו־Teams ומכין טיוטת מעקב; 62 דולר למשתמש בחודש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/migaru"
+      },
+      "icon": "https://resize.imagekit.co/ed0JxyQ1P0Xg53W6kdaBlpLJF4GbjYCrOy-Sn-oYv7g/s:48:48/dpr:2/plain/s3://betalist-production/8uazjb8h6lqoftwr7mxsp9jt3r64"
+    },
+    {
+      "id": "mergehand",
+      "name": "Mergehand",
+      "text": "מעביר משימת פיתוח מכרטיס ועד בקשת מיזוג: מציע תוכנית, מחכה לאישור, כותב ובודק את הקוד, ופותח PR רק אחרי אישור שני.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/mergehand"
+      },
+      "icon": "https://resize.imagekit.co/T4SQB2Q3GVSgngvUwVMjbUS8kSlRK6y9AHu6zf-48-s/s:48:48/dpr:2/plain/s3://betalist-production/amjhdr7z7y3exx1wg2kqg85b4lof"
+    },
+    {
+      "id": "openness",
+      "name": "Openness",
+      "text": "סורק שרתי Linux ו־Windows דרך SSH ו־WinRM ומציג עדכוני אבטחה חסרים; קוד פתוח, וחינם עד 20 שרתים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/openness"
+      },
+      "icon": "https://resize.imagekit.co/Uq1BabgEq5_8H7__elYuaKUNlfgXlGQq6W-b305_HBM/s:44:44/dpr:2/plain/s3://betalist-production/91fehx7yk9dq85xy1rglzb9632jb"
+    },
+    {
+      "id": "ghostguard",
+      "name": "GhostGuard",
+      "text": "תוסף דפדפן ואפליקציה שבודקים קישורים, אתרים והודעות חשודים ומזהירים לפני שמקלידים סיסמה או פרטי תשלום.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ghostguard"
+      },
+      "icon": "https://resize.imagekit.co/ZEuRFidKyiBlBHvfKPbJAm82LrWHUDohkxWDQOls3DU/s:48:48/dpr:2/plain/s3://betalist-production/ttxv34ndkwv805bfab75l208xqim"
+    },
+    {
+      "id": "preppit",
+      "name": "Preppit",
+      "text": "אוסף הערות בקול ובכתב על מסמכים, מצגות ודפי HTML, מצמיד כל הערה למקום שלה ומעביר את הסקירה לאדם או ל־AI.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/preppit"
+      },
+      "icon": "https://resize.imagekit.co/Xnt4biGnbJhWY4CkPZACn7VZIwkMwX4r3mjXglEeuJc/s:48:48/dpr:2/plain/s3://betalist-production/zbi5tf8z3qjgesi9yli7l5k8r7s7"
+    },
+    {
+      "id": "evnoder",
+      "name": "EVNoder",
+      "text": "מערכת לניתוב משימות בין מחלקות לפי תרשים שבונים על קנבס, עם הרשאות לכל תחנה ותיעוד מלא; בווב ובאפליקציה ל־Windows.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/evnoder"
+      },
+      "icon": "https://resize.imagekit.co/keiT9MRoC6mAac5juDuskNKPn3jLgnDUsyU-zDEj37Q/s:48:48/dpr:2/plain/s3://betalist-production/j3xwj15pu0hid4i0ry678evp1l5f"
+    },
+    {
+      "id": "altitude",
+      "name": "Altitude",
+      "text": "חשבון עסקי בדולר ובאירו שאפשר לפתוח מיותר מ־200 מדינות בלי חברה אמריקאית, עם תשלומים בינלאומיים וכרטיסי אשראי לעסק.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/altitude"
+      },
+      "icon": "https://resize.imagekit.co/32xVHyGs3sVFBvJKjNVzA4xPaOpRJzI10sQgyR7S1cQ/s:48:48/dpr:2/plain/s3://betalist-production/ew1ti0yc5g88zct2rzoi1w0i4b8p"
+    },
+    {
+      "id": "town-demand",
+      "name": "Town Demand",
+      "text": "מראה לעסקי שירות לבית איפה יש ביקוש בחיפוש של Google ומעט מתחרים, ב־81 תחומים ו־386 שווקים בארה\"ב.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/town-demand"
+      },
+      "icon": "https://resize.imagekit.co/3bBRnjW8f9FJmlBSx6xESuTKx4ocSaG266iBFBhFdBc/s:48:48/dpr:2/plain/s3://betalist-production/bon2hvmb876iwb6z505lrdi245q6"
+    }
+  ]
+}
