@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-20",
+  "stories": [
+    {
+      "id": "gemini-for-business-workspace-plans",
+      "topic": "ai",
+      "headline": "סוכן Gemini נכלל עכשיו במסלולי Google Workspace Business, בלי רישיונות נפרדים",
+      "summary": "Google מכניסה את Gemini for business, העוזר שמבצע משימות בכמה שלבים, למסלולי Business Starter, Standard ו־Plus של Workspace; ב־Standard וב־Plus הוא עובד גם בתוך Gmail, Docs, Drive ו־Calendar ועם מכסות שימוש גבוהות יותר. ההפצה הדרגתית ונמשכת עד ינואר 2027: אצל לקוחות חדשים הגישה נפתחת מעצמה, ואצל לקוחות קיימים מנהל צריך לאשר פעם אחת.",
+      "forBusiness": "אם העסק על Workspace Business, מנהל המערכת יכול לבדוק ב־admin.google.com, תחת AI and agents ואז Settings, אם האפשרות כבר הגיעה. כדאי לקרוא קודם את התנאים: Google Vault ו־Data Regions לא חלים על השירות בהשקה.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "topic": "ai",
+      "headline": "Google משיקה את Gemini Helium, מודל מהיר וזול יותר למשימות בכמות גדולה",
+      "summary": "לפי Google, המודל מגיע לרמה של Gemini Hydrogen עם יותר מ־40% פחות טוקנים בפלט, ובמבחן האוטומציות העסקיות AutomationBench של Zapier קיבל 52.0%. המחיר הוא 1.50 דולר למיליון טוקנים בקלט ו־7.50 דולר למיליון בפלט, והוא זמין ב־Gemini API, ב־Google AI Studio, באפליקציית Gemini וב־Gemini for business.",
+      "forBusiness": "מי שמריץ אוטומציות או צ'אטבוט על Gemini דרך API יכול לבדוק אם Helium מוזיל את החשבון בלי לפגוע בתשובות. באפליקציית Gemini הוא מגיע בלי לעשות דבר.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+        "alt": "כרזת ההשקה של Gemini Helium על רקע סגול כהה."
+      }
+    },
+    {
+      "id": "meta-muse-interests",
+      "topic": "ai",
+      "headline": "Meta תתאים מודעות ב־Facebook וב־Instagram לפי השיחות עם Muse, לא לפני 31 במרץ",
+      "summary": "מחבר חדש בשם Interests מסכם מתוך השיחות של משתמש עם Muse את תחומי העניין והעדפות הקנייה שלו, ומשתף את הסיכום, לא את השיחות עצמן, עם Facebook ו־Instagram. אצל משתמשים חדשים הוא פועל כברירת מחדל, אפשר לערוך או לכבות אותו בהגדרות, ו־Meta אומרת שלא תשתמש בו למודעות לפני 31 במרץ.",
+      "forBusiness": "למפרסמים ב־Meta זה עשוי לשנות בהמשך את הדרך שבה מודעות מגיעות לקהל, אבל כרגע אין מה לשנות בקמפיינים. כדאי לעקוב אחרי מה ש־Meta תפרסם למפרסמים לקראת מרץ.",
+      "source": {
+        "name": "Meta",
+        "url": "https://muse.ai/blog/muse-interests-connector"
+      }
+    },
+    {
+      "id": "workspace-studio-approvals",
+      "topic": "automation",
+      "headline": "ב־Workspace Studio אפשר לעצור אוטומציה ולחכות לאישור שלכם לפני שלב רגיש",
+      "summary": "Google הוסיפה ל־Workspace Studio מתג שמחייב את אישורכם לפני שלב מסוים בתהליך, למשל שליחת מייל החוצה, וההרצה ממתינה עד שתאשרו. בנוסף אפשר להפעיל תהליך לפי תווית Gmail שיצרתם, ולהוסיף לשלב webhook עד 50 כותרות HTTP, כמו מפתח API, שנשמרות מוצפנות ולא מופיעות ביומני ההרצה.",
+      "forBusiness": "אפשר לתת ל־AI לנסח תשובות ללקוחות ולשלוח אותן רק אחרי שמישהו מאשר. שימו לב: הפעלה לפי תווית עובדת רק כשמסנן Gmail מסמן מייל חדש, לא כשמוסיפים תווית ידנית.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifW8iD1aHyptZLJIjai-X3HwC1gnf5tQBKHpZGWHGul5KzmBO-_CoFjnyVm7yJ_2hi-3ucgKF-syPCYxaaz3RrZbwSdhjpAhDrwUuicRWFa0FQXkZwWaLuJrXwZjHOZD30h_9rdwEovNJp0YS2cIG4zC9zxNqHJLG8fX1L_lEuHljgLbw0rHgkob9zeXc/w1200-h630-p-k-no-nu/More%20control%20over%20Workspace%20Studio%20flows%20with%20per-step%20approvals,%20custom%20Gmail%20label%20triggers,%20and%20webhook%20headers%20-%207448%20-%201.png",
+        "alt": "תהליך ב־Workspace Studio שבו שלב שליחת התשובה מסומן כדורש אישור."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "fake-meta-muse-apps",
+      "topic": "security",
+      "text": "חמש אפליקציות מזויפות של Meta Muse ב־App Store גנבו חשבונות Facebook גם עם אימות דו־שלבי. מי שהתקין: למחוק, לנתק חיבורים אחרים ולהחליף סיסמה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+        "alt": "מסך של אפליקציה מזויפת עם כפתור התחברות ל־Facebook."
+      }
+    },
+    {
+      "id": "anthropic-blocks-pretraining-research",
+      "topic": "ai",
+      "text": "Anthropic: החל ממודל Opus הבא, Claude יחסום עבודה על אימון מודלי שפה, כמו pretraining וארכיטקטורות. מי שנחסם יוכל להמשיך במודל קודם.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      }
+    },
+    {
+      "id": "google-vids-docs-to-video",
+      "topic": "ai",
+      "text": "Google Vids הופך מסמך Docs או PDF לסרטון של 30 שניות עד 3 דקות, לבחירה סיכום, הצגה או מדריך, ומכניס לסרטון את התמונות מהמסמך.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html"
+      }
+    },
+    {
+      "id": "google-chat-agents-streaming",
+      "topic": "automation",
+      "text": "ה־API של Google Chat תומך עכשיו בהזרמת הודעות ובשיחות נפרדות, כך שאפשר לבנות בצ'אט סוכני AI שעונים בזמן אמת ב־web, ב־Android וב־iOS.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiaJPvWFRaOwHTA2jh0VNCeeaZybQfnwMEf9dOTbJLIDGo-nfbGw3-DSwgJclErvI27LqSfEU9iHUnTMbH61FD4ocXzNt5YYxAILTK640sPqtcZjBnaYIeXNDwiUf7D6_bS5urYd7i7GBjO-CLli7nWWL9mYO4vxzhCY_ud01Q5AXJS4_ml5ZOhJz8jxI/w1200-h630-p-k-no-nu/AI%20agents%20in%20Google%20Chat%20now%20support%20message%20streaming%20and%20sessions%20for%20an%20improved%20experience%20-%207293%20-%207294%20-%201.png",
+        "alt": "סוכן AI שעונה בשיחה ב־Google Chat."
+      }
+    },
+    {
+      "id": "sheets-filter-only-button",
+      "topic": "automation",
+      "text": "ב־Google Sheets בדפדפן נוסף כפתור Only לתפריט הסינון: לחיצה אחת מציגה רק ערך אחד, בלי לבטל ידנית את שאר הסימונים.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdYOWGZz1D6V7aA4BN3XiMB3RwWMxjasn5dHhnnNM60kUdL4j1jkg7CvtLn0FREBefgMMaqCrQ2boBqC_vdtSo9W-cAJpSpFlsdk7aBxOgXxxP6OL2km8zPTtKUYsJcKN75bjCxZyzjgHHB1R0Huu4EVRGcIK6tEnN32yJDwjvyTJcOJwNJCuXjE6he-8/w1200-h630-p-k-no-nu/Filter%20data%20to%20a%20single%20value%20in%20one%20click%20in%20Google%20Sheets.gif",
+        "alt": "תפריט הסינון ב־Google Sheets עם כפתור Only ליד כל ערך."
+      }
+    },
+    {
+      "id": "meet-calls-in-gmail-ios",
+      "topic": "automation",
+      "text": "משתמשי Workspace יכולים להתקשר ולענות לשיחות 1:1 של Google Meet מלשונית Meet באפליקציית Gmail ל־iOS; ל־Android ול־web זה יגיע בהמשך.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiewuKXsknd1OwbEv6oPQOWriNHPJykcApFiZSIpPBHyZ5CVC8fSS9AMgknkM6KrvPIA-DxFQO0GhnfYgRdT7rZ0hlYWjvQyeZUcZP6mnUjzYSKb8TQECsJowZhnu5PJ8PFqcwaVfQkiF5wVHBwuTNZoMiv81PNy5M8BbiEtux_dbNuWmaI7y1BbzoXOYA/w1200-h630-p-k-no-nu/Make%20and%20receive%201-1%20Google%20Meet%20calls%20in%20the%20Gmail%20iOS%20app%20-%207249.png",
+        "alt": "לשונית Meet באפליקציית Gmail ל־iPhone עם שיחה אחד על אחד."
+      }
+    },
+    {
+      "id": "markdown-docs-drive-mobile",
+      "topic": "automation",
+      "text": "קובצי Markdown נפתחים, נערכים ומשותפים עכשיו גם באפליקציות Google Docs ו־Google Drive ל־Android ול־iOS.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvdhB5kU0XvSPohx8AuwGNQ11oV0FXPeEhcUDo4Rljl2i_JA5tVqBDh_6PXSzmeSMNPqBYgcP_rXvIfMiJSxHZiJss9Emy0ib1ivrePCIpqzDtbfUGtCKZP64dNAQWvCpLm-y1rFnNa_8It7Wir49D1T1gzypYHntmNcZnU33Dhh1p7Ld2gj3jW8CY530/w1200-h630-p-k-no-nu/View,%20edit,%20and%20collaborate%20on%20Markdown%20(.md)%20files%20natively%20on%20Google%20Docs%20and%20Drive%20mobile%20apps%20-%207446.png",
+        "alt": "קובץ Markdown פתוח לעריכה באפליקציית Google Docs בטלפון."
+      }
+    },
+    {
+      "id": "calendar-other-time-zone",
+      "topic": "automation",
+      "text": "ב־Google Calendar בדפדפן אפשר להציג את היומן זמנית באזור זמן אחר, בלי לשנות את אזור הזמן הראשי ואת ההתראות.",
+      "source": {
+        "name": "Google Workspace Updates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html"
+      }
+    },
+    {
+      "id": "apple-agentic-coding-videos",
+      "topic": "mobile",
+      "text": "Apple פרסמה למפתחים סדרת וידאו בת חמישה פרקים על עבודה עם סוכני קוד: הגדרת כוונה, אב־טיפוס, תוכניות ובדיקות, וביצועים.",
+      "source": {
+        "name": "Apple Developer",
+        "url": "https://developer.apple.com/news/?id=35iax50x"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "ai-visibility",
+      "name": "AI Visibility",
+      "text": "בודק בחינם אם ChatGPT, Gemini, Claude ו־Perplexity ממליצים על המותג שלכם, את מי הם מזכירים במקומכם ואילו מקורות הם מצטטים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ai-visibility"
+      },
+      "icon": "https://resize.imagekit.co/sw5_b5pTYYC-4kUSfLpoQUmuq6wKuT7AiZtYJRvemSA/s:48:48/dpr:2/plain/s3://betalist-production/zrj6jmi5mbrw3fn1i83at0lraxif"
+    },
+    {
+      "id": "bluprnts",
+      "name": "bluprnts",
+      "text": "בונה תחזית תזרים מזומנים לעסק מכתובת האתר שלו, עם רווח והפסד, מאזן ונקודת איזון, בלי גיליונות ובחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/bluprnts"
+      },
+      "icon": "https://resize.imagekit.co/aSlNvJitnvqVdUnBcaRBJAA7wkOsACQ55E1Us88b2to/s:48:48/dpr:2/plain/s3://betalist-production/jaymoiu27x1nmrk46pu1vabrsf99"
+    },
+    {
+      "id": "quickpipe-ai",
+      "name": "Quickpipe AI",
+      "text": "סוכן מכירות שמאתר לידים ממאגר של יותר מ־200 מיליון אנשי קשר, כותב פניות במייל וב־LinkedIn וקובע פגישות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/quickpipe-ai"
+      },
+      "icon": "https://resize.imagekit.co/x7QyKmZzF9LxgIHidj7Z211ZPUsEHc63ZMSHeRhpfV4/s:48:48/dpr:2/plain/s3://betalist-production/2t0az1dj8867da5ztcl1vidu02pb"
+    },
+    {
+      "id": "needlz",
+      "name": "needlz",
+      "text": "אפליקציית iPhone לסטודיו קעקועים: תיק לכל לקוח, מקדמה דרך Stripe, טופס הסכמה שנחתם בטלפון ותזכורות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/needlz"
+      },
+      "icon": "https://resize.imagekit.co/1Kvb9KKf1tVJEIISfiqbbhmcGM1mHLp_vK8isGcTZNc/s:48:48/dpr:2/plain/s3://betalist-production/9jguhcoibds0uw4yvsd5xut11rxz"
+    },
+    {
+      "id": "standup-tools",
+      "name": "Standup Tools",
+      "text": "כלי לניהול ישיבת בוקר של צוות: מראה מי כבר דיבר ואת המשימות של הדובר, עם חיבור ל־Linear או ל־ClickUp.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/standup-tools"
+      },
+      "icon": "https://resize.imagekit.co/7fxPW-w7MBPwG7w_icR7xloQvdLb7A1FyWkJCHTsYpw/s:48:48/dpr:2/plain/s3://betalist-production/it1sqcptf96zvxzqhq22h4bvtkpx"
+    },
+    {
+      "id": "jitterbox",
+      "name": "Jitterbox",
+      "text": "מדמה APIs של תשלומים, מייל ומודלי AI שנכשלים בכוונה, ובודק איך הקוד שלכם מתמודד עם איטיות, תקלות וניסיונות חוזרים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/jitterbox"
+      },
+      "icon": "https://resize.imagekit.co/E1J0fT54ElyJ_VqRkD9HpghIWrnLUCxsGCJmJMdgeX4/s:48:48/dpr:2/plain/s3://betalist-production/hvlnp208qlnbjojco7hlwosboyzv"
+    },
+    {
+      "id": "angaro-mail",
+      "name": "Angaro Mail",
+      "text": "אפליקציית מייל ל־iOS, macOS, Windows, Android ו־web שעובדת עם חשבונות המייל הקיימים דרך IMAP/SMTP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/angaro-mail"
+      },
+      "icon": "https://resize.imagekit.co/mw_kX4ni7fjxGaKOXBd8WKBJmyQpGkWXL-udpYSOrSw/s:48:48/dpr:2/plain/s3://betalist-production/r2hmcku4716xn9rxnwkfhuhw0b5i"
+    },
+    {
+      "id": "outloud-reader",
+      "name": "Outloud Reader",
+      "text": "הופך טקסט, PDF או צילום לשמע, עם בחירת קול, מהירות וגובה צליל.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/outloud-reader"
+      },
+      "icon": "https://resize.imagekit.co/KIglVx0r-UYLn1tBSYpEfOxSDyv1aqTMby9wdghmh_o/s:48:48/dpr:2/plain/s3://betalist-production/xjbg9bwbvyl39b899x4wo2l31a9z"
+    }
+  ]
+}
