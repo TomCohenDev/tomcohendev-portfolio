@@ -3,6 +3,50 @@ import type { Post } from "../components/content/mock";
 /** Published articles only. Mock posts remain on their existing noindex demo URLs. */
 export const publishedPosts: Post[] = [
   {
+    slug: "superpowers",
+    title: "איך להשיג כוחות־על: המדריך המלא לסטאפ שבו אני בונה כל אפליקציה שאני צריך",
+    description: "שרתים בענן, T3 Code ו־kitshn: איך חיברתי את המחשב, ה־MacBook, השרתים והטלפון לסטאפ אחד שבו סוכני AI בונים לי כל כלי שאני צריך, על מנוי Claude או ChatGPT. צעד אחר צעד, עם החלופות לכל חלק.",
+    date: "2026-12-21",
+    readMinutes: 11,
+    tags: ["AI", "כלי פיתוח", "מדריך"],
+    cover: "code",
+    image: "/blog/superpowers-cover.webp",
+    body: [],
+  },
+  {
+    slug: "superpowers-en",
+    title: "How to Get Superpowers: The Full Guide to the Setup Where I Build Any App I Need",
+    description: "Cloud servers, T3 Code and kitshn: how I connected my PC, MacBook, servers and phone into one setup where AI agents build me any tool I need, on a Claude or ChatGPT subscription. Step by step, with alternatives for every part.",
+    date: "2026-12-21",
+    readMinutes: 11,
+    tags: ["AI", "Developer tools", "English"],
+    cover: "code",
+    image: "/blog/superpowers-cover.webp",
+    body: [],
+  },
+  {
+    slug: "bye-gym-apps",
+    title: "הפסקתי לשלם על אפליקציות כושר: בניתי מאמן AI משלי",
+    description: "המדריך שמלווה את הסרטון. מה המאמן שבניתי עושה, איך הוא בנוי, ואיך להריץ עותק משלכם מהקוד הפתוח ב־GitHub, על המנוי של Claude שכבר יש לכם.",
+    date: "2026-12-21",
+    readMinutes: 5,
+    tags: ["AI", "כושר", "מדריך"],
+    cover: "code",
+    image: "/blog/bye-gym-apps-cover.webp",
+    body: [],
+  },
+  {
+    slug: "bye-gym-apps-en",
+    title: "I Stopped Paying for Workout Apps: I Built My Own AI Coach",
+    description: "The guide that goes with the video. What the coach I built does, how it's built, and how to run your own copy from the open-source code on GitHub, on the Claude subscription you already have.",
+    date: "2026-12-21",
+    readMinutes: 5,
+    tags: ["AI", "Fitness", "English"],
+    cover: "code",
+    image: "/blog/bye-gym-apps-cover.webp",
+    body: [],
+  },
+  {
     slug: "chronos-3",
     title: "Chronos-3: מודל התחזיות של אמזון שאפשר להשאיר לו פתק",
     description: "אמזון שחררו את Chronos-3, מודל תחזיות פתוח שאפשר לכתוב לו במילים מה הולך לקרות, כמו חג או פסטיבל ברחוב. הסבר לבעלי עסקים, ומדריך התקנה עם קוד שנבדק, למי שמקים את זה.",
@@ -357,7 +401,7 @@ export const publishedPosts: Post[] = [
 ];
 
 /** English translations are reachable only from their Hebrew article, so they stay out of the index and RSS. */
-const translationSlugs = new Set(["chronos-3-en", "class-in-the-feed-en", "lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
+const translationSlugs = new Set(["superpowers-en", "bye-gym-apps-en", "chronos-3-en", "class-in-the-feed-en", "lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
 export const listedPosts = publishedPosts.filter((post) => !translationSlugs.has(post.slug));
 
 export const blogTags = [...new Set(listedPosts.flatMap((post) => post.tags))];
