@@ -11,6 +11,9 @@ Its prompt says which checkout and branch to use; do everything in that checkout
 2. **Fetch.** Run `node news/scripts/fetch.mjs`. It writes `news/desk/<date>/items.json` and prints which feeds failed.
    If every feed failed it exits with 1: stop and report.
 3. **Choose.** Read `news/skill/SKILL.md`, then `news/desk/<date>/items.json` and the issues of the last 7 days in `news/issues/`.
+   If `git fetch origin news-suggestions` succeeds and `git show origin/news-suggestions:news/suggestions/<date>.json` prints a file, read it too:
+   model stories suggested by Tom's social manager. They are candidates like any feed item: judge them by SKILL.md, open their source, and leave out
+   any that don't pass. None is required.
    Choose 4 to 6 stories, up to 12 flashes and up to 12 releases by the rules in SKILL.md. Open the source page of everything you choose
    and write from it, not from the feed text.
    You may add up to 2 stories you found by web search, each with its real source URL.
