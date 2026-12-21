@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "id": "n8n-agent-channels",
+      "topic": "automation",
+      "headline": "סוכני ה־AI של n8n עונים עכשיו ללקוחות ב־WhatsApp ולעובדים ב־Microsoft Teams",
+      "summary": "לסוכנים של n8n, שעדיין בתצוגה מקדימה, נוספו בגרסה היציבה שלושה ערוצים: Microsoft Teams לצ'אט בעבודה, WhatsApp ללקוחות ו־API לאפליקציות של העסק. ב־WhatsApp הסוכן עונה על שאלות על הזמנות ותורים, יכול לשלוח תזכורות ביוזמתו וקורא תמונות, מסמכים והודעות קוליות, והוא עובד רק דרך WhatsApp Business Platform של Meta.",
+      "forBusiness": "עסק שכבר עובד עם n8n יכול לבנות סוכן אחד ולהציב אותו גם מול לקוחות ב־WhatsApp וגם מול הצוות ב־Teams. צריך חשבון עסקי ב־Meta ומספר טלפון שלא פעיל באפליקציית WhatsApp, ו־Meta קובעת מתי מותר לפנות ללקוחות וכמה עולה כל הודעה.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/agent-channels/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/12/Blog-header--light.png",
+        "alt": "תרשים של סוכן n8n שמחובר לערוצים Microsoft Teams, WhatsApp ו־API."
+      }
+    },
+    {
+      "id": "apple-group-purchases",
+      "topic": "mobile",
+      "headline": "ב־App Store אפשר עכשיו לקנות מנוי לאפליקציה לכמה אנשים ברכישה אחת",
+      "summary": "Apple השיקה את Group Purchases: מנוי מתחדש באפליקציה יכול לכלול כמה מושבים שנקנים ברכישה אחת, והקונה מזמין אנשים נוספים ומעביר ביניהם מושבים. כל משתתף נכנס עם חשבון Apple משלו, והמפתח קובע מחיר אחד למושב או עד חמש מדרגות הנחה לקבוצות גדולות.",
+      "forBusiness": "עסק שמוכר אפליקציה במנוי יכול למכור אותה לצוותים ולעסקים קטנים בלי לבנות מערכת רישוי משלו. האפשרות פעילה כברירת מחדל ב־App Store Connect, אבל כדי להציג מחירי קבוצה בתוך האפליקציה צריך לעבור ל־StoreKit 2 עם Xcode 27.3 ומעלה.",
+      "source": {
+        "name": "Apple Developer",
+        "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases"
+      },
+      "image": {
+        "url": "https://developer.apple.com/news/images/og/app-store-connect-og.png",
+        "alt": "הסמל של App Store Connect."
+      }
+    },
+    {
+      "id": "openai-skydive",
+      "topic": "ai",
+      "headline": "OpenAI משיקה את Skydive: ChatGPT ל־Mac מפעיל את המחשב לפי פקודות קוליות או כתובות",
+      "summary": "Skydive באפליקציית ChatGPT ל־macOS רואה את המסך, לוחץ, מקליד ועובר בין אפליקציות לפי מה שאומרים או כותבים לו, ולפי OpenAI הוא מהיר יותר מפי 10 מהפעלת המחשב הקיימת ב־ChatGPT. הוא נפתח למנויי Pro מחוץ לאזור הכלכלי האירופי, בריטניה ושווייץ ולכל מנויי Business Premium, ו־Windows יגיע בהמשך.",
+      "forBusiness": "השימוש יורד ממכסת ה־ChatGPT וה־Codex: לפי OpenAI, ב־Business Premium המכסה מספיקה ל־5 שעות בשבוע אם כולה הולכת ל־Skydive. מי שכבר משלם על אחד המסלולים ועובד על Mac יכול לנסות אותו על משימות משרד חוזרות ולעצור אותו בכל רגע.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+        "alt": "הסמל של Skydive בין המילים OpenAI ו־Skydive על רקע כחול."
+      }
+    },
+    {
+      "id": "apple-app-replacement",
+      "topic": "mobile",
+      "headline": "Apple מאפשרת להחליף אפליקציה באפליקציה חדשה בלי שהמשתמשים יאבדו נתונים",
+      "summary": "החל מ־iOS 27.2 ו־iPadOS 27.2 אפליקציה חדשה יכולה לתפוס את מקומה של אפליקציה קיימת: המשתמש מאשר העברה של הנתונים וההגדרות, והחדשה מקבלת את הסמל ואת המקום במסך הבית. בסוף ההעברה המערכת מסירה את האפליקציה הישנה, ושתיהן צריכות להיות באותו חשבון מפתח ולשמש לאותה מטרה.",
+      "forBusiness": "עסק שבונה את האפליקציה שלו מחדש כאפליקציה נפרדת כבר לא צריך לבקש מהלקוחות להוריד אותה ולהתחבר מההתחלה. צריך להגיש ל־Apple בקשה להרשאה ולבדוק את ההעברה ב־TestFlight לפני השחרור.",
+      "source": {
+        "name": "Apple Developer",
+        "url": "https://developer.apple.com/news/migrate-users-with-app-replacement"
+      }
+    },
+    {
+      "id": "zapier-code-backed-zaps",
+      "topic": "automation",
+      "headline": "Zapier מאפשרת לייבא Zaps ישנים לגרסה החדשה, שנבנית מתיאור ומציעה תיקון לתקלות",
+      "summary": "ב־Zapier אפשר עכשיו לתאר תהליך לכלי AI כמו Claude או ChatGPT שמחובר דרך Zapier MCP, והוא בונה, בודק ומפעיל Zap שמוגדר כקוד TypeScript, עם לולאות ומסלולים ללא הגבלה. כשהרצה נתקעת Zapier מאתרת את הבעיה ומציעה תיקון, ואפשר לייבא Zap ישן כעותק בלי לעצור את המקורי.",
+      "forBusiness": "ה־Zaps הקיימים ממשיכים לרוץ כרגיל, כך שאין סיבה למהר. לפני ייבוא כדאי לדעת שכתובת ה־webhook משתנה, צעדי Code by Zapier ומשתנים הופכים לשומרי מקום, ו־Zap עם צעד אישור אנושי עדיף להשאיר כמו שהוא.",
+      "source": {
+        "name": "Zapier",
+        "url": "https://zapier.com/blog/migrate-zaps"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "m365-softseal-spoofing",
+      "topic": "security",
+      "text": "פרצה ב־Microsoft 365 אפשרה לשלוח מיילים מזויפים בשם יותר מ־100 מותגים שעברו את בדיקות SPF ו־DMARC; Microsoft תיקנה אותה ב־6 בדצמבר.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
+        "alt": "מייל מזויף בשם GitHub שמופיע ב־Gmail כמאומת."
+      }
+    },
+    {
+      "id": "mailbird-malware",
+      "topic": "security",
+      "text": "קובצי התקנה ועדכונים רשמיים של Mailbird Next ל־Windows בגרסה 4.38.2 הכילו נוזקה; עדכון לגרסה 4.39.1 מזהה ומסיר אותה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
+        "alt": "הלוגו של Mailbird על רקע של תיבת דואר."
+      }
+    },
+    {
+      "id": "zotero-mcp-hijack",
+      "topic": "security",
+      "text": "גרסה 0.18.1 של zotero-mcp-server, שמחבר עוזרי AI ל־Zotero, הופצה עם נוזקה ל־Windows ול־macOS; הגרסה הבטוחה היא 0.18.0.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
+        "alt": "עמוד החבילה zotero-mcp-server בגרסה 0.18.1 ב־PyPI."
+      }
+    },
+    {
+      "id": "mitel-micollab-exploited",
+      "topic": "security",
+      "text": "Mitel מזהירה שפרצות קריטיות ב־MiCollab וב־MiVoice Business SVI מנוצלות בפועל, ומפרסמת סקריפט הקשחה עד שיגיעו עדכוני אבטחה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
+        "alt": "הלוגו של Mitel ליד מתג רשת."
+      }
+    },
+    {
+      "id": "gemini-agent-tab",
+      "topic": "ai",
+      "text": "סוכן Gemini המעודכן, בלשונית Agent, מסמן עדכונים במייל, קונה מוצרים ומתקשר בשמכם; בינתיים בארה\"ב, קנדה, אוסטרליה ודרום קוריאה.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0%2C2.8868126464378%2C100%2C94.226374707124&w=1200",
+        "alt": "מסך שיחה עם סוכן Gemini בטלפון."
+      }
+    },
+    {
+      "id": "ios-27-3-siri-actions",
+      "topic": "ai",
+      "text": "iOS 27.3 יצא: Siri מבצע עכשיו פעולות באפליקציות של Apple כמו Messages, Mail, Calendar ו־Files, ולא רק עונה על שאלות.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+        "alt": "iPhone ש־Siri פועל בו בראש המסך."
+      }
+    },
+    {
+      "id": "n8n-scim",
+      "topic": "automation",
+      "text": "n8n Enterprise תומך ב־SCIM: חשבונות נפתחים, מתעדכנים ומושבתים לפי Okta או Microsoft Entra ID, החל מגרסה 2.50.0.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2026/12/SCIM-cover--Light@1x.png",
+        "alt": "איור של רשימת משתמשים שמסונכרנת לחשבונות."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "kimchi",
+      "name": "Kimchi",
+      "text": "סוכן קוד פתוח מיוצרי Cast AI שמריץ פיתוח מכרטיס משימה ועד שחרור, מהטרמינל או מ־VS Code, עם מעקב שלבים ועלויות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/kimchi"
+      },
+      "icon": "https://resize.imagekit.co/sHMQGxgL1PhRe-6fkNAfnchSWqyEmDTpRxOqorQRaTI/s:44:44/dpr:2/plain/s3://betalist-production/tpzwtkh6bgutgddftwseogkzuvp6"
+    },
+    {
+      "id": "launchqa",
+      "name": "LaunchQA",
+      "text": "בודק QA מבוסס AI לסוכנויות פיתוח: עובר על אפליקציות ווב בדפדפן אמיתי בלי לכתוב בדיקות ומדווח על באגים עם צילומי מסך.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/launchqa"
+      },
+      "icon": "https://resize.imagekit.co/q0WoHwjIMZ2iFD0XvZjiPF_Imwe_1ZnhasUkq1ozPsI/s:48:48/dpr:2/plain/s3://betalist-production/xqcf6wytli2d7wbk6jlquslxwu0c"
+    },
+    {
+      "id": "plotix",
+      "name": "Plotix",
+      "text": "כלי AI שמצייר תרשימי ארכיטקטורה ממשפט אחד או ממאגר GitHub, וסוכני קוד יכולים לערוך אותם דרך MCP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/plotix"
+      },
+      "icon": "https://resize.imagekit.co/C8N9s_imNDzZbhpyVw-H2kpugB3lQODMhQskaZoJgRQ/s:48:48/dpr:2/plain/s3://betalist-production/46rn1wg63hjv3hemw9yukcp0x42o"
+    },
+    {
+      "id": "ui-to-html",
+      "name": "UI to HTML",
+      "text": "ממיר קובצי Figma מסוג .fig ו־.site ל־HTML ו־CSS, ל־Tailwind או לרכיבי React, בתשלום חד־פעמי.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ui-to-html"
+      },
+      "icon": "https://resize.imagekit.co/l746gMJkt3kOGzb5_SQIot5BpyjC1gF-bwL4H4ok-e0/s:48:48/dpr:2/plain/s3://betalist-production/p0b25bnpksvb2maqu7fye2l7uvj3"
+    },
+    {
+      "id": "rankitect",
+      "name": "Rankitect",
+      "text": "בדיקה שמראה למה עוזרי AI ממליצים על המתחרים שלכם, עם כ־100 שאלות בשש פלטפורמות ותוכנית תיקון תוך 24 שעות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/rankitect"
+      },
+      "icon": "https://resize.imagekit.co/04jK62pvv_JVu-GTvWgPtc0Bb0bGdhyvJtGhjdnxRBU/s:48:48/dpr:2/plain/s3://betalist-production/9ti0ydzj76r493bo1s56ch3rf9im"
+    },
+    {
+      "id": "colintell",
+      "name": "Colintell",
+      "text": "סוכני AI שמשוחחים עם לקוחות, מבררים מה משפיע על הבחירות שלהם והופכים את הממצאים להחלטות שיווק ותפעול.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/colintell"
+      },
+      "icon": "https://resize.imagekit.co/aIynYwYMdRqrfPUYdvOv9xSlHvHPrXJEZnfgITxuKUY/s:48:48/dpr:2/plain/s3://betalist-production/cbao7k71h1imdowbboli27gqu2no"
+    }
+  ]
+}

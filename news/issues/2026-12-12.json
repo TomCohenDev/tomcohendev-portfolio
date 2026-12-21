@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-12",
+  "stories": [
+    {
+      "id": "gpt-6-3-astra",
+      "topic": "ai",
+      "headline": "OpenAI משיקה את GPT-6.3 Astra: מבין וידאו ושמע ישירות, ומכסת השימוש ב־ChatGPT גדלה פי 3",
+      "summary": "GPT-6.3 Astra נפתח עכשיו ב־ChatGPT וב־Codex למנויי Plus, Pro, Business, Edu ו־Enterprise, ולפי OpenAI הוא קולט לראשונה תנועה וקול ישירות, בלי לפרק אותם קודם לתמונות ולתמלול. מנויי Plus, Pro ו־Business מקבלים פי 3 שימוש לעומת GPT-6.2 Astra, וב־API המהירות עולה ב־25% ונוסף מצב persistent שבו המודל עובד על משימה אחת גם יותר מ־24 שעות.",
+      "forBusiness": "עסק שכבר משלם על ChatGPT Business מקבל את המודל החדש ויותר שימוש בלי תוספת מחיר. אם אתם מנתחים הקלטות של שיחות, פגישות או סרטוני מוצר, כדאי לבדוק אם התוצאות טובות יותר מבעבר.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      "image": {
+        "url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+        "alt": "קשת של כוכבים כחולים ולבנים בין המילים GPT-6.3 ו־Astra על רקע שמיים כהים."
+      }
+    },
+    {
+      "id": "whatsapp-personal-agents-restriction",
+      "topic": "automation",
+      "headline": "WhatsApp מגבילה סוכני AI אישיים מ־14 בדצמבר, ו־Instinct ו־Twin יוצאים מהאפליקציה",
+      "summary": "לפי TechCrunch, Meta מגבילה מ־14 בדצמבר את האופן שבו עוזרים אישיים מבוססי AI משתמשים ב־WhatsApp, והסוכן של Instinct יוסר בכל מקום חוץ מאירופה, ברזיל וטורקיה, שבהן רגולטורים חייבו את Meta לאפשר עוזרים מתחרים. גם החברה Twin קיבלה 30 יום להוריד את הסוכן שלה, ורשות התחרות הבריטית פתחה השבוע חקירה בעניין.",
+      "forBusiness": "הכתבה עוסקת בעוזרים אישיים כלליים, לא בבוטים שעסק מפעיל מול הלקוחות שלו. מי שבונה שירות AI שנשען על WhatsApp צריך לקרוא את תנאי Meta ולהחזיק ערוץ נוסף, כמו אפליקציה או RCS.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      }
+    },
+    {
+      "id": "supabase-official-sdks",
+      "topic": "mobile",
+      "headline": "Supabase מוציאה גרסאות רשמיות חדשות ל־Flutter, Swift, Kotlin ו־Python, עם שינויים שוברים",
+      "summary": "Supabase מתחזקת עכשיו בעצמה שש ספריות: Flutter v3 בבטא, Swift v3, Python v3 ו־Kotlin v4 בגרסת אלפא, ספרייה ראשונה ל־Go וספק ל־Terraform. הגרסאות מוסיפות שאילתות עם טיפוסים שהקומפיילר בודק, וכוללות שינויים שוברים; Flutter v2 ימשיך לקבל תיקוני אבטחה ותקלות קריטיות שישה חודשים אחרי 3.0.0.",
+      "forBusiness": "אם האפליקציה שלכם בנויה על Flutter ו־Supabase, אין צורך לעבור מיד: יש חצי שנה של תיקונים לגרסה הנוכחית. לפני מעבר, שימו לב ש־order() ממיין עכשיו מהישן לחדש כברירת מחדל, ובקשו מהמפתח לבדוק את מדריך המעבר.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/official-supabase-sdks"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-11-official-supabase-sdks/og.png",
+        "alt": "רשימת הספריות הרשמיות של Supabase: Flutter, Swift, Python, Kotlin, Go ו־Terraform, עם סימון בטא או אלפא."
+      }
+    },
+    {
+      "id": "supabase-realtime-replay-ga",
+      "topic": "mobile",
+      "headline": "Supabase Realtime Replay זמין לכולם: משתמש שחוזר לאפליקציה מקבל את ההודעות שפספס",
+      "summary": "ב־Supabase אפשר עכשיו לסמן הודעות Broadcast לשמירה, וכשמשתמש מצטרף או מתחבר מחדש הוא מקבל את מה שפספס, עד 100 הודעות במקום 25 קודם. ההודעות נשמרות בטבלה במסד הנתונים של הפרויקט, ולפי החברה בשבוע שעבר הושמעו מחדש 8.9 מיליון הודעות, בזמן חציוני של 7 מילישניות.",
+      "forBusiness": "באפליקציות של צ'אט, הזמנות בזמן אמת או לוח סטטוס, טלפון שהתנתק כבר לא מאבד את מה שקרה בינתיים. מי שבנה לזה מנגנון משלו יכול לבדוק אם אפשר להחליף אותו בתכונה המובנית.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/realtime-replay-generally-available"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-11-realtime-replay-generally-available/og.png",
+        "alt": "תרשים של Realtime ששומר הודעות בטבלה במסד הנתונים ומשמיע אותן מחדש."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "mozilla-gpt-6-cyber-firefox",
+      "topic": "ai",
+      "text": "Mozilla מצאה 146 באגים ב־Firefox, 17 מהם בחומרה גבוהה, בכשלושה שבועות עם סוכן שבנתה על GPT-6 Cyber; מהנדסים בודקים כל תיקון לפני שהוא נכנס.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      }
+    },
+    {
+      "id": "iis-emergency-patch",
+      "topic": "security",
+      "text": "Microsoft הוציאה עדכון חירום לפרצה (CVE-2026-105519) ב־IIS שמנוצלת בתקיפות, באתרים עם ASP.NET Forms authentication. יש להתקין ולהפעיל מחדש.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
+        "alt": "איור של שרת Microsoft IIS עם סימן אזהרה."
+      }
+    },
+    {
+      "id": "walletlink-chrome-banking",
+      "topic": "security",
+      "text": "תוסף זדוני ל־Chrome ול־Edge בשם WalletLink מחליף את מקבל ההעברה בזמן שהמשתמש מעביר כסף באתר הבנק, ומסתיר את השינוי; נמצא בינתיים מול 14 בנקים באיטליה ובגרמניה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg",
+        "alt": "איור של דפדפן Chrome ליד סמל של בנק."
+      }
+    },
+    {
+      "id": "citrix-netscaler-six-flaws",
+      "topic": "security",
+      "text": "Citrix תיקנה שש פרצות קריטיות ב־NetScaler ADC וב־NetScaler Gateway שבניהול הלקוח, חלקן מאפשרות לעקוף התחברות או להריץ קוד. כדאי לעדכן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
+        "alt": "איור של פרצות אבטחה במוצרי Citrix NetScaler."
+      }
+    },
+    {
+      "id": "vite-dev-server-exploited",
+      "topic": "security",
+      "text": "תוקפים מנצלים פרצה קריטית (CVE-2026-140097) בשרתי פיתוח של Vite שחשופים לאינטרנט כדי להריץ פקודות. התיקון יצא בחודש שעבר; אל תשאירו שרת פיתוח פתוח.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
+        "alt": "איור של סמל Vite עם קוד זדוני."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "batchdata",
+      "name": "BatchData",
+      "text": "API לנתוני נדל\"ן בארה\"ב: רשומות נכסים, פרטי קשר של בעלים, הערכות שווי ושרת MCP שסוכני AI יכולים לשאול ישירות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/batchdata"
+      },
+      "icon": "https://resize.imagekit.co/2yE1_-16qfxmZR7ivHmk49ZwPPvHA2bwKUnPTAqX2ic/s:44:44/dpr:2/plain/s3://betalist-production/25wadtueuvcnuyara3ht58lajg2g"
+    },
+    {
+      "id": "eveil",
+      "name": "Eveil",
+      "text": "מקבל כתובת של אתר מוצר ומכין ממנה קמפיינים לאימייל, לרשתות, ל־SEO ולמודעות, ושולח מתיבת הדואר שלכם; גם בהתקנה עצמית.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/eveil"
+      },
+      "icon": "https://resize.imagekit.co/ZsqKFsAr_cZTzii1pQNcwi5vRjwhHbsEVVe2SbQ9wlk/s:48:48/dpr:2/plain/s3://betalist-production/jjb0o5lsbuuonnwfxayup94madl4"
+    },
+    {
+      "id": "trillionagent",
+      "name": "TrillionAgent",
+      "text": "מאגר שבו אפשר לחפש ולהשוות סוכני AI לפי יותר מ־300 תפקידים, כמו שיווק, תפעול ושירות לקוחות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ai-agents-marketplace"
+      },
+      "icon": "https://resize.imagekit.co/jN_2IpvyV3eBjKvOaNrUWxEw3r3ZwKQmeN6AkHfZ7bY/s:48:48/dpr:2/plain/s3://betalist-production/lqfgr9axirxjvs9j0oi8wn9oz51f"
+    }
+  ]
+}

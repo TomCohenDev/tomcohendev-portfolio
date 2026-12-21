@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-08",
+  "stories": [
+    {
+      "id": "automationbench-1-5",
+      "topic": "research",
+      "headline": "מדד AutomationBench 1.5 של Zapier: רק מודל אחד מצליח ביותר מ־45% מהמשימות בכל חמש ההרצות",
+      "summary": "Zapier פרסמה גרסה חדשה וקשה יותר של המדד שבודק אם מודלי AI מבצעים עבודה עסקית אמיתית, כמו עדכון CRM, טיפול בפניות והחזרים, ועכשיו כל משימה נספרת רק אם המודל הצליח בה בכל חמש ההרצות. Gemini 4 Neon הגיע ל־71%, וכל שאר המודלים שנבדקו קיבלו 45% או פחות.",
+      "forBusiness": "מי שמריץ תהליך עם סוכן AI צריך לבדוק אותו על כמה דוגמאות אמיתיות מהעסק ולא לסמוך על ציון אחד. Zapier ממליצה להשאיר אישור אנושי בכל משימה מול לקוחות כל עוד המודל לא עקבי.",
+      "source": {
+        "name": "Zapier",
+        "url": "https://zapier.com/blog/introducing-automationbench-1-5"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/lzny33ho1g45/7xpfbic328cLAgGw0WkwR1/a72203777ebc4bfdaaff5eabb7d05b2e/AB_1.5_chart_1_reliability.png",
+        "alt": "גרף עמודות של אחוז המשימות שכל מודל ביצע נכון בכל חמש ההרצות, עם Gemini 4 Neon בראש."
+      },
+      "continues": {
+        "date": "2026-10-29",
+        "id": "automationbench",
+        "headline": "מדד חדש בודק איזה מודל AI באמת מסיים תהליך עסקי"
+      }
+    },
+    {
+      "id": "interoperable-context-agents",
+      "topic": "ai",
+      "headline": "OpenAI, Microsoft, Nvidia ו־Notion מתחייבות לאפשר להעביר מיומנויות והוראות בין סוכני AI",
+      "summary": "ארבע החברות הודיעו ביום שני על יוזמה בשם Interoperable Context, שבה הן מתחייבות לאמץ תקנים קיימים כמו MCP ו־AGENTS.md ולפתח תקנים חדשים, כדי שמיומנויות, תוספים והוראות יעברו בין סוכנים של חברות שונות. לפי ההודעה, המטרה היא שאנשים ועסקים יוכלו לעבור לסוכן חדש בלי ללמד אותו הכול מחדש.",
+      "forBusiness": "בינתיים זו התחייבות בלבד, בלי מוצר או תאריך. מי שכותב עכשיו הוראות ומיומנויות לסוכנים כדאי שישמור אותן בפורמטים הפתוחים, כמו MCP ו־AGENTS.md, כדי שיהיה קל להעביר אותן בהמשך.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "alt": "איור של פנים רובוטיות בתוך מסך מחשב."
+      }
+    },
+    {
+      "id": "supabase-storage-versioning",
+      "topic": "mobile",
+      "headline": "ב־Supabase Storage אפשר עכשיו לשחזר קובץ שנמחק או נדרס בטעות",
+      "summary": "Supabase הוסיפה גרסאות לקבצים ב־Storage: מפעילים את האפשרות על דלי, ומאותו רגע כל קובץ שנמחק או הוחלף נשמר בגרסה קודמת שאפשר לשחזר מלוח הבקרה או מהקוד. התכונה בשלב alpha ציבורי, אין לה מחיר נפרד, אבל הגרסאות הקודמות נספרות בנפח האחסון.",
+      "forBusiness": "אפליקציה ששומרת ב־Supabase תמונות, מסמכים או קבצים של לקוחות מקבלת דרך לבטל מחיקה של סקריפט, סוכן או עובד. כדאי להגדיר גם כלל שמוחק גרסאות ישנות כדי שהחשבון לא יגדל, ובשלב ה־alpha Supabase ממליצה לשמור עותק נפרד של קבצים חשובים.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/storage-versioning"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-07-storage-versioning/og.png",
+        "alt": "רשימת גרסאות של קובץ עם תאריכים וסימון של הגרסה הנוכחית."
+      }
+    },
+    {
+      "id": "n8n-skill-sync",
+      "topic": "automation",
+      "headline": "n8n מסנכרנת מיומנויות של סוכני AI ישירות ממאגר ב־GitHub",
+      "summary": "התכונה Skill Sync, בתצוגה מקדימה, מחברת את n8n למאגר GitHub של מיומנויות, מריצה בדיקת אבטחה על כל אחת ומייבאת את אלה שבוחרים. n8n בודקת שינויים פעם בשעה, אבל עדכון מגיע לסוכנים רק אחרי שמישהו מאשר אותו.",
+      "forBusiness": "צוות שמנהל הוראות לסוכנים ב־GitHub יכול להפסיק להעתיק אותן ידנית ל־n8n, ולשמור על אישור לפני כל שינוי. n8n עצמה ממליצה לא להסתמך על התכונה בתהליכי ייצור עד שתצא מתצוגה מקדימה.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/skill-sync-in-n8n/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/12/Skill-Sync-blog-header.png",
+        "alt": "תרשים של סנכרון בין מאגר GitHub למיומנות ב־n8n, עם בדיקת אבטחה שעברה."
+      }
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "topic": "ai",
+      "headline": "Cohere משחררת את Transcribe 2, מודל תמלול פתוח, וגרסת Nano שרצה על מחשב רגיל",
+      "summary": "Transcribe 2 משוחרר ברישיון Apache 2.0, ולפי Cohere הוא מדויק יותר מהגרסה הקודמת ומוסיף חותמות זמן לכל מילה, זיהוי שפה אוטומטי ומצב תמלול נקי להכתבה. גרסת Nano, עם 450 מיליון פרמטרים, מיועדת למכשירים של המשתמשים, והמודלים אומנו על 14 שפות, ביניהן ערבית, בלי עברית.",
+      "forBusiness": "עסק שצריך לתמלל שיחות או פגישות באנגלית או בערבית יכול להריץ את המודל על שרת משלו בלי לשלוח הקלטות לספק חיצוני. לתמלול בעברית המודל לא מתאים כרגע.",
+      "source": {
+        "name": "Cohere",
+        "url": "https://cohere.com/blog/transcribe-2"
+      },
+      "image": {
+        "url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+        "alt": "הכיתוב Transcribe 2 על רקע של צורות צבעוניות זוהרות."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "exchange-owa-zero-day",
+      "topic": "security",
+      "text": "פרצה ב־Outlook Web Access של Exchange Server בהתקנה מקומית מנוצלת בתקיפות דרך מייל מזויף, ואין עדיין תיקון. Exchange Online לא מושפע.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+        "alt": "הלוגו של Microsoft Exchange לצד סימן אזהרה."
+      }
+    },
+    {
+      "id": "teamviewer-cvss-10",
+      "topic": "security",
+      "text": "TeamViewer פרסמה עדכון לפרצה בחומרה 10.0 שמאפשרת להריץ קוד מרחוק ב־TeamViewer Remote, Tensor ו־ONE. החברה ממליצה לעדכן מיד.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png",
+        "alt": "הלוגו של TeamViewer על רקע כחול עם מנעול וסימן אזהרה."
+      }
+    },
+    {
+      "id": "apereo-cas-ai-attack",
+      "topic": "security",
+      "text": "CrowdStrike: תוקף שנעזר בסוכן AI פרץ לשרתי ההתחברות Apereo CAS בשלושה ארגונים, כנראה דרך פרצה שתוקנה בספטמבר בלי מספר CVE.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+      }
+    },
+    {
+      "id": "android-porter-profilingmanager",
+      "topic": "mobile",
+      "text": "Android Developers: חברת ההובלות Porter הורידה ב־56% את התקיעות שמשתמשים מרגישים וב־35.5% את צריכת הזיכרון באפליקציה בעזרת ProfilingManager.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/ABL_159_Case_Study_Porter_uses_Profiling_Manager_Cover_01_9f0bb59a7b_ZaDLsa.webp",
+        "alt": "כרזה של מקרה הבוחן של Porter עם ProfilingManager."
+      }
+    },
+    {
+      "id": "uipath-automation-suite-2-2610",
+      "topic": "automation",
+      "text": "UiPath הוציאה את Automation Suite 2.2610, גרסת תמיכה ארוכה שמביאה את סוכני ה־AI שלה לכל אפשרויות ההתקנה המקומית, כולל GKE ו־Rancher.",
+      "source": {
+        "name": "UiPath",
+        "url": "https://www.uipath.com/blog/product-and-updates/automation-suite-2-2610"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/5965pury2lcm/5uywB2rZpH5OhRk1zbZjMB/5e77de61993ff108744e399d56844404/Ui_261127_Automation-Suite-2.2610_blog-header_2000x1000.png",
+        "alt": "איור של אדם עומד מול מבנה זכוכית שבתוכו קוביות ושביל כתום."
+      }
+    },
+    {
+      "id": "suno-human-involvement-label",
+      "topic": "ai",
+      "text": "Suno תוסיף תווית לשירים שנוצרו אצלה עם מעורבות אנושית, ותגדיר כך כל שיר שנוצר ביותר מהנחיה אחת, גם אם המוזיקה כולה נוצרה ב־AI.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      }
+    },
+    {
+      "id": "instinct-doordash-agent",
+      "topic": "ai",
+      "text": "סוכן ה־AI של Instinct יכול עכשיו להזמין מ־DoorDash ממסעדות, מכולות וחנויות: מחברים את החשבון פעם אחת ושולחים לסוכן הודעה עם מה שצריך.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+      }
+    },
+    {
+      "id": "hf-harness-adapters",
+      "topic": "ai",
+      "text": "Hugging Face פרסמה מתכון לאימון מתאמים קטנים שמשפרים מודלים פתוחים בכלי קוד מסוימים. במבחן אחד ההצלחה עלתה מ־56.2% ל־70.8%.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "coet",
+      "name": "Coet",
+      "text": "מעביר תוצרים של סוכני AI לבדיקה של אנשי מקצוע מורשים, כמו רואי חשבון ועורכי דין, דרך API או MCP, ומחזיר הערות לתיקון.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/coet"
+      },
+      "icon": "https://cdn.betalist.com/1azbcfxr9vslvyk70bwu7iqj2jm3"
+    },
+    {
+      "id": "fortwatch-ai",
+      "name": "FortWatch.ai",
+      "text": "סורק מה העסק חושף לאינטרנט, כמו דומיינים, פורטים ותעודות, ומסביר בשפה פשוטה כל חולשה ואיך לתקן אותה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/fortwatch-ai"
+      },
+      "icon": "https://cdn.betalist.com/c8xome5kheie1po1st02kl9e0cps"
+    },
+    {
+      "id": "statpur",
+      "name": "Statpur",
+      "text": "סטטיסטיקות אתר בלי עוגיות שמראות איזה מקור תנועה מביא מכירות, עם חיבור ל־Stripe להשוואת הכנסות לפי קמפיין.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/statpur"
+      },
+      "icon": "https://cdn.betalist.com/mioc0tn1j4znjhr3r8o3lbxx12ty"
+    },
+    {
+      "id": "ascripto",
+      "name": "Ascripto",
+      "text": "מנהל חתימות מייל לכל העובדים ב־Google Workspace וב־Microsoft 365, מעדכן אותן מהמדריך הארגוני ומוסיף באנרים לקמפיינים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ascripto"
+      },
+      "icon": "https://cdn.betalist.com/iu2e52ubhuumhtwc2o0gzcwzb9p1"
+    },
+    {
+      "id": "serviceflow-pro",
+      "name": "ServiceFlow Pro",
+      "text": "תוכנה לבעלי מקצוע בשטח, כמו אינסטלטורים וחשמלאים: שיבוץ, הצעות מחיר, חשבוניות, פורטל לקוחות ואפליקציה לטכנאים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/serviceflow-pro"
+      },
+      "icon": "https://cdn.betalist.com/mc48zkli6mluqomdabxe3uxpeene"
+    },
+    {
+      "id": "donemail",
+      "name": "DoneMail",
+      "text": "תוכנת מייל ל־Mac עם ארבע פעולות בלבד, לענות, לארכב, לדחות או להשאיר, שעובדת עם Gmail, Microsoft 365 וכל חשבון IMAP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/donemail"
+      },
+      "icon": "https://cdn.betalist.com/a2f3402tdkf5l6plt5gvtxt488jn"
+    },
+    {
+      "id": "image-to-image-tool",
+      "name": "Image to Image Tool",
+      "text": "משנה תמונה לפי משפט: מחליף רקע, תאורה או סגנון, מסיר חפצים וצובע תמונות ישנות. משלמים פעם אחת על חבילת תמונות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/image-to-image-tool"
+      },
+      "icon": "https://cdn.betalist.com/chnybf4h5dobfafogsjrwcwj4lo1"
+    }
+  ]
+}

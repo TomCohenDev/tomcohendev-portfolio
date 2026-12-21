@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-11",
+  "stories": [
+    {
+      "id": "muse-business-integrations",
+      "topic": "automation",
+      "headline": "Muse של Meta מתחבר ל־HubSpot, ל־Xero ול־Zendesk ונכנס למנויי Meta One לעסקים",
+      "summary": "Meta הוסיפה לסוכן ה־AI שלה Muse חיבורים ל־Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero ו־Zendesk, לצד כלים כמו Shopify ו־Slack שכבר היו מחוברים. החברה תתחיל לבדוק את Muse בחלק ממנויי Meta One המקצועיים, שמתחילים ב־14.99 דולר לחודש, עם מכסות שימוש גבוהות יותר, סביבת עבודה עסקית וגישה לעד 20 אנשים בצוות לפי סוג המנוי.",
+      "forBusiness": "אם העסק עובד עם אחד הכלים האלה, Muse יכול לשלוף מהם נתונים ולהציע פעולות, ולפי Meta שום דבר לא נשלח, מתפרסם או עולה כסף בלי אישור שלכם. אפשר להתחיל בחינם; כדאי לחבר רק את החשבונות שבאמת צריך.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+      },
+      "continues": {
+        "date": "2026-12-05",
+        "id": "zapier-inside-meta-muse",
+        "headline": "Zapier נכנסת ל־Muse של Meta: הסוכן מפעיל פעולות ב־10,000 אפליקציות ובונה Zaps מהצ'אט"
+      }
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "topic": "ai",
+      "headline": "Google משיקה שני מודלי תמלול ב־Gemini: לשיחות טלפון בזמן אמת ולהקלטות של עד 8 שעות",
+      "summary": "Gemini Transcribe Live 1 מתמלל בזמן אמת ב־88 שפות, גם שיחות טלפון עם רעשי רקע, ו־Gemini Transcribe 1 מתמלל הקלטות של עד 8 שעות ב־93 שפות, עם חותמת זמן לכל מילה והפרדה של עד 8 דוברים בהקלטות קצרות מ־15 דקות. שני המודלים זמינים מהיום למפתחים ב־Gemini API וב־Google AI Studio, ואפשר להוסיף להם עד 1,000 מונחים מקצועיים כדי שיאייתו אותם נכון.",
+      "forBusiness": "מי שמתמלל שיחות שירות, פגישות או הקלטות יכול לנסות את המודלים כבר עכשיו ב־AI Studio. ההודעה לא מפרטת את רשימת השפות, אז כדאי לבדוק קודם על הקלטה בעברית לפני שבונים עליהם בוט קולי או מוקד.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+        "alt": "כרטיס הכרזה של Google עם השמות Gemini Transcribe Live 1 ו־Gemini Transcribe 1."
+      }
+    },
+    {
+      "id": "gemini-chrome-skills-update",
+      "topic": "ai",
+      "headline": "Gemini ב־Chrome מפעיל לבד מיומנויות שמורות, ואפשר לצרף להן קבצי עזר",
+      "summary": "Google מוסיפה למיומנויות (skills) של Gemini ב־Chrome קבצי עזר כמו מדריך סגנון או רשימת בדיקה, יצירה של מיומנות בשיחה עם Gemini, והפעלה אוטומטית של מיומנות כשהיא מתאימה לדף ולמשימה. העדכון מתגלגל ל־Chrome במחשב בכל האזורים והשפות שבהם Gemini ב־Chrome זמין, ולפני שמירה המיומנויות נסרקות ב־VirusTotal.",
+      "forBusiness": "צוות שחוזר על אותן משימות בדפדפן, למשל בדיקת טיוטה מול מדריך הסגנון של העסק, יכול לשמור אותן כמיומנות אחת עם הקובץ. אפשר לכבות את ההפעלה האוטומטית לכל מיומנות, ו־Gemini מבקש אישור לפני פעולות כמו שליחת מייל.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.width-1300.png",
+        "alt": "חלון Chrome עם מדריך מותג פתוח, ובצד Gemini מציע לשמור מיומנות שבודקת טיוטות מול המדריך."
+      }
+    },
+    {
+      "id": "android-xr-eyewear-audio",
+      "topic": "mobile",
+      "headline": "משקפי ה־AI של Warby Parker ו־Gentle Monster יצאו למכירה, ואפליקציות Android יכולות לדבר דרכם",
+      "summary": "קולקציות המשקפיים החכמים של Gentle Monster ו־Warby Parker, שנבנו עם Samsung ופועלות עם Gemini, נמכרות מהיום ועובדות עם טלפונים של Pixel ו־Samsung ועם iPhone. לפי Google, ספריית Jetpack Projected מאפשרת לאפליקציית Android קיימת להפעיל מהטלפון חוויה קולית במשקפיים, והתראות בעדיפות גבוהה עוברות אליהם בלי קוד חדש; ערכת פיתוח ל־iOS צפויה ב־2027.",
+      "forBusiness": "זה מוצר חדש ועוד לא ברור כמה אנשים ישתמשו בו, אז אין סיבה למהר. אם באפליקציה שלכם עובדים עם ידיים עסוקות, כמו שליחויות או עבודת שטח, כדאי לוודא שההתראות החשובות מוגדרות בעדיפות גבוהה ולשקול ניסוי קטן.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp",
+        "alt": "דוגמנים מרכיבים משקפיים חכמים מהקולקציות של Warby Parker ושל Gentle Monster."
+      }
+    },
+    {
+      "id": "supabase-cli-v3",
+      "topic": "mobile",
+      "headline": "Supabase CLI 3: סוכני AI קוראים לוגים, ושינוי בשרת החי מחייב אישור",
+      "summary": "בגרסה 3 של כלי שורת הפקודה של Supabase, סוכן קוד יכול לקרוא לוגים ולהריץ שאילתות על מסד הנתונים במצב קריאה בלבד, ופקודות רצות כברירת מחדל על הסביבה המקומית. כל שינוי בפרויקט המרוחק מוצג ודורש אישור, וכשסוכן מריץ פקודה כזו היא נעצרת בלי לשנות דבר ומחזירה הודעה שצריך לשאול את המשתמש.",
+      "forBusiness": "אם מי שמפתח לכם את האפליקציה עובד עם סוכני AI על Supabase, זו שכבת הגנה מפני שינוי בטעות בשרת החי. בגרסה יש שינויים שוברים, אז העדכון צריך להיעשות לפי מדריך המעבר, כולל בצינורות ה־CI.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-10-supabase-cli-v3-agentic-debugging/og.png",
+        "alt": "חלון מסוף שבו סוכן קוד בודק לוגים של Supabase ומוצא שתמונה חרגה ממגבלת הגודל."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "synthid-content-credentials",
+      "topic": "ai",
+      "text": "SynthID Detector של Google בודק עכשיו גם תעודות תוכן C2PA בתמונות, בווידאו ובאודיו, ו־Verify AI API לזיהוי תמונות AI זמין לכולם ב־Google Cloud.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+        "alt": "מסך של SynthID Detector שמראה שתמונה של כלב נערכה ב־AI של Google."
+      }
+    },
+    {
+      "id": "search-live-visual",
+      "topic": "ai",
+      "text": "Search Live באפליקציית Google מציג עכשיו על המסך תשובות חזותיות וקישורים בזמן שיחה קולית, בכל המקומות והשפות שבהם AI Mode זמין.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+        "alt": "מסך טלפון עם תשובה חזותית של Search Live והוראות שלב אחר שלב."
+      }
+    },
+    {
+      "id": "instinct-google-messages",
+      "topic": "ai",
+      "text": "סוכן ה־AI של Instinct עובד עכשיו גם ב־Google Messages עם RCS, ולכן באפליקציות ההודעות המובנות ב־iPhone וב־Android; בשלב ראשון בארה\"ב בלבד.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+      }
+    },
+    {
+      "id": "supabase-connected-logs",
+      "topic": "mobile",
+      "text": "Supabase מצמידה ללוגים מזהים משותפים, כמו מזהה בקשה ומזהה משתמש, כך שאפשר, וגם סוכן AI יכול, לעקוב אחרי בקשה אחת בכל השירותים בלי לכתוב SQL.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/connected-logs-find-the-root-cause-faster"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-10-connected-logs-find-the-root-cause-faster/og.png",
+        "alt": "ציר זמן של בקשות בלוגים של Supabase, עם בקשה אחת שנכשלה."
+      }
+    },
+    {
+      "id": "react-native-downloads",
+      "topic": "mobile",
+      "text": "הורדות react-native ב־npm עלו מ־0.63 מיליון ביום בנובמבר 2025 ל־3.05 מיליון ביום בנובמבר 2026; הצוות מייחס חלק גדול מזה לסוכני קוד.",
+      "source": {
+        "name": "React Native",
+        "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads"
+      },
+      "image": {
+        "url": "https://reactnative.dev/blog/assets/maven-proxy-card.png",
+        "alt": "גרף של בקשות ונתונים ליום בשרת ההורדות של React Native מספטמבר עד דצמבר."
+      }
+    },
+    {
+      "id": "fortinet-fortimanager-exploited",
+      "topic": "security",
+      "text": "Fortinet: פרצה קריטית (CVE-2026-147577) ב־FortiManager וב־FortiAnalyzer מנוצלת בתקיפות ומאפשרת להריץ קוד בלי התחברות. יש לעדכן או להפעיל את העקיפה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+      }
+    },
+    {
+      "id": "panos-saml-exploited",
+      "topic": "security",
+      "text": "Palo Alto Networks: פרצה (CVE-2026-0342) בחומות אש עם אימות SAML פעיל מנוצלת בתקיפות ויכולה להכניס את חומת האש למצב תחזוקה. Cloud NGFW לא מושפע.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      }
+    },
+    {
+      "id": "apache-http2-critical",
+      "topic": "security",
+      "text": "Apache HTTP Server 2.4.72 מתקן פרצה קריטית ב־HTTP/2 שעלולה לאפשר הרצת קוד, רק בשרתים עם HTTP/2 ובדיקת DNS הפוכה של כתובת הלקוח.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+      }
+    },
+    {
+      "id": "clickfix-opencode",
+      "topic": "security",
+      "text": "Microsoft: CAPTCHA מזויף מבקש להדביק פקודה בחלון ההפעלה של Windows, מתקין תוסף דפדפן שגונב עוגיות ומפעיל את סוכן הקוד OpenCode לפי הוראות התוקף.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "creatide-ai",
+      "name": "Creatide AI",
+      "text": "סביבת עבודה אחת עם יותר מ־20 מודלים ליצירת וידאו, תמונות ומוזיקה ויתרת קרדיטים משותפת; מסלולים בתשלום מ־14.99 דולר לחודש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/creatide-ai"
+      },
+      "image": {
+        "url": "https://resize.imagekit.co/Q7v5fbuZlqx-T-7Oa_6hCZMkxfczI7fa8gMBcy6li-o/plain/s3://betalist-production/h0neaj5di0mfwvziuo9z74giwxkq",
+        "alt": "כרטיס של Creatide AI עם חלונות לווידאו, תמונה, מוזיקה ואפקטים."
+      }
+    }
+  ]
+}

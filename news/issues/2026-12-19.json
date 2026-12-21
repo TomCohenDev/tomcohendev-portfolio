@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-19",
+  "stories": [
+    {
+      "id": "gpt-live-1-2-video",
+      "topic": "ai",
+      "headline": "ChatGPT רואה עכשיו דרך מצלמת הטלפון ומדבר תוך כדי, ב־GPT-Live-1.2",
+      "summary": "OpenAI השיקה את GPT-Live-1.2, מודל קולי שמקשיב, מדבר ורואה וידאו בו בזמן, והוא מודל הקול ברירת המחדל במסלולי Plus, Pro, Business ו־Enterprise. וידאו חי ושיתוף מסך זמינים באפליקציות ל־iOS ול־Android באותם מסלולים, והמודל פתוח גם למפתחים ב־API, כולל וידאו.",
+      "forBusiness": "עסק עם מוצר שדורש הדרכה, כמו התקנת ציוד או מילוי טופס, יכול לבנות ב־API סוכן שמלווה לקוח לפי מה שהוא מראה במצלמה או במסך. OpenAI עצמה מציינת שהמודל עלול לפספס תנועות מהירות ולקרוא לא נכון טקסט קטן, ועברית לא מופיעה ברשימת הקולות החדשים, אז כדאי לבדוק לפני שמעמידים אותו מול לקוחות.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+        "alt": "ידיים מחזיקות טלפון שמצלם ספל על שולחן, עם הכיתוב Live video in ChatGPT Voice."
+      }
+    },
+    {
+      "id": "chatgpt-marketing-plugin",
+      "topic": "ai",
+      "headline": "OpenAI משיקה תוסף שיווק ל־ChatGPT שעובד לפי המיתוג, המחקר והקמפיינים הקודמים שלכם",
+      "summary": "תוסף Marketing החדש ב־ChatGPT לומד איפה שמורים הנחיות המותג, התבניות, מחקרי הלקוחות והקמפיינים הקודמים של העסק, ומשתמש בהם כדי לכתוב תדריכים, מיילים, מודעות וסרטונים. הוא מתחבר לכלים כמו Canva, Figma, HubSpot, Notion ו־CapCut, והזמינות שלו תלויה במסלול, באזור ובהגדרות סביבת העבודה.",
+      "forBusiness": "עסק קטן בלי צוות שיווק יכול לרכז את חומרי המותג במקום אחד ולקבל טיוטות שנשמעות כמו העסק. בדקו אם התוסף זמין במסלול שלכם, ועברו על כל טקסט לפני שהוא יוצא ללקוחות.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/market-beyond-your-means"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+        "alt": "כרטיס כתום של OpenAI עם הכותרת Market beyond your means."
+      }
+    },
+    {
+      "id": "n8n-agent-guardrails",
+      "topic": "automation",
+      "headline": "ב־n8n אפשר להגדיר לסוכני AI כללים קשיחים: חסימת מידע אישי, אישור אנושי ותקציב",
+      "summary": "מגרסה 3.7, סוכנים ב־n8n מקבלים אזור Guardrails עם בדיקות מוכנות למידע אישי, מפתחות סודיים, קישורים מחוץ לרשימה מותרת וניסיונות פריצה, ולכל כלל בוחרים אם לחסום, להסתיר את המידע או לשלוח לאישור ב־Slack או ב־Teams. אפשר גם לבנות בדיקה משלכם כ־Workflow ולקבוע תקציב לשיחה ולחודש.",
+      "forBusiness": "אם סוכן AI שלכם עונה ללקוחות או משנה רשומות ב־CRM, זו דרך לוודא שהוא לא ימסור פרטים אישיים ולא יבצע פעולה רגישה בלי אישור של אדם. n8n עצמה מזהירה שבדיקות שמבוססות על מודל לא יתפסו הכול, ושהן מוסיפות קצת עלות וזמן.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/12/Update_n8nAgents_Guardrails-BlogHeader.jpg",
+        "alt": "מסך הגדרות של סוכן ב־n8n עם Guardrails, יעד לאישורים ב־Slack ותקציב חודשי."
+      }
+    },
+    {
+      "id": "pipedream-workflows-deprecated",
+      "topic": "automation",
+      "headline": "Pipedream סוגרת את שירות האוטומציות Workflows, ואת הנתונים אפשר לייצא עד 30 באפריל",
+      "summary": "Pipedream הודיעה שהשירות Workflows וכלי הסוכנים String יצאו משימוש החל מ־17 בדצמבר 2026, אחרי תקלה ב־4 בדצמבר ובדיקה של מה שנדרש כדי להביא אותם לרמת האבטחה של שאר הפלטפורמה. כל נתוני Workflows, כולל החיבורים לחשבונות, יימחקו ב־30 באפריל 2027, והמנויים מקבלים החזר כספי מ־4 בדצמבר ועד סוף תקופת החיוב.",
+      "forBusiness": "אם יש לכם אוטומציות ב־Pipedream Workflows, הן כבר לא רצות: ייצאו כל פרויקט עם כלי הייצוא ובנו אותן מחדש ב־n8n, ב־Make או ב־Zapier. הסיסמאות והחיבורים לא נכללים בייצוא, אז תצטרכו לחבר מחדש כל חשבון; Pipedream Connect לא מושפע.",
+      "source": {
+        "name": "Pipedream",
+        "url": "https://pipedream.com/docs/workflows"
+      }
+    },
+    {
+      "id": "skydive-windows-plus",
+      "topic": "ai",
+      "headline": "Skydive של ChatGPT מגיע ל־Windows, ומנויי Plus יכולים לנסות אותו שעה בשבוע",
+      "summary": "מצב Skydive, שבו ChatGPT מפעיל את המחשב לפי פקודות קוליות, זמין עכשיו גם באפליקציית ChatGPT ל־Windows, כמה ימים אחרי ההשקה ב־macOS. עד 2 בינואר מנויי Plus ו־Business Standard יכולים להשתמש בו שעה בשבוע בלי תוספת תשלום; עד עכשיו הוא היה פתוח רק ל־Pro ול־Business Premium.",
+      "forBusiness": "מי שעובד ב־Windows ומשלם על Plus יכול לבדוק בחינם עד 2 בינואר אם Skydive חוסך זמן במשימות משרד חוזרות. כדי להשתמש בו צריך לתת לו הרשאה להקליט אודיו ואת מה שעל המסך, אז כדאי לנסות על מחשב בלי מידע רגיש פתוח.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "alt": "מסך מחשב נייד עם חלונית Skydive של ChatGPT במצב האזנה."
+      },
+      "continues": {
+        "date": "2026-12-15",
+        "id": "openai-skydive",
+        "headline": "OpenAI משיקה את Skydive: ChatGPT ל־Mac מפעיל את המחשב לפי פקודות קוליות או כתובות"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "openai-agent-oversight-study",
+      "topic": "research",
+      "text": "מחקר של OpenAI: חוקרים שנשאלו מה סוכן ה־AI שלהם החליט בהחלטות החשובות ביותר ענו נכון ב־51% מהמקרים בלבד.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+        "alt": "כרטיס ירוק של OpenAI עם כותרת המחקר על פיקוח אנושי על סוכנים."
+      }
+    },
+    {
+      "id": "nemotron-arabic-prompt-language",
+      "topic": "ai",
+      "text": "בתמלול ערבית עם Nemotron 3.5 Transcribe של NVIDIA, הנחיה כתובה בערבית במקום באנגלית הורידה את שיעור השגיאות ב־19.9%.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      },
+      "image": {
+        "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+        "alt": "איור של נציג עם אוזניות מול שני מסכים, עם סמלי שעון וגלובוס."
+      }
+    },
+    {
+      "id": "1password-fake-interview-breach",
+      "topic": "security",
+      "text": "פריצה ל־1Password התחילה בראיון עבודה מזויף למפתח; התוקף הוריד שמות ומיילים של לקוחות, ולפי החברה הכספות המוצפנות לא נפגעו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+        "alt": "הלוגו של 1Password על רקע משרד חשוך עם מסכי קוד."
+      }
+    },
+    {
+      "id": "litellm-proxy-critical",
+      "topic": "security",
+      "text": "פרצות קריטיות ב־LiteLLM מאפשרות לכל מי שמחזיק מפתח תקף להשתלט על השרת ולגנוב את מפתחות ה־AI; התיקון בגרסאות 1.108.33, 1.112.9, 1.113.7 ו־1.114.1.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+        "alt": "הלוגו של LiteLLM לצד רשומת בדיקה עם מפתחות מוסתרים."
+      }
+    },
+    {
+      "id": "suomirat-clickfix-wordpress",
+      "topic": "security",
+      "text": "אתרי WordPress פרוצים מציגים בדיקת \"אני לא רובוט\" מזויפת שמבקשת להדביק פקודה, ומתקינה את הדלת האחורית SUOMIRAT שמתפשטת ברשת.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+        "alt": "איור של חלון דפדפן קרוע עם תיבת Verify you are human ומתחתיו שם הנוזקה."
+      }
+    },
+    {
+      "id": "acronis-cpanel-exploited",
+      "topic": "security",
+      "text": "תוקפים מנצלים שתי פרצות בתוסף הגיבוי של Acronis ל־cPanel ול־WHM כדי לקבל הרשאות גבוהות בשרת; התיקון בגרסה 1.9.3.1039.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
+        "alt": "הלוגואים של Acronis ושל cPanel זה לצד זה, עם מספרי הפרצות והגרסה המתוקנת."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "radiq",
+      "name": "Radiq",
+      "text": "מזהה עבודה שחוזרת על עצמה בין אפליקציות במחשב ובונה ממנה אוטומציה שאתם מאשרים לפני שהיא רצה.",
+      "source": {
+        "name": "Product Hunt",
+        "url": "https://www.producthunt.com/products/radiq"
+      },
+      "icon": "https://ph-files.imgix.net/50d10367-0dc9-40f7-b416-d3f954f90d34.png?auto=format&fit=crop&h=128&w=128"
+    },
+    {
+      "id": "tinysearch",
+      "name": "TinySearch",
+      "text": "API לחיפוש באינטרנט לסוכני AI, שמחזיר תוצאות רשת, חדשות ומאמרים כ־JSON עם סינון לפי מדינה, שפה ותאריך.",
+      "source": {
+        "name": "Product Hunt",
+        "url": "https://www.producthunt.com/products/tinysearch"
+      },
+      "icon": "https://ph-files.imgix.net/6eb7241b-3e73-41fa-9d6f-8b45421727c5.jpeg?auto=format&fit=crop&h=128&w=128"
+    },
+    {
+      "id": "vaultite",
+      "name": "Vaultite",
+      "text": "מאגר ידע חינמי בקוד פתוח מקובצי Markdown במחשב, שאפשר לחבר אליו את Claude או ChatGPT כדי שיכתבו בו יחד איתכם.",
+      "source": {
+        "name": "Product Hunt",
+        "url": "https://www.producthunt.com/products/vaultite"
+      },
+      "icon": "https://ph-files.imgix.net/abc4337d-1b95-4da9-a4e6-9e4145cb31ab.png?auto=format&fit=crop&h=128&w=128"
+    },
+    {
+      "id": "tinytoken",
+      "name": "tinytoken",
+      "text": "אפליקציה חינמית לשורת התפריטים ב־Mac שמראה כמה נשאר ממכסות השימוש בכלי AI ומחזירה לשיחות קודמות עם סוכנים.",
+      "source": {
+        "name": "Product Hunt",
+        "url": "https://www.producthunt.com/products/tinytoken"
+      },
+      "icon": "https://ph-files.imgix.net/launch-image-uploads/9a5c1517-9dd5-4c2f-8b09-2752a3a8a68c/61d2b36ca02235d9b2efae1017b662ea5f3fd77de7e1ed4bdfd7d2eeb284a16d.png?auto=format&fit=crop&h=128&w=128"
+    },
+    {
+      "id": "spitball",
+      "name": "Spitball",
+      "text": "לוח משותף לסיעור מוחות עם חברי צוות מבוססי AI, שמסמנים משימות בלי אחראי והופכים צילום מסך לאב־טיפוס עובד.",
+      "source": {
+        "name": "Product Hunt",
+        "url": "https://www.producthunt.com/products/spitball"
+      },
+      "icon": "https://ph-files.imgix.net/launch-image-uploads/b6290af6-b9eb-4e6e-8e85-8efc68f8f3aa/a7a4296b524bb4af7afbe944893dfe5836efe06b74c4a5662106665199422791.gif?auto=format&fit=crop&frame=1&h=128&w=128"
+    },
+    {
+      "id": "monospace",
+      "name": "Monospace",
+      "text": "מחבר מסדי נתונים ומערכות SaaS ל־API אחד, כדי שסוכני AI יקראו ויכתבו נתונים לפי הרשאות ועם יומן פעולות מלא.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/monospace"
+      },
+      "icon": "https://resize.imagekit.co/g-OQmu7HOXHg_QSUAHTuQjRi07lUO46QJF2v36ud-BU/s:80:80/dpr:2/plain/s3://betalist-production/trpjad01l2y3j3piao1x0ufba735"
+    },
+    {
+      "id": "gedmo",
+      "name": "Gedmo",
+      "text": "שליחת קבצים מוצפנים בקישורים שפגים אחרי 24 שעות, בלי שהנמען צריך חשבון. 10GB חינם, ומסלולים בתשלום מ־10 דולר לחודש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/gedmo"
+      },
+      "icon": "https://resize.imagekit.co/qgfjvtuO4HfQcQMwn2-2_3wEcHDGva6Zi0_QuqXVTeY/s:80:80/dpr:2/plain/s3://betalist-production/9j9lg128ly42gg4e998y9huwzn2c"
+    },
+    {
+      "id": "rentology",
+      "name": "Rentology",
+      "text": "מערכת לניהול השכרות קצרות וארוכות: הודעות לאורחים ולבעלים, מחירים, ניקיון ותיקונים, עם סנכרון ליומני Airbnb ו־Vrbo.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/rentology"
+      },
+      "icon": "https://resize.imagekit.co/GBTZw0ozK-cCs7A80NEkZ8X01oVgcLMjLidNpQkGAZo/s:80:80/dpr:2/plain/s3://betalist-production/lircdrzgi4zpstu4tkllkp4b9s3s"
+    }
+  ]
+}

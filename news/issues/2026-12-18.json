@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-18",
+  "stories": [
+    {
+      "id": "lovable-native-mobile-apps",
+      "topic": "mobile",
+      "headline": "Lovable בונה עכשיו אפליקציות iOS ו־Android אמיתיות מתיאור במילים, עד ההגשה לחנויות",
+      "summary": "כלי בניית האפליקציות Lovable מאפשר מעכשיו, בכל מסלולי המנוי, ליצור אפליקציות טבעיות ל־App Store ול־Google Play, או להפוך אפליקציית ווב קיימת לאפליקציה כזו. הכלי מלווה גם את הבדיקה בטלפון ואת ההגשה לחנויות, מסמן דרישות של החנות תוך כדי עבודה ומתקן הערות של בודקי Apple ו־Google שמדביקים לו; האפליקציות נבנות ב־Expo וב־React Native.",
+      "forBusiness": "אפשר להגיע מהר לאב־טיפוס של אפליקציה לעסק, ועד סוף השנה האפליקציה הראשונה בחשבון לא עולה קרדיטים (עד 20). עדיין צריך חשבון מפתח ב־Apple וב־Google, ואפליקציה שתחזיק לקוחות לאורך זמן דורשת בדיקה ותחזוקה.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      }
+    },
+    {
+      "id": "firestore-mongodb-same-database",
+      "topic": "mobile",
+      "headline": "Firestore מאפשר להעביר מסד MongoDB בלי לשכתב קוד ולחבר אליו ישירות את האפליקציה",
+      "summary": "ב־Firestore Enterprise edition אפשר מעכשיו להפעיל על אותו מסד נתונים גם את ממשק Firestore וגם את הממשק התואם ל־MongoDB. השרתים ממשיכים לעבוד עם הדרייברים והשאילתות של MongoDB, ואפליקציות ווב, iOS, Android ו־Flutter ניגשות לאותם נתונים דרך ה־SDK של Firebase, כולל Security Rules.",
+      "forBusiness": "עסק עם אפליקציה שנשענת על MongoDB Realm, שהוצא משימוש, או על שכבת ביניים שנבנתה בעצמו, יכול לבדוק מעבר בלי לכתוב את השרת מחדש. כדאי להשוות עלויות ולבדוק את המעבר על עותק לפני שמזיזים נתונים חיים.",
+      "source": {
+        "name": "Firebase",
+        "url": "https://firebase.blog/posts/2026/12/mongodb-workloads-to-firestore"
+      },
+      "image": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/first-class-blog.appspot.com/o/blog-assets%2F2026%2F12%2Fmongodb-workloads-to-firestore%2Fog%2Fog-mongodb-workloads-to-firestore.png?alt=media",
+        "alt": "כרטיס של Firebase עם הכותרת על העברת MongoDB ל־Firestore וסמל Firestore."
+      }
+    },
+    {
+      "id": "claude-quick-write-voice-tasks",
+      "topic": "ai",
+      "headline": "Claude מקליד בכל אפליקציה לפי הכתבה קולית ומקבל משימות במצב קולי",
+      "summary": "תכונת Quick write, בבטא באפליקציית Claude למחשב ב־Windows, Mac ו־Linux, מקלידה טקסט לפי דיבור כמעט בכל אפליקציה או אתר, או כותבת טיוטה של תשובה לפי הנחיה קצרה; היא פתוחה גם למשתמשי Free. מנויי Pro, Max, Ultra ו־Team יכולים גם לתת ל־Claude משימות בקול, כמו מסמך או עדכון גיליון, ולהמשיך לדבר בזמן שהוא עובד.",
+      "forBusiness": "מי שעונה על הרבה מיילים והודעות ביום יכול לנסות את זה כבר עכשיו. Anthropic אומרת שההקלטות לא נשמרות, אבל הבקשות והטקסט נשמרים, לכן כדאי לחשוב לפני שמשתמשים בזה על מידע רגיש של לקוחות.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg",
+        "alt": "תיבת דואר ובה תשובה שכתב Claude מוכנה להוספה עם כפתור Insert."
+      }
+    },
+    {
+      "id": "mistral-5-nano-flash",
+      "topic": "ai",
+      "headline": "Mistral משחררת שני מודלים פתוחים, Mistral 5 Nano ו־Flash, במחיר נמוך",
+      "summary": "Mistral הציגה בתצוגה מקדימה את Mistral 5 Nano ואת Mistral 5 Flash, מודלים עם משקולות פתוחות שפותחו יחד עם NVIDIA, ולפי החברה מתחרים במודלים הפתוחים הסיניים המובילים בגודל קטן יותר. ב־API של Mistral, Flash עולה 0.21 דולר למיליון טוקנים בקלט ו־0.60 בפלט, ו־Nano חצי מזה; המודלים זמינים גם להורדה מ־Hugging Face.",
+      "forBusiness": "למי שמריץ אוטומציות עם הרבה קריאות למודל, זו אפשרות זולה לבדוק מול המודל שבשימוש היום. Nano רץ על כרטיס NVIDIA Hopper אחד, ולכן אפשר גם להריץ אותו בשרת שלכם כשהנתונים לא צריכים לצאת החוצה.",
+      "source": {
+        "name": "Mistral",
+        "url": "https://mistral.ai/news/mistral-5/"
+      },
+      "image": {
+        "url": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+        "alt": "איור פיקסלים של חתול כתום רץ וחתול בתוך ספל עם האות M על רקע ירוק."
+      }
+    },
+    {
+      "id": "n8n-ai-sdr-freddie",
+      "topic": "automation",
+      "headline": "n8n בנתה סוכן AI שעונה לכל פנייה נכנסת וקובע פגישות מכירה, והוא יצר צנרת של 2.7 מיליון יורו",
+      "summary": "ב־n8n בנו את Freddie, סוכן AI שעונה על פניות נכנסות, שואל שאלות כדי להבין מה הלקוח צריך ומעביר לנציג אנושי או קובע לבד פגישה עם איש מכירות. לפי החברה הוא עונה ל־100% מהפניות, הפחית זמן תגובה משעות לדקות, ופגישות שקבע בלי מעורבות אנושית יצרו צנרת מכירות של יותר מ־2.7 מיליון יורו.",
+      "forBusiness": "החלטה מעניינת שלהם: הסוכן מטפל רק בפניות שנכנסות, לא בפנייה יזומה ללקוחות, ואומר ללקוח שהוא מדבר עם AI. עסק שמקבל הרבה פניות דומות יכול להתחיל מכאן, עם נציג אנושי שמקבל את המקרים החשובים.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/11/n8n_on_n8n_04_Freddie_blog_header.jpg",
+        "alt": "איור של שני צמתים של n8n מחוברים, עם הכיתוב on ו־#04."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "supabase-mcp-chatgpt-managed-auth",
+      "topic": "automation",
+      "text": "שרת ה־MCP של Supabase תומך בהתחברות מנוהלת ב־ChatGPT: מנהל מאשר פעם אחת וכל הצוות מחובר; בבטא ל־ChatGPT Business ו־Enterprise עם Supabase Team ומעלה.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-17-supabase-mcp-now-supports-managed-authorization-in-chatgpt/og.png",
+        "alt": "כרטיס של Supabase על התחברות מנוהלת ב־ChatGPT."
+      }
+    },
+    {
+      "id": "meta-muse-realtime-voice-api",
+      "topic": "ai",
+      "text": "Meta פתחה למפתחים את Muse Realtime Voice, המודל הקולי של העוזר Muse, כדי לבנות סוכן קולי באפליקציה, עם יותר מ־200 קולות מוכנים.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+      }
+    },
+    {
+      "id": "thinking-machines-inkling-interaction",
+      "topic": "ai",
+      "text": "Thinking Machines פתחה תצוגה מקדימה של Inkling Interaction, מודל שמקשיב ומדבר בו בזמן ורואה וידאו ומסך; הדגמה חינמית בארה\"ב בלבד, ולמפתחים רשימת המתנה.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      }
+    },
+    {
+      "id": "android-18-time-based-gc",
+      "topic": "mobile",
+      "text": "ב־Android 18 איסוף הזיכרון באפליקציות יופעל לפי זמן, לכל האפליקציות. אפשר לבדוק את ההשפעה כבר היום ב־Pixel עם Android 17 או בבטא של Android 18.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/Timed_Garbage_strapi_83efb00db9_1QAe7c.webp",
+        "alt": "איור של הפוסט על איסוף זיכרון לפי זמן ב־Android."
+      }
+    },
+    {
+      "id": "android-xr-200-apps",
+      "topic": "mobile",
+      "text": "ב־Google Play יש כבר יותר מ־200 אפליקציות ומשחקים עם תג Made for XR; התג ניתן אוטומטית כשה־AndroidManifest מצהיר על יכולות XR.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/1216_ABL_187_Aura_feature_drop_moment_x_Catalyst_Program_03_b07bcbc389_VwNoY.webp",
+        "alt": "איור של תוכנית Android XR Developer Catalyst."
+      }
+    },
+    {
+      "id": "php-critical-fixes-dec",
+      "topic": "security",
+      "text": "PHP תיקנה 15 פרצות, חמש מהן קריטיות, ב־8.2.37, 8.3.38, 8.4.29, 8.5.14 ו־8.6.1. מי שמנהל אתר PHP צריך לבקש מהאחסון לעדכן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
+        "alt": "איור על פרצות אבטחה ב־PHP."
+      }
+    },
+    {
+      "id": "drupal-jsonapi-exploited",
+      "topic": "security",
+      "text": "Drupal: פרצה קריטית במודול JSON:API מנוצלת בתקיפות וחושפת נתונים מוגבלים בלי התחברות. עדכנו ל־12.0.1, 11.5.1, 11.4.15 או 10.6.24.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+        "alt": "איור על פרצה ב־API של Drupal."
+      }
+    },
+    {
+      "id": "nodejs-26-json-parse",
+      "topic": "security",
+      "text": "פרצה קריטית ב־JSON.parse ב־Node.js 26 מאפשרת להפיל שרת בלי התחברות. עדכנו ל־26.15.1 והפעילו מחדש; Node.js 22 ו־24 לא מושפעים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+        "alt": "איור על פרצה ב־Node.js."
+      }
+    },
+    {
+      "id": "jsdelivr-webrtc-skimmers",
+      "topic": "security",
+      "text": "קוד לגניבת כרטיסי אשראי הוגש דרך jsDelivr בתחפושת של Vue, jQuery ו־Bootstrap והוזרק לדפי תשלום. בדקו אילו סקריפטים חיצוניים נטענים בדף התשלום שלכם.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
+        "alt": "איור על גניבת פרטי תשלום מאתרים."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "gatheriq",
+      "name": "GatherIQ",
+      "text": "איסוף מסמכים מלקוחות בקישור אחד, עם תזכורות אוטומטיות ו־AI שבודק שכל קובץ הוא מה שביקשתם. מיועד לרואי חשבון ומנהלי חשבונות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/gatheriq"
+      },
+      "icon": "https://resize.imagekit.co/t5xF2KBJCKDsrCipPljbyRViR2gdfZL2vYw7OK4bHaM/s:80:80/dpr:2/plain/s3://betalist-production/g8w2md99h48gh6ceu4wovw82yhb8"
+    },
+    {
+      "id": "turnshift",
+      "name": "TurnShift",
+      "text": "יומן צוות למשמרות ותורנויות בסגנון Google Calendar, עם התראות ב־Slack, Teams או מייל. חינם עד 5 אנשים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/turnshift"
+      },
+      "icon": "https://resize.imagekit.co/OzftDnWt8jExmVHw5Ho45B8XsxLM0etRL5kQuM9ojkM/s:80:80/dpr:2/plain/s3://betalist-production/34ixzj9get1nboa77l8uihp234zt"
+    },
+    {
+      "id": "appilite-ai",
+      "name": "Appilite AI",
+      "text": "מערכת CRM, ERP ומשאבי אנוש שמפעילים בשיחה עם סוכני AI, עם הרשאות, אישורים ויומן של כל פעולה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/appilite-ai"
+      },
+      "icon": "https://resize.imagekit.co/6Gr8LhDqyJeHVViSSzVy9qarwEvTw1fkeYh7Q4n9jeQ/s:80:80/dpr:2/plain/s3://betalist-production/598rrno11tko71xhmr0xwozjie23"
+    },
+    {
+      "id": "henrik-managed",
+      "name": "Henrik Managed",
+      "text": "סוכן AI אישי לכל עובד, עם זיכרון וחיבורים לכלים, שעובד ב־Slack ובצ'אט ומופעל ממיילים, מהיומן או לפי לוח זמנים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/henrik-managed"
+      },
+      "icon": "https://resize.imagekit.co/tQRHpeGhVmfks7WIsN6ySbPQXO4-zXv76rfAGqvBLrg/s:80:80/dpr:2/plain/s3://betalist-production/rmte979s1bp9gmmbpcdfprt81wml"
+    },
+    {
+      "id": "testee",
+      "name": "testee",
+      "text": "מראיין AI למועמדים בקול או בטקסט, ב־13 שפות, שמחזיר לצוות דוח עם ציון, ציטוטים, הקלטה ותמלול.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/testee"
+      },
+      "icon": "https://resize.imagekit.co/9bzRItycLqAa8cAiNJ-yT8WwMRBRqQB-a1wPY0Z8JLU/s:80:80/dpr:2/plain/s3://betalist-production/w0yzl9auw3jvsdn1uv5xj9zerx1t"
+    },
+    {
+      "id": "securecoms",
+      "name": "SecureComs",
+      "text": "חדר מוצפן לכל לקוח עם הודעות, שיחות וקבצים, שסוכני AI יכולים להצטרף אליו, ויומן של מי עשה מה. מיועד למשרדים ולסוכנויות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/securecoms"
+      },
+      "icon": "https://resize.imagekit.co/S2kkJYC_KOW8Rz6LRzATCOxQ68IVyQa-fmwyO9eQEWc/s:80:80/dpr:2/plain/s3://betalist-production/3kv5g78wj93f1kttunlvbvsfm20s"
+    },
+    {
+      "id": "diwink",
+      "name": "Diwink",
+      "text": "מכסות הדפסה והרשאות למדפסות במחשבי Windows בלי שרת הדפסה, עם מעקב אחרי טונר, תקלות ומספר דפים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/diwink"
+      },
+      "icon": "https://resize.imagekit.co/9ilod5xxOLCK0ub0-bF2AkKJIVjw65_AxSoZiUeeyao/s:80:80/dpr:2/plain/s3://betalist-production/zg0obxw3q65cvny620lnyc1vvg3w"
+    },
+    {
+      "id": "videobee",
+      "name": "VideoBee",
+      "text": "כיווץ, המרה וחיתוך של סרטונים עד 10GB בדפדפן, ל־19 פורמטים, בלי הרשמה ובלי סימן מים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/videobee"
+      },
+      "icon": "https://resize.imagekit.co/rLZW1Oi_Nds0wEfqEPOSYYe5g8WdlbcQTNPwNbg93Z8/s:80:80/dpr:2/plain/s3://betalist-production/0s67jeu4nixtm0qgtvjk5orw2r70"
+    }
+  ]
+}

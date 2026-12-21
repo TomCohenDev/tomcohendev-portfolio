@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "id": "google-play-2026-subscriptions",
+      "topic": "mobile",
+      "headline": "Google Play מסכמת את 2026: חיוב לפי שימוש ל־AI ו־60 יום לתיקון תשלום של מנוי",
+      "summary": "בסיכום השנה למפתחים Google מפרטת חידושים ב־Play: מנויים לכמה יחידות, חיוב לפי שימוש לתכונות AI ועגלה שמשלבת מנוי ורכישה חד־פעמית. תקופת ההחזרה של מנוי שהתשלום שלו נכשל הוארכה כברירת מחדל ל־60 יום, ולפי Google זה הוריד אצל מפתחים מובילים עד 18% מהנטישה הלא רצונית.",
+      "forBusiness": "אם יש לאפליקציה שלכם מנויים, כדאי לבדוק ב־Play Console את דף Merchandising and optimization ואת האפשרות לבטל או לשחזר מנוי מתוך האפליקציה עם הצעת שימור. מי שמוכר בכמה שפות יכול להעלות קובץ CSV או Google Sheet ולקבל מ־Gemini טיוטת תרגום של דף החנות לבדיקה.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/notes-from-google-play-2026"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/04_Blog_Strapi_Banner_V6_cb105d2df4_ZY7RB9.webp",
+        "alt": "איור של טלפון עם חיפוש, שלט משחק ומסך עם גרף צמיחה."
+      }
+    },
+    {
+      "id": "expo-sdk-59-beta-ai",
+      "topic": "mobile",
+      "headline": "Expo SDK 59 בבטא: אפליקציות יכולות להשתמש במודל שפה שרץ על הטלפון עצמו",
+      "summary": "Expo פתחה בטא של SDK 59 עם React Native 0.89, והגרסה היציבה מתוכננת לתחילת ינואר. החבילה החדשה expo-ai נותנת לאפליקציה גישה למודל השפה של המכשיר, Foundation Models של Apple ב־iOS ו־Gemini Nano ב־Android, והבקשות לא נשלחות לשירות חיצוני.",
+      "forBusiness": "אפליקציה שבנויה על Expo תוכל לסכם טקסט או למיין תוכן בלי לשלם על API ובלי לשלוח מידע של לקוחות לשרת. הזמינות תלויה במכשיר ובמודל שבו, אז צריך לתכנן חלופה, וכדאי לחכות לגרסה היציבה לפני שמשדרגים אפליקציה פעילה.",
+      "source": {
+        "name": "Expo",
+        "url": "https://expo.dev/changelog/sdk-59-beta"
+      },
+      "image": {
+        "url": "https://cdn.sanity.io/images/9r24npb8/production/3922977994fb657c46e2184dbf6c1629ae164c02-1800x1012.png?rect=0,34,1800,945&w=1200&h=630&fm=webp&q=80&auto=format",
+        "alt": "כרטיס כותרת אפור עם הכיתוב SDK 59 ותגית Expo SDK Beta."
+      }
+    },
+    {
+      "id": "gemini-live-1",
+      "topic": "ai",
+      "headline": "Google משיקה מודלים קוליים חדשים: Gemini Live 1 ביותר מ־70 שפות ומודל שמדבר ומקשיב בו בזמן",
+      "summary": "Gemini Live 1 הוא מודל לשיחה קולית בזמן אמת לסוכנים קוליים, ביותר מ־70 שפות ועם יותר מ־2,000 קולות, ו־Gemini Live Duplex 1 רואה, מקשיב ומדבר בו בזמן ומותאם בעיקר לאנגלית. שניהם זמינים לניסיון ב־Google AI Studio ודרך Live Interactions API, ו־Gemini Live 1 כבר פועל באפליקציית Gemini בנייד.",
+      "forBusiness": "מי שבונה מענה טלפוני או עוזר קולי ללקוחות יכול לבדוק את המודלים כבר עכשיו ב־AI Studio, ו־Google נותנת הנחה של 95% על טוקנים שנשמרו במטמון בשיחות ארוכות. ההודעה לא מפרטת את איכות העברית, אז כדאי לבדוק אותה בעצמכם לפני שמחליטים.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+        "alt": "תמונת הכרזה של Gemini Live 1 ו־Gemini Live Duplex 1."
+      }
+    },
+    {
+      "id": "muse-images-video",
+      "topic": "ai",
+      "headline": "Muse של Meta מייצר עכשיו תמונות וסרטונים, והמודלים ייכנסו גם לכלי הפרסום של Meta",
+      "summary": "Meta השיקה את Muse Video 2 ו־Muse Image 2, שיוצרים ועורכים תמונות וסרטונים עם קול מתוך Muse, וגם ב־Instagram, ב־WhatsApp, ב־Messenger וב־Edits. סרטון בודד מגיע עד 30 שניות, ו־Muse יכול לחבר כמה סצנות לסרטון ארוך יותר ולשמור על אותן דמויות לפי תמונה או סרטון לדוגמה.",
+      "forBusiness": "לפי Meta, עסקים קטנים יכולים להכין ב־Muse מודעות ותוכן, והמודלים יפעילו את יצירת התמונות ב־Advantage+ creative ואת יצירת הווידאו ב־Ads Creative Studio. אפשר לנסות אותו לטיוטות של מודעות, אבל כדאי לבדוק כל תוצר לפני שהוא יוצא בשם העסק.",
+      "source": {
+        "name": "Meta",
+        "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      },
+      "image": {
+        "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+        "alt": "דמות הפרווה של Muse הולכת ברחוב מואר בשמש."
+      },
+      "continues": {
+        "date": "2026-12-11",
+        "id": "muse-business-integrations",
+        "headline": "Muse של Meta מתחבר ל־HubSpot, ל־Xero ול־Zendesk ונכנס למנויי Meta One לעסקים"
+      }
+    },
+    {
+      "id": "make-locked-connections",
+      "topic": "automation",
+      "headline": "Make מאפשרת לנעול חיבורים רגישים, כך שעמיתים מריצים תרחישים בלי לשנות את החיבור",
+      "summary": "בעדכון של Make לנובמבר 2026 נוספה נעילה של חיבורים ומפתחות: חברי צוות יכולים להריץ ולתקן תרחישים שמשתמשים בחיבור נעול, אבל לא לערוך אותו או להשתמש בו בתרחישים חדשים. באותו עדכון יצא Plugin ל־Claude שבונה ומריץ תרחישים מתוך הצ'אט, ו־Meta AI (Muse) נוסף לאפליקציות המאומתות.",
+      "forBusiness": "אם תרחיש בצוות שלכם משתמש בחשבון Gmail אישי או במפתח API של מערכת חיה, כדאי לנעול את החיבור כדי שרק הבעלים יוכל לשנות או למחוק אותו. מי שעובד עם Claude יכול לחבר את ה־Plugin ולהפוך משימה שחוזרת על עצמה לתרחיש בלי לצאת מהשיחה.",
+      "source": {
+        "name": "Make",
+        "url": "https://community.make.com/t/releases-on-make-november-2026/122026"
+      },
+      "image": {
+        "url": "https://europe1.discourse-cdn.com/flex013/uploads/make/optimized/3X/b/1/b1f4beaba6ce59791b4442262e37639fdc503232_2_1024x576.jpeg",
+        "alt": "כרטיס סגול של Make עם הכותרת עדכונים וחידושים, נובמבר 2026."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "zapier-claude-signin",
+      "topic": "automation",
+      "text": "אפשר להירשם ולהתחבר ל־Zapier עם חשבון Claude, בבטא למשתמשי Claude Free, Pro, Max, Ultra ו־Team.",
+      "source": {
+        "name": "Zapier",
+        "url": "https://zapier.com/blog/sign-in-to-zapier-with-claude"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/lzny33ho1g45/3TArNNHRcnzSz0TLoUPJgR/a46b805bc8fd51699f0fc4d1cd28fa62/claude-app-tips-hero.jpg",
+        "alt": "איור כותרת של Zapier על עבודה עם Claude."
+      }
+    },
+    {
+      "id": "n8n-assistant-enterprise",
+      "topic": "automation",
+      "text": "n8n Assistant, שבונה ומתקן Workflows מתיאור במילים, נפתח בבטא ל־Enterprise ו־Business בהתקנה עצמית; ב־Enterprise Cloud ברבעון הראשון של 2027.",
+      "source": {
+        "name": "n8n",
+        "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/"
+      },
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2026/12/c7f6e50b-0aa9-4d5c-a302-5aea3ac4a213-1.png",
+        "alt": "איור הכרזה של n8n Assistant לארגונים."
+      }
+    },
+    {
+      "id": "meta-marketing-api-mcp",
+      "topic": "automation",
+      "text": "Meta חיברה את Marketing API ל־Social Technologies MCP: סוכן קוד יכול לבדוק חסימות קצב, שגיאות ומכסות של חשבון מודעות.",
+      "source": {
+        "name": "Meta for Developers",
+        "url": "https://developers.facebook.com/blog/post/2026/12/16/troubleshoot-marketing-api-social-technologies-mcp/"
+      }
+    },
+    {
+      "id": "adobe-genai-off",
+      "topic": "ai",
+      "text": "Adobe מוסיפה הגדרה שמכבה את כל תכונות ה־AI הגנרטיבי ב־Photoshop וב־Lightroom; ב־Illustrator וב־InDesign היא תגיע בינואר.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200",
+        "alt": "מסך ההגדרות של Adobe עם האפשרות לכבות תכונות AI גנרטיבי."
+      }
+    },
+    {
+      "id": "gemini-titanium",
+      "topic": "ai",
+      "text": "Google השיקה את Gemini Titanium, מודל להגנת סייבר שמצא 140 פרצות לא ידועות ב־Chromium; הוא זמין רק לשותפים מאושרים.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+        "alt": "תמונת שער של Gemini Titanium."
+      }
+    },
+    {
+      "id": "cisco-asa-vpn-exploited",
+      "topic": "security",
+      "text": "פרצה בדירוג 10.0 ב־VPN של חומות האש Cisco ASA ו־FTD מנוצלת בפועל; גם מכשיר שעודכן בספטמבר צריך את העדכונים החדשים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+        "alt": "איור על פרצה בחומות האש של Cisco."
+      }
+    },
+    {
+      "id": "onlyoffice-vcenter-exploited",
+      "topic": "security",
+      "text": "CISA מזהירה שפרצות קריטיות ב־ONLYOFFICE Workspace וב־VMware vCenter מנוצלות בפועל; לשתיהן יצא תיקון בנובמבר 2026.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
+        "alt": "איור על פרצות ב־VMware vCenter וב־ONLYOFFICE."
+      }
+    },
+    {
+      "id": "randreaper-israel-wiper",
+      "topic": "security",
+      "text": "ESET: חברה ישראלית עם קשרים לתעשייה הביטחונית הותקפה ב־RandReaper, כלי שפועל ברמת ה־UEFI ומוחק נתונים כדי להשבית מחשבים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
+        "alt": "איור על הכלי RandReaper שמוחק נתונים."
+      }
+    },
+    {
+      "id": "keenadu-android-tablets",
+      "topic": "security",
+      "text": "BSI בגרמניה מתריעה על טאבלטים זולים עם Android שמגיעים מהמפעל עם הדלת האחורית Keenadu, ומציגה אזהרה על המסך של מכשירים נגועים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+        "alt": "איור על אזהרה שמוצגת במכשירי Android נגועים."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "sekary",
+      "name": "sekary",
+      "text": "הופך הודעה קולית או כתובה לפעולה בעסק, כמו לקוח, תור או הוצאה חדשה, ומבצע אותה רק אחרי שאישרתם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/sekary"
+      },
+      "icon": "https://resize.imagekit.co/D17BQQJ9ulTrU-yXLh8Mq_2bLdawmElkRzM4UQDDL2o/s:48:48/dpr:2/plain/s3://betalist-production/6rl35f7273y9yy7nd4chryvlfnlj"
+    },
+    {
+      "id": "notie",
+      "name": "Notie",
+      "text": "טפסים בסגנון מסמך ללקוחות: הוראות, רשימות ושאלות בקישור אחד בלי התחברות, ותוכנית חינמית בלי הגבלת תשובות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/notie"
+      },
+      "icon": "https://resize.imagekit.co/Uw3qPsmd9gV2XYjC3mDzTENo5NzqW-Yiz25rNGEO4HA/s:48:48/dpr:2/plain/s3://betalist-production/aayg85hiqm3h1aeq3padhc25jxaf"
+    },
+    {
+      "id": "heylemon",
+      "name": "Lemon",
+      "text": "עוזר כתיבה ל־Mac ול־Windows: אומרים בקול מה לענות, והוא כותב את ההודעה במקום של הסמן, ב־Gmail, ב־Slack ובכל אפליקציה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/heylemon"
+      },
+      "icon": "https://resize.imagekit.co/B-Rr94BbqPx8yJCvmJ1CKGfor2MlP4RmRGoa-tAQ6PI/s:48:48/dpr:2/plain/s3://betalist-production/kh5lmhzgflww6df7rmf6ji65zmxm"
+    },
+    {
+      "id": "onpage-agent",
+      "name": "OnPage Agent",
+      "text": "סוכן SEO לאתרי WordPress שבודק את האתר כל יום ומתקן כותרות, תיאורים וקישורים; שינויים מסוכנים מחכים לאישור.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/onpage-agent"
+      },
+      "icon": "https://resize.imagekit.co/H2IrVXLXKGaQ51bL5AGXD38kWqvMsk6bOIxpioZQoxY/s:48:48/dpr:2/plain/s3://betalist-production/6h6soi2qv1rje6ucw48bl4jv7wj3"
+    },
+    {
+      "id": "autotouch-ai",
+      "name": "Autotouch AI",
+      "text": "מוצא לידים עם סימני עניין ומריץ פניות במייל, ב־LinkedIn ובטלפון מכלי אחד, עם סנכרון ל־HubSpot, Salesforce ו־Attio.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/autotouch-ai"
+      },
+      "icon": "https://resize.imagekit.co/aJBT2skT4jTO0mKcE0LZbljrILmAA9mSChUa7ro7qgY/s:48:48/dpr:2/plain/s3://betalist-production/860oezbzblxndgaa7ph6hpe88cfd"
+    },
+    {
+      "id": "pumi",
+      "name": "Pumi",
+      "text": "מערכת כרטיסים לצוותי פיתוח ולסוכנויות: כל משימה עוברת הערכה, אישור לקוח, פיתוח, בדיקה ומסירה, עם פורטל ללקוח.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/pumi"
+      },
+      "icon": "https://resize.imagekit.co/SShTroC4iac7U3TM_MJgEC5zAjs2hpApUcC0IcRixAQ/s:48:48/dpr:2/plain/s3://betalist-production/140l47c4r9r72376hvbbz7wjqrf8"
+    },
+    {
+      "id": "sitely",
+      "name": "Sitely",
+      "text": "בונה אתרים ויזואלי ל־Mac ול־iPad בלי קוד, שאפשר להתחיל בו גם דרך סוכן AI עם MCP ולפרסם ממנו את האתר.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/sitely"
+      },
+      "icon": "https://resize.imagekit.co/KeIraYz_GNUqfMbt4BPA3PIuS3F5SF_nPg3ODnwH2gE/s:48:48/dpr:2/plain/s3://betalist-production/vjdaahuscknnzutxu51a2vxk7mtk"
+    },
+    {
+      "id": "besydr",
+      "name": "Besydr",
+      "text": "רץ לצד Claude Code או Codex, מזכיר לסוכן כללים מתיקונים קודמים ובודק את העבודה כשהוא אומר שסיים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/besydr"
+      },
+      "icon": "https://resize.imagekit.co/55d2auhecogb7T7myrKJQL9MQRIPAxQ4UCO0zATd1ZQ/s:48:48/dpr:2/plain/s3://betalist-production/2k6cwolwyka2wh7e007qpbkotjc5"
+    }
+  ]
+}

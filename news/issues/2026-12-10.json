@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-10",
+  "stories": [
+    {
+      "id": "gemini-agent-minis",
+      "topic": "ai",
+      "headline": "Google פותחת את סוכן Gemini לעבודה ב־Workspace ומוסיפה סוכני משנה בשם Minis",
+      "summary": "סוכן Gemini לעבודה מבצע משימות בתוך Gmail, Docs, Calendar ושירותים מחוברים כמו Slack, ומתחיל להגיע למשתמשים בהדרגה בכל העולם. לצדו מגיעים Minis, סוכנים עם תפקיד וגבולות מוגדרים שאפשר לתייג ב־Google Chat או בהערה במסמך; ה־Minis של צוות זמינים בתצוגה מקדימה, והאישיים יגיעו בשבועות הקרובים.",
+      "forBusiness": "עסק שעובד ב־Google Workspace יכול להתחיל לבדוק אילו משימות שגרתיות, כמו רשימות משימות או טיוטות, אפשר להעביר ל־Mini של הצוות. כדאי להגדיר מראש לאילו מערכות ונתונים הסוכן מקבל גישה.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+      }
+    },
+    {
+      "id": "android-studio-compose-migration",
+      "topic": "mobile",
+      "headline": "Android Studio ממיר מסכים ישנים של אפליקציות Android ל־Compose בעזרת סוכן AI",
+      "summary": "הכלי להעברת מסכים מ־Views ל־Jetpack Compose זמין עכשיו ב־Android Studio Rabbit 3, ורץ על סוכן הקוד שבוחרים בסביבה, כמו Claude או Codex. הסוכן ממיר את קובצי ה־XML ואת הקוד שסביבם, ומשווה צילומי מסך לפני ואחרי כדי שהמסך החדש ייראה כמו הישן.",
+      "forBusiness": "Google הודיעה ש־Views נמצא במצב תחזוקה, כך שאפליקציית Android ותיקה תצטרך לעבור ל־Compose בשלב כלשהו. זה הזמן לבקש מהמפתחים הערכה כמה מסכים נשארו, כי העבודה הפכה קלה יותר.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp",
+        "alt": "איור של חלקי פאזל וסימני אישור שעוברים מצד אפור לצד כחול, עם הלוגו של Jetpack Compose."
+      }
+    },
+    {
+      "id": "claude-explore-artifacts",
+      "topic": "ai",
+      "headline": "Claude מוסיף עמוד Explore שבו עובדים מוצאים כלים שעמיתים בנו ומתאימים אותם לעצמם",
+      "summary": "Anthropic פתחה עמוד Explore בבטא, ובו עובדים רואים artifacts שאנשים בחברה פרסמו, כמו לוחות בקרה ואפליקציות קטנות, ויכולים להעתיק ולשנות אותם. העמוד של החברה זמין רק בתוכניות Team ו־Enterprise, בגרסת הדפדפן והמחשב, ובכל העולם חוץ מהאיחוד האירופי ובריטניה.",
+      "forBusiness": "בעסק שכבר משלם על Claude Team, כדאי לבקש מהעובדים לסמן Show on Explore על כלים שימושיים שבנו, כדי שאחרים לא יבנו אותם מחדש. ב־Enterprise מנהל החשבון צריך להפעיל את האפשרות.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+      }
+    },
+    {
+      "id": "ramp-ai-index-dec",
+      "topic": "research",
+      "headline": "נתוני Ramp: ההוצאה של עסקים על AI מאטה ככל שהם ותיקים יותר בשימוש",
+      "summary": "לפי מדד ה־AI של Ramp, שמבוסס על הוצאות בכרטיסים של עסקים אמריקאיים, ההוצאה של עסק על AI גדלה בכ־23.6% בחודש בשנה הראשונה, ובחודש ה־18 הקצב יורד ל־6.8%. עוד לפי הנתונים, חלק המודלים המתקדמים בהוצאה עולה מ־25.2% ל־64% עם הזמן, ומודלים בקוד פתוח מקבלים כ־1% מההוצאה.",
+      "forBusiness": "הנתונים מראים שעסקים לא מוותרים על המודלים החזקים כשהם מתבגרים בשימוש, אלא נהנים מירידת מחירים. כדאי לבדוק פעם ברבעון כמה משלמים על כל כלי AI ואם יש מסלול זול יותר לאותה עבודה.",
+      "source": {
+        "name": "Ramp",
+        "url": "https://econlab.substack.com/p/ai-index-dec-2026"
+      },
+      "image": {
+        "url": "https://substackcdn.com/image/fetch/$s_!9u2l!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9185006b-8a8f-40a8-b324-f2cda49683a5_1220x754.png",
+        "alt": "שלושה גרפי עמודות של שינוי חודשי בהוצאה על OpenAI, Anthropic וכל הספקים יחד."
+      }
+    },
+    {
+      "id": "supabase-trusted-partners",
+      "topic": "automation",
+      "headline": "Supabase מאפשרת לחבר כלים חיצוניים למסד הנתונים בלי למסור להם את הסיסמה",
+      "summary": "בתוכנית Trusted Partner של Supabase, כלי סנכרון, ניטור וצינורות נתונים שמצטרפים מתחברים עם הרשאה זמנית ותפקיד נפרד במסד הנתונים, ולא עם הסיסמה הראשית. אפשר לראות את רמת הגישה לפני האישור, להבחין בשאילתות של הכלי ביומנים ולבטל אותו בכל רגע; זה דורש Postgres 17 ומעלה.",
+      "forBusiness": "אם האפליקציה שלכם על Supabase מחוברת לכלים חיצוניים דרך מחרוזת חיבור עם הסיסמה, כדאי לבדוק אם הכלי כבר בתוכנית ולעבור לחיבור החדש. שימו לב שבינתיים הגישה היא לכל מסד הנתונים, לקריאה או גם לכתיבה.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/secure-database-access-for-trusted-partners"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2026-12-09-secure-database-access-for-trusted-partners/og.png",
+        "alt": "חלון אישור של Supabase שבו כלי חיצוני מבקש גישה לארגון, וחיבור עם אסימון OAuth."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "muse-messenger",
+      "topic": "ai",
+      "text": "סוכן ה־AI של Meta בשם Muse הגיע ל־Messenger ול־Facebook, אחרי WhatsApp ו־Instagram; לפי Meta יש לו יותר מ־10 מיליון משתמשים, והשימוש הנפוץ הוא קניות.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+      }
+    },
+    {
+      "id": "react-native-0-89",
+      "topic": "mobile",
+      "text": "React Native 0.89 יצאה: פרויקטים חדשים ל־iOS משתמשים כברירת מחדל ב־Swift Package Manager, ורשימות מתאימות את עצמן למסך של iPhone Duo.",
+      "source": {
+        "name": "React Native",
+        "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89"
+      }
+    },
+    {
+      "id": "openai-water-electricity",
+      "topic": "research",
+      "text": "OpenAI פרסמה מחקר: שאילתה טיפוסית ב־ChatGPT וב־Codex צרכה ביולי 0.33 ואט־שעה חשמל, והממוצע עמד על 2.9 ואט־שעה בגלל משימות כבדות.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+        "alt": "כותרת המחקר על רקע כחול: כמה מים וחשמל ה־AI צורך."
+      }
+    },
+    {
+      "id": "google-ai-ultra-coding-agents",
+      "topic": "ai",
+      "text": "מנויי Google AI Ultra אישיים יכולים לחבר את המנוי לסוכני קוד כמו Amp, OpenCode ו־Pi ולהשתמש ב־Gemini 4; חשבונות Workspace ועסקים לא כלולים.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+        "alt": "הלוגו של Google AI Ultra מעל שמות סוכני הקוד שאפשר לחבר אליו."
+      }
+    },
+    {
+      "id": "chatgpt-top-iphone-app-2026",
+      "topic": "mobile",
+      "text": "ChatGPT היא האפליקציה החינמית שהורדה הכי הרבה באייפון בארה\"ב ב־2026 לפי Apple, שנה שנייה ברציפות, ו־Gemini עלתה מהמקום העשירי לשני.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+      }
+    },
+    {
+      "id": "aspnet-nemesiis-exploited",
+      "topic": "security",
+      "text": "פרצה קריטית ב־ASP.NET הקלאסי על שרתי IIS כבר מנוצלת בניסיונות תקיפה, פחות מיום אחרי התיקון; מי שמריץ אתר כזה צריך להתקין את עדכון דצמבר.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg",
+        "alt": "איור לכתבה על פרצת NemesIIS בשרתי IIS."
+      }
+    },
+    {
+      "id": "microsoft-december-patch-1329",
+      "topic": "security",
+      "text": "Microsoft תיקנה בעדכון דצמבר 1,329 פרצות, שיא, ושתיים מהן כבר מנוצלות: ב־Azure API Management וב־Exchange Server.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png",
+        "alt": "איור לכתבה על עדכוני האבטחה של Microsoft."
+      }
+    },
+    {
+      "id": "wordpress-extendthemes-feeds",
+      "topic": "security",
+      "text": "תוקפים השתמשו בהודעות שמונה תוספי WordPress של ExtendThemes, ביניהם Kubio ו־Colibri, כדי ליצור חשבונות מנהל נסתרים; כדאי לבדוק את רשימת המנהלים באתר.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png",
+        "alt": "איור לכתבה על חשבונות מנהל נסתרים ב־WordPress."
+      }
+    },
+    {
+      "id": "ivanti-sap-watchguard-patches",
+      "topic": "security",
+      "text": "Ivanti, SAP ו־WatchGuard פרסמו תיקונים לפרצות קריטיות, שלוש מהן בדירוג 10.0 בלי צורך בהתחברות, ביניהן ב־Ivanti ITSM בהתקנה מקומית.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg",
+        "alt": "איור לכתבה על התיקונים של Ivanti ו־SAP."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "texthyper",
+      "name": "Texthyper",
+      "text": "אפליקציה בקוד פתוח לשמירת כתבות וקריאתן בדף נקי, עם הדגשות ושרת MCP שמאפשר לעוזר AI לענות מתוך מה שקראתם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/texthyper"
+      },
+      "icon": "https://resize.imagekit.co/kaRrfEwHj7TMsUZ8Kq6iI3ZRMoT649AUwJTeIN0mIgI/s:80:80/dpr:2/plain/s3://betalist-production/agtft128l64117hz956saxsoskce"
+    }
+  ]
+}
