@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-22",
+  "stories": [
+    {
+      "id": "claude-opus-sonnet-5-6",
+      "topic": "ai",
+      "headline": "Anthropic משיקה את Claude Opus 5.6 ו־Sonnet 5.6, באותו מחיר ועם מכסות כפולות עד 3 בינואר",
+      "summary": "שני המודלים החדשים חזקים יותר בקוד, בניתוח מסמכים ובעבודה חזותית, ו־Sonnet 5.6 הוא עכשיו ברירת המחדל גם בתוכנית החינמית של Claude. המחיר ב־API לא השתנה: Opus 5.6 עולה 4 דולר למיליון טוקנים בקלט ו־20 דולר בפלט, ו־Sonnet 5.6 עולה 2 ו־10 דולר.",
+      "forBusiness": "מי שמשלם על Claude מקבל עד פי 2 שימוש מ־21 בדצמבר עד 3 בינואר, זמן טוב לנסות עליו משימות כבדות. מי שמחובר דרך API צריך לבדוק את הקוד: בשני המודלים החשיבה תמיד פעילה, ובקשה שמכבה אותה תחזיר שגיאה.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/claude-opus-5-6"
+      },
+      "image": {
+        "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+        "alt": "כרטיס ההכרזה עם השמות Claude Opus 5.6 ו־Claude Sonnet 5.6."
+      }
+    },
+    {
+      "id": "instinct-amazon-shopping",
+      "topic": "ai",
+      "headline": "Amazon מאפשרת לסוכן ה־AI של Instinct להמליץ על מוצרים מהקטלוג שלה, אבל הקנייה עוברת ל־Alexa",
+      "summary": "משתמשי Instinct בארה\"ב יכולים לבקש מהסוכן, דרך iMessage ו־RCS, המלצות על מוצרים מתוך הקטלוג של Amazon, בלי לחבר חשבון Amazon. כשמגיעים לקנייה, הסוכן שולח קישור להמשך השיחה עם Alexa for Shopping באתר או באפליקציה של Amazon.",
+      "forBusiness": "לפי Amazon, מוכרים שמשלמים על קידום מוצרים אצלה יכולים להופיע גם בהמלצות של Instinct. לעסקים בישראל אין מה לעשות כרגע, אבל זה סימן לכך שסוכני AI הופכים לערוץ שבו לקוחות מגלים מוצרים.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      }
+    },
+    {
+      "id": "firebase-auth-triggers-2nd-gen",
+      "topic": "mobile",
+      "headline": "Firebase: פעולות אוטומטיות בהרשמה ובמחיקת משתמש עובדות עכשיו גם ב־Cloud Functions מהדור השני",
+      "summary": "Cloud Functions for Firebase מהדור השני תומך עכשיו בטריגרים שרצים ברקע כשמשתמש נוצר או נמחק ב־Firebase Authentication, ב־Node.js וב־Python, בשלב תצוגה מקדימה. עד היום אפליקציות ששולחות מייל ברוכים הבאים או מנקות נתונים במחיקת חשבון היו צריכות להשאיר את הקוד הזה בדור הראשון.",
+      "forBusiness": "אם האפליקציה שלכם בנויה על Firebase, אפשר להתחיל להעביר את הפונקציות האלה לדור השני, אבל זו עדיין תצוגה מקדימה. שימו לב: מחיקה של כמה משתמשים בבת אחת לא מפעילה את טריגר המחיקה.",
+      "source": {
+        "name": "Firebase",
+        "url": "https://firebase.blog/posts/2026/12/auth-triggers-2nd-gen-functions"
+      },
+      "image": {
+        "url": "https://firebasestorage.googleapis.com/v0/b/first-class-blog.appspot.com/o/blog-assets%2F2026%2F12%2Fauth-triggers-2nd-gen-functions%2Fog%2Fog-auth-triggers-2nd-gen-functions.png?alt=media",
+        "alt": "כרטיס הכותרת של הפוסט עם הלוגו של Firebase והסמל של Cloud Functions."
+      }
+    },
+    {
+      "id": "proton-translate",
+      "topic": "ai",
+      "headline": "Proton משיקה תרגום AI חינמי ב־75 שפות שלא שומר את הטקסטים ולא מאמן עליהם מודלים",
+      "summary": "Proton Translate מתרגם טקסט, תמונות ומסמכים כמו PDF, Word ו־PowerPoint, ומציג את המסמך המתורגם בעיצוב המקורי. לפי Proton, השירות לא שומר את הבקשות ולא משתמש בהן לאימון AI, ואפשר להשתמש בו בלי חשבון.",
+      "forBusiness": "כלי שכדאי להכיר לתרגום חוזים, הצעות מחיר ומסמכים רגישים שלא נוח להעלות ל־Google Translate. יש גם API למי שרוצה להוסיף תרגום לאתר או לאפליקציה.",
+      "source": {
+        "name": "Proton",
+        "url": "https://proton.me/blog/proton-translate"
+      },
+      "image": {
+        "url": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=images/v1797852496/wp-pme/cover2x/cover2x.png?_i=AA",
+        "alt": "מסך Proton Translate שמתרגם משפט מאנגלית לצרפתית."
+      }
+    },
+    {
+      "id": "google-deleted-ai-search-post",
+      "topic": "business",
+      "headline": "Google מחקה פוסט שבו כתבה שבחיפוש עם AI הרבה פחות אנשים נכנסים לאתרים",
+      "summary": "פוסט בבלוג של Google Cloud כתב ש\"הרבה פחות אנשים\" לוחצים על הקישור למקור בחיפוש עם AI, והציע לאתרים להגיש לבוטים של AI גרסה מקוצרת של כל עמוד. Google הסירה אותו ואמרה שהוא נוסח באופן רחב מדי ולא משקף את ההנחיות הרשמיות של Search.",
+      "forBusiness": "Google עדיין טוענת שהחיפוש מביא תנועה משמעותית לאתרים, אבל אם התנועה לאתר שלכם מ־Google ירדה, כדאי לבדוק כמה ממנה מגיע מחיפושים שמציגים תשובת AI. ההנחיות הרשמיות לבעלי אתרים מפורסמות על ידי צוות Search Relations.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "openai-gpt-6-2-cyber",
+      "topic": "ai",
+      "text": "OpenAI משיקה את GPT-6.2 Cyber לאיתור ותיקון פרצות, ללקוחות נבחרים בתוכנית Daybreak Red, ומקלה את ההגבלות על עבודת אבטחה במודלים אחרים.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "alt": "כרטיס ההכרזה על GPT-6.2 Cyber."
+      }
+    },
+    {
+      "id": "lfm3-dflash2-phones",
+      "topic": "ai",
+      "text": "Liquid AI שחררה מודלי עזר שמאיצים את LFM3 עד פי 4.5 בטלפונים: 178 טוקנים בשנייה ב־Galaxy S26 Ultra, עם אותה תוצאה כמו המודל לבד.",
+      "source": {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      }
+    },
+    {
+      "id": "earendil-pi-roam",
+      "topic": "ai",
+      "text": "Earendil, החברה מאחורי Pi, משחררת את Pi Roam, פלטפורמה בקוד פתוח שבה כמה משתמשים בונים, משתפים ומריצים סוכני AI.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+      }
+    },
+    {
+      "id": "ios-27-3-1-zero-day",
+      "topic": "security",
+      "text": "Apple שחררה את iOS ו־iPadOS 27.3.1 עם תיקון לפרצה ב־MobileBackup שייתכן שנוצלה בתקיפות ממוקדות; כדאי לעדכן את כל המכשירים בעסק.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
+        "alt": "איור של iPhone לכתבה על פרצת אבטחה."
+      }
+    },
+    {
+      "id": "google-messages-rcs-zero-click",
+      "topic": "security",
+      "text": "חוקר הראה איך הודעת RCS יכולה להריץ קוד ב־Google Messages בלי שהמשתמש יפתח אותה; Google שינתה את האפליקציה בגרסאות חדשות, אז כדאי לעדכן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+      }
+    },
+    {
+      "id": "click-dimensions-secrets-abuse",
+      "topic": "security",
+      "text": "פלטפורמת השיווק Click (לשעבר ClickDimensions) ירדה מהאוויר אחרי שימוש לרעה בסודות של לקוחות; היא מבקשת למחוק את ה־client secret שלה ב־Entra ID.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      }
+    },
+    {
+      "id": "skills-sh-fake-skills",
+      "topic": "security",
+      "text": "JFrog מצאה כמעט 5,000 מיומנויות מזויפות לסוכני קוד ב־skills.sh שמתקינות נוזקה לגניבת מידע ב־Windows; בדקו מה אתם מתקינים לסוכנים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "zinn-boards",
+      "name": "Zinn Boards",
+      "text": "לוח קנבן לסוכנויות עם פורטל ללקוחות, שבו כל לקוח רואה רק את הכרטיסים שמשתפים איתו, וסנכרון דו־כיווני עם GitHub Projects.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/zinn-boards"
+      },
+      "icon": "https://resize.imagekit.co/v8t1IJ7SIOadqTZJPp-qsdp-apavNrmXlB5oFDncM4w/s:80:80/dpr:2/plain/s3://betalist-production/octsf7wew6zf8ys22a665rwrky8z"
+    },
+    {
+      "id": "opsyogi",
+      "name": "OpsYogi",
+      "text": "בודק מה ChatGPT, Claude, Perplexity ועוזרי AI אחרים עונים על חיפושים של לקוחות, ומראה אם הם ממליצים עליכם או על מתחרים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/opsyogi"
+      },
+      "icon": "https://resize.imagekit.co/8l55fEiSZQQu6ieinCOM3NkGLFeqBzl0WoI1HReSXeM/s:80:80/dpr:2/plain/s3://betalist-production/ir5v61vcmkk1v06miwgkoakiso6e"
+    },
+    {
+      "id": "owlocker",
+      "name": "Owlocker",
+      "text": "שיתוף מסמכים מאובטח שבודק קבצים לפני השליחה, מראה מי קרא כל עמוד ומאפשר לקבל עליהם חתימה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/owlocker"
+      },
+      "icon": "https://resize.imagekit.co/xZ7xm5-7HWQCfWk9k-WXidrumVq6yTuUwYhNjb8Sz6A/s:80:80/dpr:2/plain/s3://betalist-production/8nefv7y03zgfadssmy29t0lskr45"
+    },
+    {
+      "id": "quotix",
+      "name": "Quotix",
+      "text": "מרכז את כללי התמחור של העסק במנוע אחד, שממנו מקבלים הצעות מחיר האתר, ה־CRM, אנשי המכירות וסוכני AI.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/quotix"
+      },
+      "icon": "https://resize.imagekit.co/srJ5j0qoYLNAGKbne-r-ygj--EniF2_4PYreZ2gjJ5k/s:80:80/dpr:2/plain/s3://betalist-production/8bbg790wgxvefqgmgbzk9edadj5e"
+    },
+    {
+      "id": "knocknoc",
+      "name": "Knocknoc",
+      "text": "מסתיר מערכות פנימיות מהאינטרנט ופותח אותן רק למי שהתחבר דרך ספק הזהויות הקיים של הארגון.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/knocknoc"
+      },
+      "icon": "https://resize.imagekit.co/5ve54OrZsxfFOnRK2pEa-Q-CWYtWvtbu5qibidMSKnA/s:80:80/dpr:2/plain/s3://betalist-production/v59xo6eo6vsvm2bcmb7oqwvmz3dq"
+    },
+    {
+      "id": "cape",
+      "name": "Cape",
+      "text": "קנבס ל־Mac שבו Claude, Cursor או Codex הופכים תיאור במילים לעיצוב ממשק שאפשר לערוך שכבה אחר שכבה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/cape-2"
+      },
+      "icon": "https://resize.imagekit.co/SfQrmlICtwU8xikfTNhIO3IiYkjBb-jC_3Vvcq9YpLM/s:80:80/dpr:2/plain/s3://betalist-production/n3ckjc68as3gm0wwarj4j8yioc9o"
+    },
+    {
+      "id": "tarca",
+      "name": "Tarca",
+      "text": "סביבת עבודה לעבודה מול לקוחות, מהשיחה הראשונה ועד המסירה, שהופכת סיכומי פגישות של AI למשימות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/tarca"
+      },
+      "icon": "https://resize.imagekit.co/LvkFc0IzAQVm6lBnhJscXMLDFnUClPhvZ-dqgrUQj-M/s:80:80/dpr:2/plain/s3://betalist-production/yjk4hmy14i62ocrhqu917ni4swje"
+    }
+  ]
+}
