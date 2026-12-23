@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-23",
+  "stories": [
+    {
+      "id": "meta-muse-network",
+      "topic": "ai",
+      "headline": "סוכני Muse של Meta יכולים עכשיו לתאם ביניהם משימות, גם בין עמיתים לעבודה",
+      "summary": "Meta השיקה את Muse Network, שמאפשר לחבר את סוכן ה־Muse שלכם לסוכנים של בני משפחה, חברים ועמיתים, כדי שיתאמו ביניהם לוחות זמנים, יעבירו מידע ויכינו מעקבים. כל משתמש בוחר עם מי להתחבר ומה הסוכן שלו רשאי לשתף, ו־Meta כותבת שהשירות יגיע גם ל־WhatsApp.",
+      "forBusiness": "בין הדוגמאות ש־Meta נותנת: תיאום לוח תוכן בין עמיתים והכנת פניות מעקב ללקוחות לאישור. כדאי לנסות על משימות פנימיות קטנות, ולהגביל מראש מה הסוכן רשאי לשתף לפני שמחברים אותו לאנשים מחוץ לעסק.",
+      "source": {
+        "name": "Meta",
+        "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      },
+      "image": {
+        "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
+        "alt": "שתי דמויות מאוירות של Muse יושבות ליד שולחן עבודה עם מחשב נייד ומחברת."
+      }
+    },
+    {
+      "id": "devin-ios-app",
+      "topic": "mobile",
+      "headline": "סוכן הקוד Devin מגיע ל־iPhone ול־iPad, ובתוך האפליקציה המנוי יקר יותר",
+      "summary": "Cognition השיקה ב־App Store אפליקציה לסוכן הקוד Devin, שבה אפשר להתחיל משימת פיתוח, לקבל התראה כשהסוכן צריך החלטה, לעבור על השינויים ולמזג אותם מהטלפון, וגם לדבר איתו בקול. האפליקציה חינמית, והמנויים Pro ו־Max עולים בה 25.99 ו־259.99 דולר לחודש, מעט יותר מאשר באתר, וגרסת Android נמצאת בבדיקה פתוחה ב־Google Play.",
+      "forBusiness": "מי שמפתחים בשבילו מערכת יכול לצפות שתיקונים קטנים יאושרו גם מחוץ למשרד. ההבדל במחיר בין האפליקציה לאתר מזכיר שעמלות החנויות מגולגלות על הלקוח, ושווה לבדוק איפה זול יותר לקנות מנוי.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      }
+    },
+    {
+      "id": "chatgpt-financial-services-astra",
+      "topic": "ai",
+      "headline": "OpenAI מעדכנת את ChatGPT לשירותים פיננסיים עם GPT-6.3 Astra וסינון חברות",
+      "summary": "OpenAI הוסיפה ל־ChatGPT for Financial Services סינון חברות לפי קריטריונים, חיפוש מדויק יותר בדוחות כספיים, השוואת מסמכים שנשלחים במייל ונתונים חדשים מ־LSEG ומ־Grata. התוספים ל־Excel, ל־Word ול־PowerPoint מקבלים היסטוריה וזיכרון משותפים עם ChatGPT, כך שאפשר להמשיך ניתוח מאותה שיחה.",
+      "forBusiness": "המוצר מיועד לבנקים, לקרנות ולאנליסטים ונמכר דרך צוות המכירות, כך שלרוב העסקים הקטנים אין מה לעשות כרגע. מי שעובד הרבה ב־Excel וב־PowerPoint כדאי שיעקוב אחרי התוספים, שעשויים להגיע גם למסלולים רחבים יותר.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+        "alt": "כרטיס כותרת של OpenAI על העדכון ל־ChatGPT לשירותים פיננסיים, על רקע ירקרק."
+      }
+    },
+    {
+      "id": "deepmind-agent-security-oversight",
+      "topic": "research",
+      "headline": "Google DeepMind: עם סוכן פיקוח, פי 4 פחות מתקפות עברו מאשר עם מנגנון AI בלבד",
+      "summary": "Google DeepMind פרסמה מאמר על סוכן פיקוח שבודק פעולות של סוכני AI לפני שהן מתבצעות, חוסם איומים ועוצר לאישור פעולות רגישות כמו שליחת מידע לאתר לא מוכר. לפי Google, השילוב של כללים קבועים ושיקול דעת של AI עבר פי 4 פחות מתקפות ממנגנון שמבוסס על AI בלבד, ונתן לכמעט 99% מהפעולות בתהליכי העבודה הפנימיים לעבור בלי עצירה.",
+      "forBusiness": "המנגנון כבר פועל במצב Auto של Google Antigravity ובהרצת קוד באפליקציית Gemini. מי שנותן לסוכן AI גישה למייל, לקבצים או למערכות של העסק צריך לדרוש ממנו אותו עיקרון: אישור אנושי לפני כל פעולה רגישה.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      },
+      "image": {
+        "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+        "alt": "איור של קוביות זכוכית בגוני כחול וורוד לצד כותרת המאמר של Google DeepMind."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "n8n-3-8-0-beta",
+      "topic": "automation",
+      "text": "גרסת הבטא n8n 3.8.0: Claude Sonnet 5.5 הוא מודל ברירת המחדל של ה־Assistant, נוסף לו דפדפן וירטואלי בתצוגה מקדימה, ואפשר לפרסם דרכו שרתי MCP.",
+      "source": {
+        "name": "n8n releases",
+        "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.0"
+      }
+    },
+    {
+      "id": "india-cci-muse-whatsapp",
+      "topic": "ai",
+      "text": "עמותה בהודו ביקשה מרשות התחרות לחסום את Muse ב־WhatsApp עד ש־Meta תחזיר לסוכני AI של חברות אחרות גישה ל־WhatsApp Business API.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      }
+    },
+    {
+      "id": "demon-cookies-m365-phishing",
+      "topic": "security",
+      "text": "ערכת הפישינג Demon Cookies משתלטת על חשבונות Microsoft 365 גם עם אימות דו־שלבי, דרך בקשת חתימה מזויפת של Adobe Sign וזימון לפגישה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+        "alt": "איור למתקפת פישינג על חשבונות Microsoft 365."
+      }
+    },
+    {
+      "id": "openwrt-uhttpd-root",
+      "topic": "security",
+      "text": "OpenWrt שחררה את גרסה 25.12.7 עם תיקון לפרצה קריטית בממשק הניהול של הראוטר, שמאפשרת להריץ פקודות root בלי התחברות מתוך הרשת המקומית.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+        "alt": "איור של ראוטר לצד סמל של פריצה."
+      }
+    },
+    {
+      "id": "w3c-validator-breach",
+      "topic": "security",
+      "text": "W3C איפס את כל סיסמאות החשבונות אחרי פריצה דרך פרצה ב־Nu HTML Checker; מי שמריץ את הבודק כשירות צריך לעדכן לגרסה 26.12.22.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+        "alt": "איור של כתובת אתר ו־www על רקע כהה."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "crowdlist",
+      "name": "CrowdList",
+      "text": "שיווק ב־WhatsApp למפיקי אירועים ולמקומות בילוי: מועדון חברים, הודעות מפולחות, קוד הטבה אישי ומעקב אחרי כמה כרטיסים מכרה כל הודעה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/crowdlist"
+      },
+      "icon": "https://resize.imagekit.co/IIo5wz3FJOzZSSSWartsfJSslrDtBfjIOnKkZkkB0KM/s:80:80/dpr:2/plain/s3://betalist-production/jsqw9yz2ew0b4draj1m6t7j6k3zv"
+    },
+    {
+      "id": "cybershield-studio",
+      "name": "CyberShield Studio",
+      "text": "בודק חנות אונליין מבחוץ ומתריע על שינויים באבטחה, בפרטיות ובנגישות, כמו סקריפט חדש בקופה, בלי להתקין תוסף. בדיקה ראשונה בחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/cybershield-studio"
+      },
+      "icon": "https://resize.imagekit.co/gIdnPbC_yljGH-ifYW1Ndg4b2EHG7L50HVx1QEovQnc/s:80:80/dpr:2/plain/s3://betalist-production/9b2repzw8rpsjk4dznch33oie42i"
+    },
+    {
+      "id": "socialfaktory",
+      "name": "SocialFaktory",
+      "text": "כותב פוסטים, יוצר תמונות וסרטונים עם מגיש AI ומתזמן אותם לשמונה רשתות חברתיות מבריף אחד. מ־49 דולר לחודש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/socialfaktory"
+      },
+      "icon": "https://resize.imagekit.co/oJPjviZkXCPGN4Wslor2zEeiu4G8Uj-fNDRCaEcFQIE/s:80:80/dpr:2/plain/s3://betalist-production/sh667xgt5c2j2msr51hp65o4dozf"
+    },
+    {
+      "id": "instantprospector",
+      "name": "InstantProspector",
+      "text": "לסוכנויות שיווק: מאתר עסקים מקומיים דרך Google Maps, מעשיר את הנתונים ב־AI ומנהל רצף פניות במייל, ב־SMS ובטלפון מתיבה אחת.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/instantprospector"
+      },
+      "icon": "https://resize.imagekit.co/nIc3Wwi5kyh2jdj_LbLPbXyXdiZIDtBZVSoCCqGcrYY/s:80:80/dpr:2/plain/s3://betalist-production/bs7o9tvda5mxtj3o7u0vyxdafjlz"
+    },
+    {
+      "id": "video2ppt",
+      "name": "Video2PPT",
+      "text": "הופך סרטון, קישור YouTube או הקלטת מסך למצגת PowerPoint שאפשר לערוך, עם ייצוא גם ל־Google Slides ול־PDF.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/video2ppt"
+      },
+      "icon": "https://resize.imagekit.co/q42G4vkyfP8QWQhuHjcmFHyxnaeDb9f1IDeOB_V40q0/s:80:80/dpr:2/plain/s3://betalist-production/2k7c21amg0ksenfrqvhu612501yv"
+    },
+    {
+      "id": "murlivo",
+      "name": "Murlivo",
+      "text": "מקליט חינמי ל־Android ול־Wear OS שמתמלל פגישות וראיונות בטלפון בלי אינטרנט ובלי להעלות את ההקלטה, עם ייצוא ל־Word ול־PDF.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/murlivo"
+      },
+      "icon": "https://resize.imagekit.co/bhhaWv4cpSIR-Q7GbhQ-GQ1WsJ0RCJLtkdTYRd8KlcE/s:80:80/dpr:2/plain/s3://betalist-production/es774ys7ljxnunhxnp43papcm6lf"
+    },
+    {
+      "id": "shpyrd",
+      "name": "Shpyrd",
+      "text": "פלטפורמה להעלאת אתרים, אפליקציות וסוכני AI לאוויר, עם מסדי נתונים, גיבויים והתחברות מובנית. הליבה בקוד פתוח וניתנת להתקנה עצמית.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/shpyrd"
+      },
+      "icon": "https://resize.imagekit.co/UefvqC50uluWO6SHzk3z5AvaJzPYMi1zXfnVg5ZEDYc/s:80:80/dpr:2/plain/s3://betalist-production/49g8ub55gvve4ndgj5ygdh8qhn09"
+    },
+    {
+      "id": "scrapeatlas",
+      "name": "ScrapeAtlas",
+      "text": "API לנתונים ציבוריים מ־TikTok, Instagram, Amazon, ספריית המודעות של Meta ועוד, עם גישה לסוכני AI דרך MCP. תשלום לפי שימוש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/scrapeatlas"
+      },
+      "icon": "https://resize.imagekit.co/c1inzizW1xDGX6vOIA0SF_hAir2GLcW6DoVnZjdmaoo/s:80:80/dpr:2/plain/s3://betalist-production/aryrp390hqu8d84fi6y1iala0wk3"
+    }
+  ]
+}
