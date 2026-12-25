@@ -1,0 +1,14 @@
+---
+import HebrewLayout from "../../layouts/HebrewLayout.astro";
+import OrtAutomationCourse, { DESCRIPTION, ORT_COURSE_PATH, TITLE } from "../../views/OrtAutomationCourse";
+---
+
+<!-- noindex until ORT's details (date, price, certificate) and its OK for the logo are in. -->
+<HebrewLayout title={TITLE} description={DESCRIPTION} path={ORT_COURSE_PATH} noindex hideContact>
+  <link
+    slot="head"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wdth,wght@62.5..100,400..800&display=swap"
+    rel="stylesheet"
+  />
+  <OrtAutomationCourse client:load />
+</HebrewLayout>

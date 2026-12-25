@@ -3,7 +3,7 @@
  * This holds what differs between them. `event` prefixes the analytics event names, so the
  * existing automation_* events keep their names.
  */
-export type SiteKey = "automation" | "mobile" | "web" | "course";
+export type SiteKey = "automation" | "mobile" | "web" | "course" | "courseOrt";
 
 type FormCopy = {
   processLabel: string;
@@ -106,6 +106,31 @@ export const SITES: Record<SiteKey, Site> = {
     path: "/courses/business-automation",
     label: "קורס אוטומציה",
     event: "course",
+    nav: [
+      { href: "#outcome", label: "על הקורס" },
+      { href: "#syllabus", label: "סילבוס" },
+      { href: "#faq", label: "שאלות" },
+    ],
+    blurb: "קורס מעשי בן 10 מפגשים: בונים תהליך אוטומטי אמיתי לעסק, גם בלי רקע בתכנות.",
+    cta: "לפרטים",
+    other: { to: "/courses", label: "קורסים ומפגשים" },
+    hideContact: true,
+    form: {
+      contactOnly: true,
+      processLabel: "מהו התהליך החוזר שתרצו לייעל?",
+      processHint: "מה קורה היום ואיפה זה נתקע. אין צורך לפרט שמות של לקוחות, מידע רפואי או פיננסי.",
+      toolsLabel: "מעדיפים כיתה או Zoom?",
+      toolsHint: 'למשל: כיתה, Zoom, או "שניהם מתאימים".',
+      showFrequency: false,
+      businessLabel: "תפקיד וסוג העסק",
+      submitLabel: "השארת פרטים",
+    },
+  },
+  // The ORT version of the course page: its own path and event names, the same short form.
+  courseOrt: {
+    path: "/courses/business-automation-ort",
+    label: "קורס אוטומציה",
+    event: "course_ort",
     nav: [
       { href: "#outcome", label: "על הקורס" },
       { href: "#syllabus", label: "סילבוס" },

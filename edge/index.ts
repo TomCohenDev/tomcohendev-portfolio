@@ -195,6 +195,9 @@ function isAllowedOrigin(request: Request) {
 
 /** Wording that depends on the landing page the lead came from. */
 function pageCopy(page: string) {
+  if (page.startsWith("/courses/business-automation-ort")) {
+    return { source: "tomcohen.dev/courses/business-automation-ort", subject: "התעניינות בקורס האוטומציה (אורט)", sender: "טופס קורס אורט", process: "התהליך שרוצים לייעל", tools: "דואר אלקטרוני", frequency: false };
+  }
   if (page.startsWith("/courses")) {
     return { source: "tomcohen.dev/courses/business-automation", subject: "התעניינות בקורס האוטומציה", sender: "טופס קורס", process: "התהליך שרוצים לייעל", tools: "דואר אלקטרוני", frequency: false };
   }
