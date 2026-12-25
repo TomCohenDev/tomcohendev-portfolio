@@ -10,25 +10,24 @@ import { track } from "@/lib/analytics";
  * The ORT version of the business automation course, in ORT colleges' colours (c.ort.org.il): navy, azure,
  * yellow, the magenta-to-plum stripe and the small V triangles, laid out like
  * their course pages. The syllabus is shared with /courses/business-automation (src/components/course/content.ts);
- * the date, hours, place and what to bring are this cohort's. No price or certificate appears here until ORT's
- * terms are known.
+ * the place and what to bring are ORT's. No date, hours of the day, price or certificate appears here (Tom asked
+ * to say nothing about when).
  */
 export const ORT_COURSE_PATH = "/courses/business-automation-ort";
 export const TITLE = "קורס אוטומציה עסקית עם AI | מכללות אורט";
 export const DESCRIPTION =
-  "קורס אוטומציה עסקית עם AI במכללת אורט כפר סבא: 10 מפגשים בכיתה, מתחילים ב־28 בפברואר 2027. בלי רקע בתכנות.";
+  "קורס אוטומציה עסקית עם AI במכללת אורט כפר סבא: 10 מפגשים בכיתה, 40 שעות אקדמיות. בלי רקע בתכנות.";
 
 const COURSE_NAME = "קורס אוטומציה עסקית עם AI";
-const CTA = "לפרטים על המחזור הקרוב";
+const CTA = "לפרטים נוספים";
 
-const START = new Date(2027, 1, 28, 17, 30);
 const ADDRESS = "השרון 3, כפר סבא";
 const MAPS = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("מכללת אורט כפר סבא, השרון 3")}`;
 
 const facts = [
-  { value: "28.2", label: "תחילת הלימודים, 2027" },
-  { value: "10", label: "מפגשים, אחת לשבוע" },
-  { value: "40", label: "שעות אקדמיות, 17:30–21:00" },
+  { value: "10", label: "מפגשים בכיתה" },
+  { value: "40", label: "שעות אקדמיות" },
+  { value: "1", label: "פרויקט אמיתי מהעבודה" },
   { value: "0", label: "ניסיון בתכנות נדרש" },
 ];
 
@@ -111,7 +110,7 @@ const wire = (i: number) => {
 
 const faqs = [
   courseFaqs[0],
-  { q: "איפה ומתי לומדים?", a: "בכיתה, במכללת אורט כפר סבא, השרון 3. מתחילים ב־28 בפברואר 2027, אחת לשבוע בין 17:30 ל־21:00." },
+  { q: "איפה לומדים?", a: "בכיתה, במכללת אורט כפר סבא, השרון 3." },
   courseFaqs[2],
   courseFaqs[3],
   {
@@ -173,13 +172,6 @@ const Orbit = () => (
     </div>
   </div>
 );
-
-/** How long until the first session. Empty until the page runs, and once the course has started. */
-const Countdown = () => {
-  const [days, setDays] = useState(0);
-  useEffect(() => setDays(Math.ceil((START.getTime() - Date.now()) / 86_400_000)), []);
-  return days > 1 ? <p className="ort-countdown">בעוד {days} ימים</p> : null;
-};
 
 /** ORT's floating tab, gone once the form is on screen. */
 const SideTab = () => {
@@ -420,16 +412,16 @@ const OrtAutomationCourse = () => (
               אוטומטי אמיתי, גם בלי רקע בתכנות.
             </p>
             <h2 className="ort-h2">משך הלימודים</h2>
-            <p>40 שעות אקדמיות: 10 מפגשים, אחת לשבוע, בין 17:30 ל־21:00. מתחילים ב־28 בפברואר 2027.</p>
+            <p>40 שעות אקדמיות ב־10 מפגשים.</p>
             <h2 className="ort-h2">תנאי הקבלה ללימודים</h2>
             <p>לא נדרש ניסיון בתכנות. נדרשת שליטה בסיסית במחשב ויכולת לעבוד עם ממשקים באנגלית.</p>
           </div>
           <div className="ort-date">
-            <p>פתיחת המחזור</p>
-            <b dir="ltr">28.2</b>
-            <p>יום ראשון, 17:30</p>
-            <Countdown />
-            <Cta location="date" />
+            <p>לימוד בכיתה</p>
+            <b>40</b>
+            <p>שעות אקדמיות</p>
+            <p>מכללת אורט כפר סבא</p>
+            <Cta location="info" />
           </div>
         </div>
       </section>
