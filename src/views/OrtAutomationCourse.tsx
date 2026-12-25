@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useState } from "react";
-import { ArrowLeft, Check, ChevronDown } from "lucide-react";
+import { ArrowLeft, Bot, Check, ChevronDown, Clock, Map, ShieldCheck, TrendingUp, Workflow } from "lucide-react";
 import "@/components/automation/automation.css";
 import "@/components/course/ort.css";
 import { LeadForm } from "@/components/automation/LeadForm";
@@ -118,6 +118,16 @@ const faqs = [
     q: "מה צריך להביא?",
     a: "מומלץ להגיע עם מחשב נייד ועם מנוי לפחות לאחד מסוכני ה־AI: Claude, OpenAI או Gemini. מנוי לכלי AI ואוטומציה כרוך בעלות לפי תנאי הספק.",
   },
+];
+
+/** What a participant leaves with: each line comes from a session result or a skill in content.ts. */
+const gains = [
+  { Icon: Workflow, title: "אוטומציה לתהליך שלכם", body: "בונים אב־טיפוס עובד לתהליך אחד אמיתי מהעבודה." },
+  { Icon: Clock, title: "פחות עבודה ידנית", body: "לידים, מיילים ומסמכים עוברים בין המערכות בלי העתקה והדבקה." },
+  { Icon: Bot, title: "AI שעובד בשבילכם", body: "ממיין פניות, שולף פרטים, מסכם ומנסח טיוטות תשובה." },
+  { Icon: ShieldCheck, title: "שליטה בתוצאה", body: "יודעים איפה אדם מאשר, מה קורה כשמשהו נשבר ומתי לא לסמוך על AI." },
+  { Icon: TrendingUp, title: "מספרים שאפשר להראות", body: "מודדים זמן, טעויות ועלות, לפני ואחרי." },
+  { Icon: Map, title: "הצעד הבא", body: "יוצאים עם דמו, תיעוד ותוכנית ל־30 הימים הבאים." },
 ];
 
 const Vees = ({ className = "" }: { className?: string }) => (
@@ -364,6 +374,26 @@ const OrtAutomationCourse = () => (
         </ul>
       </section>
       <div className="ort-stripe" />
+
+      <section className="ort-section ort-gains" aria-labelledby="gains-title">
+        <div className="ort-wrap">
+          <h2 id="gains-title" className="ort-h2">
+            מה תקבלו מהקורס
+          </h2>
+          <ul>
+            {gains.map(({ Icon, title, body }) => (
+              <li key={title}>
+                <Icon size={34} aria-hidden="true" />
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="ort-gains-cta">
+            <Cta location="gains" />
+          </div>
+        </div>
+      </section>
 
       <div className="ort-marquee" aria-hidden="true" dir="ltr">
         <ul>

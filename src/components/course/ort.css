@@ -274,3 +274,14 @@ html:has(.ort) { scroll-behavior: smooth; }
   .ort-contact-grid > .ort-form { margin-block: 0 56px; }
   .ort-presenter { width: min(100%, 280px); }
 }
+
+/* What you get: six short lines, straight under the hero. */
+.ort-gains { background: var(--tint); }
+.ort-gains ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
+.ort-gains li { background: #fff; border-radius: 14px; padding: 28px; border-top: 6px solid var(--azure); box-shadow: 0 22px 40px -30px rgb(0 50 106 / 0.55); }
+.ort-gains li:nth-child(3n + 2) { border-top-color: var(--magenta); }
+.ort-gains li:nth-child(3n) { border-top-color: var(--yellow); }
+.ort-gains li svg { color: var(--navy); margin-bottom: 14px; }
+.ort-gains h3 { font-stretch: 68%; font-weight: 800; font-size: 2rem; line-height: 1.1; color: var(--navy); margin-bottom: 8px; }
+.ort-gains-cta { display: flex; justify-content: center; margin-top: 40px; }
+@media (max-width: 900px) { .ort-gains ul { grid-template-columns: minmax(0, 1fr); } }
