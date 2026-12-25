@@ -65,25 +65,62 @@ html:has(.ort) { scroll-behavior: smooth; }
 .ort-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 34px; }
 .ort-link { font-weight: 700; border-bottom: 2px solid var(--azure); }
 
-.ort-flow {
-  padding: 22px; border-radius: 20px;
-  background: rgb(255 255 255 / 0.06); border: 1px solid rgb(255 255 255 / 0.16);
-  box-shadow: 0 40px 80px -40px rgb(0 8 24 / 0.9);
-}
-.ort-flow ol { display: grid; gap: 18px; }
-.ort-flow li {
-  position: relative; display: grid; grid-template-columns: 22px 1fr; column-gap: 14px; align-items: center;
-  padding: 12px 16px; border-radius: 12px; background: #0a2a57; border: 2px solid transparent;
-  animation: ort-run 7s calc(var(--i) * 1.4s) infinite;
-}
-.ort-flow li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: 26px; top: calc(100% + 2px); width: 2px; height: 18px; background: var(--c); }
-.ort-flow-dot { grid-row: span 2; width: 18px; height: 18px; border-radius: 50%; background: var(--c); }
-.ort-flow-t { font-weight: 700; line-height: 1.35; }
-.ort-flow-s { font-size: 14px; color: #a9c5ea; }
-@keyframes ort-run {
-  0%, 24%, 100% { border-color: transparent; }
-  4%, 18% { border-color: var(--c); }
-}
+.ort-logo { display: block; flex: none; width: 22px; height: 22px; mask-size: contain; mask-repeat: no-repeat; mask-position: center; -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; }
+
+/* The orbit: two rings turning opposite ways, logos kept upright, data running along the spokes. */
+.ort-orbit { --size: min(500px, 100%); position: relative; width: var(--size); aspect-ratio: 1; justify-self: center; container-type: inline-size; direction: ltr; }
+.ort-ring { position: absolute; inset: 0; animation: ort-turn 60s linear infinite; }
+.ort-ring-inner { animation-duration: 38s; animation-direction: reverse; }
+.ort-ring::before { content: ""; position: absolute; inset: 7cqw; border-radius: 50%; border: 1px dashed rgb(131 212 255 / 0.4); }
+.ort-ring-inner::before { inset: 24cqw; border-style: solid; }
+.ort-spoke { --r: 43cqw; position: absolute; top: 50%; left: 50%; width: 0; height: 0; transform: rotate(var(--a)); }
+.ort-ring-inner .ort-spoke { --r: 26cqw; }
+.ort-wire-pulse { position: absolute; left: 0; top: -1px; width: var(--r); height: 2px; background: linear-gradient(to right, transparent, rgb(0 161 237 / 0.45)); overflow: hidden; }
+.ort-wire-pulse::after { content: ""; position: absolute; inset: 0; width: 30%; background: linear-gradient(to right, transparent, var(--yellow)); animation: ort-packet 2.4s calc(var(--i) * -0.7s) linear infinite; }
+.ort-planet { position: absolute; left: var(--r); top: 0; translate: -50% -50%; display: grid; place-items: center; width: 14cqw; aspect-ratio: 1; border-radius: 50%; background: #fff; box-shadow: 0 0 0 5px rgb(0 161 237 / 0.22), 0 14px 30px -8px rgb(0 8 24 / 0.8); transform: rotate(calc(var(--a) * -1)); }
+.ort-upright { animation: ort-turn 60s linear infinite reverse; }
+.ort-ring-inner .ort-upright { animation-duration: 38s; animation-direction: normal; }
+.ort-upright .ort-logo { width: 7cqw; height: 7cqw; }
+.ort-core { position: absolute; inset: 37cqw; display: grid; place-content: center; text-align: center; border-radius: 50%; background: linear-gradient(150deg, var(--magenta), var(--plum)); animation: ort-glow 3.2s ease-in-out infinite; }
+.ort-core b { font-stretch: 68%; font-size: 12cqw; line-height: 1; }
+.ort-core span { font-size: 2.3cqw; font-weight: 700; direction: rtl; }
+@keyframes ort-turn { to { rotate: 360deg; } }
+@keyframes ort-packet { from { transform: translateX(-100%); } to { transform: translateX(340%); } }
+@keyframes ort-glow { 50% { box-shadow: 0 0 0 16px rgb(226 54 184 / 0.18), 0 0 70px 20px rgb(226 54 184 / 0.4); } }
+
+.ort-marquee { overflow: hidden; border-bottom: 1px solid #dbe6f2; }
+.ort-marquee ul { display: flex; width: max-content; animation: ort-slide 40s linear infinite; }
+.ort-marquee li { display: flex; align-items: center; gap: 12px; padding: 22px 34px; font-weight: 800; font-size: 1.15rem; color: var(--navy); white-space: nowrap; }
+.ort-marquee .ort-logo { width: 32px; height: 32px; }
+@keyframes ort-slide { to { transform: translateX(-50%); } }
+
+/* Breadcrumb, general information and the date card. */
+.ort-crumbs { background: var(--tint); font-size: 15px; color: var(--muted); }
+.ort-crumbs .ort-wrap { display: flex; flex-wrap: wrap; gap: 10px; padding-block: 8px; }
+.ort-info { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.ort-info .ort-h2 { text-align: start; font-size: clamp(2rem, 3.6vw, 3rem); margin-bottom: 10px; }
+.ort-info p + .ort-h2 { margin-top: 40px; }
+.ort-date { position: sticky; top: 100px; display: grid; justify-items: center; gap: 8px; padding: 36px 28px; border-radius: 16px; background: linear-gradient(160deg, var(--navy), #04152e); color: #fff; text-align: center; font-weight: 700; border-bottom: 12px solid var(--magenta); }
+.ort-date b { font-stretch: 62.5%; font-size: clamp(6rem, 13vw, 10.5rem); line-height: 0.95; color: var(--yellow); }
+.ort-countdown { padding: 4px 18px; border: 2px solid var(--azure); border-radius: 8px; }
+.ort-date .ort-btn { margin-top: 16px; }
+
+.ort-box { background: var(--tint); border-radius: 16px; padding: 16px 36px 24px; }
+
+.ort-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.ort-chips > span { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 8px; background: #fff; color: var(--ink); font-size: 15px; font-weight: 700; direction: ltr; }
+.ort-chips .ort-logo { width: 18px; height: 18px; }
+.ort-bring { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.ort-bring li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 8px; background: var(--tint); font-weight: 700; direction: ltr; }
+
+.ort-campus { display: grid; grid-template-columns: 1.3fr 1fr; max-width: 900px; margin: 44px auto 0; overflow: hidden; border-radius: 12px; border: 1px solid #d5e4f3; border-bottom: 8px solid var(--plum); box-shadow: 0 30px 60px -40px rgb(0 50 106 / 0.6); }
+.ort-campus img { width: 100%; height: 100%; object-fit: cover; }
+.ort-campus > span { display: grid; align-content: center; gap: 6px; padding: 28px; }
+.ort-campus b { font-stretch: 68%; font-size: 2.2rem; line-height: 1.1; color: var(--navy); }
+.ort-campus em { font-style: normal; font-weight: 700; color: #0a74a6; margin-top: 8px; }
+
+.ort-tab { position: fixed; left: 0; top: 46%; z-index: 30; writing-mode: vertical-rl; padding: 22px 12px; border-radius: 0 12px 12px 0; background: linear-gradient(var(--magenta), var(--plum)); color: #fff; font-weight: 700; box-shadow: 0 16px 30px -14px rgb(103 9 105 / 0.9); transition: transform 300ms var(--ease); }
+.ort-tab.is-hidden { transform: translateX(-110%); visibility: hidden; }
 
 .ort-facts { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: clamp(32px, 3vw, 44px); border-top: 1px solid rgb(255 255 255 / 0.18); }
 .ort-facts li { display: flex; align-items: center; gap: 14px; padding-block: 18px; }
@@ -173,6 +210,8 @@ html:has(.ort) { scroll-behavior: smooth; }
 .ort-faq p { padding: 0 22px 20px; }
 
 /* Contact: the shared lead form, re-coloured as a white card. */
+.ort-contact-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 48px; align-items: center; }
+.ort-contact .ort-h2 { text-align: start; margin-bottom: 12px; }
 .ort-contact { background: linear-gradient(200deg, #04152e, var(--navy)); color: #fff; padding-block: clamp(64px, 9vw, 104px); }
 .ort-contact .ort-h2 { color: #fff; }
 .ort .ort-form.automation-page {
@@ -180,7 +219,7 @@ html:has(.ort) { scroll-behavior: smooth; }
   --a-muted: #3f5273;
   --a-accent: #00326a;
   --a-line: #b9cde4;
-  min-height: 0; margin-top: 36px; background: transparent; color: var(--ink); font-family: inherit;
+  min-height: 0; background: transparent; color: var(--ink); font-family: inherit;
 }
 .ort .ort-form .a-card { background: #fff; border: 0; border-radius: 16px; padding: clamp(22px, 4vw, 36px); box-shadow: 0 40px 70px -40px rgb(0 6 20 / 0.9); }
 .ort .ort-form input:not([type="checkbox"]) { background: #fff; }
@@ -188,12 +227,21 @@ html:has(.ort) { scroll-behavior: smooth; }
 .ort .ort-form p.text-red-300 { color: #b00020; }
 .ort .ort-form .a-btn-solid { background: var(--yellow); color: var(--ink); border-color: var(--yellow); border-radius: 8px; min-height: 56px; }
 
-.ort-footer { background: #fff; padding-block: 28px; }
+.ort-footer { position: relative; overflow: hidden; background: #fff; padding-block: 40px; }
+.ort-vees-footer { top: -20px; inset-inline-start: 0; }
+.ort-footer .ort-wrap { padding-inline-start: 130px; }
 .ort-footer .ort-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 16px; color: var(--muted); }
 .ort-footer img { width: 124px; height: auto; }
 
 @media (max-width: 1360px) { .ort-vees { display: none; } }
 @media (max-width: 900px) {
+  .ort-info, .ort-contact-grid, .ort-campus { grid-template-columns: minmax(0, 1fr); }
+  .ort-date { position: static; }
+  .ort-tab { display: none; }
+  .ort-footer .ort-wrap { padding-inline-start: 20px; }
+  .ort-orbit { --size: min(420px, 100%); }
+  .ort-core span { display: none; }
+  .ort-box { padding: 8px 20px 16px; }
   .ort { font-size: 17px; }
   .ort-header nav { display: none; }
   .ort-hero-grid, .ort-two, .ort-map-grid, .ort-skills, .ort-projects, .ort-fit { grid-template-columns: minmax(0, 1fr); }
@@ -209,5 +257,20 @@ html:has(.ort) { scroll-behavior: smooth; }
 }
 @media (prefers-reduced-motion: reduce) {
   html:has(.ort) { scroll-behavior: auto; }
-  .ort *, .ort-flow li { animation: none !important; transition: none !important; }
+  .ort *, .ort *::after { animation: none !important; transition: none !important; }
+}
+
+.ort-node-badge { fill: #fff; }
+@media (min-width: 901px) { .ort-facts { grid-template-columns: 1fr 1fr 1.35fr 1fr; } }
+
+/* The presenter (a generated, fictional person) stands on the section's bottom edge, hand toward the form. */
+.ort-contact { padding-block-end: 0; }
+.ort-contact-grid { align-items: stretch; }
+.ort-contact-grid > div:first-child { display: flex; flex-direction: column; }
+.ort-contact-grid > .ort-form { align-self: center; margin-block-end: clamp(48px, 7vw, 96px); }
+.ort-presenter { display: block; width: min(100%, 420px); height: auto; margin: auto auto 0; padding-top: 16px; }
+@media (max-width: 900px) {
+  .ort-contact-grid { gap: 0; }
+  .ort-contact-grid > .ort-form { margin-block: 0 56px; }
+  .ort-presenter { width: min(100%, 280px); }
 }

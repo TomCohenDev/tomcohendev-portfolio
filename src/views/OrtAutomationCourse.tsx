@@ -8,24 +8,68 @@ import { track } from "@/lib/analytics";
 
 /**
  * The ORT version of the business automation course, in ORT colleges' colours (c.ort.org.il): navy, azure,
- * yellow, the magenta-to-plum stripe and the small V triangles. The syllabus and FAQ are shared with
- * /courses/business-automation (src/components/course/content.ts). No price, date or certificate appears here
- * until ORT's terms are known.
+ * yellow, the magenta-to-plum stripe and the small V triangles, laid out like
+ * their course pages. The syllabus is shared with /courses/business-automation (src/components/course/content.ts);
+ * the date, hours, place and what to bring are this cohort's. No price or certificate appears here until ORT's
+ * terms are known.
  */
 export const ORT_COURSE_PATH = "/courses/business-automation-ort";
 export const TITLE = "קורס אוטומציה עסקית עם AI | מכללות אורט";
 export const DESCRIPTION =
-  "קורס מעשי בן 10 מפגשים במכללות אורט: ממפים תהליך אמיתי מהעסק, בונים לו אוטומציה עם AI, בודקים ומציגים. בלי רקע בתכנות.";
+  "קורס אוטומציה עסקית עם AI במכללת אורט כפר סבא: 10 מפגשים בכיתה, מתחילים ב־28 בפברואר 2027. בלי רקע בתכנות.";
 
 const COURSE_NAME = "קורס אוטומציה עסקית עם AI";
 const CTA = "לפרטים על המחזור הקרוב";
 
+const START = new Date(2027, 1, 28, 17, 30);
+const ADDRESS = "השרון 3, כפר סבא";
+const MAPS = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("מכללת אורט כפר סבא, השרון 3")}`;
+
 const facts = [
+  { value: "28.2", label: "תחילת הלימודים, 2027" },
   { value: "10", label: "מפגשים, אחת לשבוע" },
-  { value: "40", label: "שעות, 17:00–21:00" },
-  { value: "1", label: "פרויקט אמיתי מהעסק שלכם" },
+  { value: "40", label: "שעות אקדמיות, 17:30–21:00" },
   { value: "0", label: "ניסיון בתכנות נדרש" },
 ];
+
+const tools = {
+  claude: { name: "Claude", color: "#d97757" },
+  openai: { name: "ChatGPT", color: "#101010" },
+  googlegemini: { name: "Gemini", color: "#7b61c9" },
+  make: { name: "Make", color: "#6d00cc" },
+  n8n: { name: "n8n", color: "#ea4b71" },
+  gmail: { name: "Gmail", color: "#ea4335" },
+  googlesheets: { name: "Google Sheets", color: "#1e8e3e" },
+  googlecalendar: { name: "Google Calendar", color: "#4285f4" },
+  googledrive: { name: "Google Drive", color: "#0f9d8a" },
+};
+type ToolKey = keyof typeof tools;
+const agents: ToolKey[] = ["claude", "openai", "googlegemini"];
+const apps: ToolKey[] = ["make", "gmail", "googlesheets", "n8n", "googlecalendar", "googledrive"];
+
+/** The tools each session works with, in syllabus order. */
+const sessionTools: ToolKey[][] = [
+  ["googlesheets"],
+  agents,
+  ["make", "gmail", "googlesheets"],
+  ["make", "n8n"],
+  ["make", "gmail"],
+  agents,
+  ["make", "claude"],
+  ["make", "gmail"],
+  ["googlesheets", "googledrive"],
+  ["googlecalendar"],
+];
+
+/** A tool's logo (public/ort/tools, Simple Icons), painted in its own colour. */
+const Logo = ({ tool }: { tool: ToolKey }) => (
+  <i
+    className="ort-logo"
+    role="img"
+    aria-label={tools[tool].name}
+    style={{ backgroundColor: tools[tool].color, maskImage: `url(/ort/tools/${tool}.svg)`, WebkitMaskImage: `url(/ort/tools/${tool}.svg)` }}
+  />
+);
 
 /** The course map: four stages, and the short name each session has on the wiring diagram. */
 const stages = [
@@ -65,6 +109,17 @@ const wire = (i: number) => {
   return `M${a.x} ${a.y} C${out} ${a.y} ${out} ${b.y} ${b.x} ${b.y}`;
 };
 
+const faqs = [
+  courseFaqs[0],
+  { q: "איפה ומתי לומדים?", a: "בכיתה, במכללת אורט כפר סבא, השרון 3. מתחילים ב־28 בפברואר 2027, אחת לשבוע בין 17:30 ל־21:00." },
+  courseFaqs[2],
+  courseFaqs[3],
+  {
+    q: "מה צריך להביא?",
+    a: "מומלץ להגיע עם מחשב נייד ועם מנוי לפחות לאחד מסוכני ה־AI: Claude, OpenAI או Gemini. מנוי לכלי AI ואוטומציה כרוך בעלות לפי תנאי הספק.",
+  },
+];
+
 const Vees = ({ className = "" }: { className?: string }) => (
   <svg className={`ort-vees ${className}`} viewBox="0 0 120 260" aria-hidden="true">
     <path d="M62 8l26 0-13 22z" fill="#c21fa0" />
@@ -82,26 +137,55 @@ const Cta = ({ location, className = "" }: { location: string; className?: strin
   </a>
 );
 
-/** The hero's picture: what a participant builds, running. */
-const LiveFlow = () => (
-  <figure className="ort-flow" aria-label="דוגמה לאוטומציה: ליד מטופס, סיווג עם AI, עדכון CRM, אישור אנושי ותשובה ללקוח">
-    <ol>
-      {[
-        { t: "ליד חדש מטופס", s: "טריגר", c: "#fbd550" },
-        { t: "AI מסווג ומנסח תשובה", s: "Claude · ChatGPT · Gemini", c: "#00a1ed" },
-        { t: "ה־CRM מתעדכן ונפתחת משימה", s: "Make", c: "#22c3a6" },
-        { t: "אדם מאשר", s: "נקודת בקרה", c: "#e236b8" },
-        { t: "התשובה יוצאת ללקוח", s: "דוא״ל", c: "#ffffff" },
-      ].map((step, i) => (
-        <li key={step.t} style={{ "--c": step.c, "--i": i } as React.CSSProperties}>
-          <span className="ort-flow-dot" aria-hidden="true" />
-          <span className="ort-flow-t">{step.t}</span>
-          <span className="ort-flow-s">{step.s}</span>
-        </li>
-      ))}
-    </ol>
-  </figure>
+/** The hero's picture: the AI agents in the middle, the apps they are wired to going round them. */
+const Orbit = () => (
+  <div className="ort-orbit" role="img" aria-label="Claude, ChatGPT ו־Gemini מחוברים ל־Make, Gmail, Google Sheets, n8n, Google Calendar ו־Google Drive">
+    {[
+      { key: "outer", list: apps },
+      { key: "inner", list: agents },
+    ].map((ring) => (
+      <div key={ring.key} className={`ort-ring ort-ring-${ring.key}`}>
+        {ring.list.map((tool, i) => (
+          <div key={tool} className="ort-spoke" style={{ "--a": `${(360 / ring.list.length) * i}deg`, "--i": i } as React.CSSProperties}>
+            <span className="ort-wire-pulse" />
+            <span className="ort-planet">
+              <span className="ort-upright">
+                <Logo tool={tool} />
+              </span>
+            </span>
+          </div>
+        ))}
+      </div>
+    ))}
+    <div className="ort-core">
+      <b>AI</b>
+      <span>האוטומציה שלכם</span>
+    </div>
+  </div>
 );
+
+/** How long until the first session. Empty until the page runs, and once the course has started. */
+const Countdown = () => {
+  const [days, setDays] = useState(0);
+  useEffect(() => setDays(Math.ceil((START.getTime() - Date.now()) / 86_400_000)), []);
+  return days > 1 ? <p className="ort-countdown">בעוד {days} ימים</p> : null;
+};
+
+/** ORT's floating tab, gone once the form is on screen. */
+const SideTab = () => {
+  const [hidden, setHidden] = useState(false);
+  useEffect(() => {
+    const observer = new IntersectionObserver(([entry]) => setHidden(entry.isIntersecting));
+    const form = document.getElementById("contact");
+    if (form) observer.observe(form);
+    return () => observer.disconnect();
+  }, []);
+  return (
+    <a href="#contact" onClick={() => track("course_ort_cta_click", { location: "tab" })} className={`ort-tab ${hidden ? "is-hidden" : ""}`}>
+      מתעניינים בלימודים?
+    </a>
+  );
+};
 
 const CourseMap = () => {
   const [active, setActive] = useState(0);
@@ -156,6 +240,14 @@ const CourseMap = () => {
                 </p>
                 <h3>{session.topic}</h3>
                 <p>{session.summary}</p>
+                <div className="ort-chips">
+                  {sessionTools[i].map((tool) => (
+                    <span key={tool}>
+                      <Logo tool={tool} />
+                      {tools[tool].name}
+                    </span>
+                  ))}
+                </div>
                 <ul>
                   {session.points.map((point) => (
                     <li key={point}>{point}</li>
@@ -200,6 +292,10 @@ const CourseMap = () => {
                         {i + 1}
                       </text>
                       <text y={17}>{nodeNames[i]}</text>
+                      <circle cx={-70} cy={-26} r={17} className="ort-node-badge" />
+                      <foreignObject x={-81} y={-37} width={22} height={22}>
+                        <Logo tool={sessionTools[i][0]} />
+                      </foreignObject>
                     </g>
                   </a>
                 ))}
@@ -220,6 +316,7 @@ const OrtAutomationCourse = () => (
         <nav aria-label="ניווט בעמוד">
           <a href="#map">מפת הקורס</a>
           <a href="#fit">למי זה מתאים</a>
+          <a href="#where">איפה לומדים</a>
           <a href="#faq">שאלות</a>
         </nav>
         <a href="#contact" className="ort-btn ort-btn-small">
@@ -227,6 +324,16 @@ const OrtAutomationCourse = () => (
         </a>
       </div>
     </header>
+
+    <div className="ort-crumbs">
+      <div className="ort-wrap">
+        <a href="https://c.ort.org.il/">דף הבית</a>
+        <span aria-hidden="true">‹</span>
+        <a href="https://c.ort.org.il/kfar-saba/">מכללת אורט כפר סבא</a>
+        <span aria-hidden="true">‹</span>
+        <span aria-current="page">{COURSE_NAME}</span>
+      </div>
+    </div>
 
     <main id="main">
       <section className="ort-hero" aria-labelledby="hero-title">
@@ -236,8 +343,7 @@ const OrtAutomationCourse = () => (
               קורס אוטומציה עסקית <em>עם AI</em>
             </h1>
             <p>
-              בעשרה מפגשים בוחרים תהליך אמיתי מהעבודה, בונים לו אוטומציה עם Make ועם כלי AI, בודקים אותה ומציגים. לבעלי עסקים ולאנשי תפעול, שיווק,
-              מכירות ושירות.
+              בכיתה, במכללת אורט כפר סבא. בעשרה מפגשים בוחרים תהליך אמיתי מהעבודה, בונים לו אוטומציה עם Make ועם כלי AI, בודקים אותה ומציגים.
             </p>
             <div className="ort-actions">
               <Cta location="hero" />
@@ -246,7 +352,7 @@ const OrtAutomationCourse = () => (
               </a>
             </div>
           </div>
-          <LiveFlow />
+          <Orbit />
         </div>
         <ul className="ort-wrap ort-facts">
           {facts.map((f) => (
@@ -258,6 +364,45 @@ const OrtAutomationCourse = () => (
         </ul>
       </section>
       <div className="ort-stripe" />
+
+      <div className="ort-marquee" aria-hidden="true" dir="ltr">
+        <ul>
+          {[0, 1, 2, 3].map((copy) =>
+            [...agents, ...apps].map((tool) => (
+              <li key={`${copy}-${tool}`}>
+                <Logo tool={tool} />
+                {tools[tool].name}
+              </li>
+            )),
+          )}
+        </ul>
+      </div>
+
+      <section className="ort-section" aria-labelledby="info-title">
+        <Vees className="ort-vees-end" />
+        <div className="ort-wrap ort-info">
+          <div>
+            <h2 id="info-title" className="ort-h2">
+              מידע כללי על המסלול
+            </h2>
+            <p>
+              קורס מעשי לבעלי עסקים, לאנשי תפעול, שיווק, מכירות ושירות ולכל מי שרוצה להיכנס לתחום. מחברים בין כלים, משלבים AI בצורה אחראית ובונים תהליך
+              אוטומטי אמיתי, גם בלי רקע בתכנות.
+            </p>
+            <h2 className="ort-h2">משך הלימודים</h2>
+            <p>40 שעות אקדמיות: 10 מפגשים, אחת לשבוע, בין 17:30 ל־21:00. מתחילים ב־28 בפברואר 2027.</p>
+            <h2 className="ort-h2">תנאי הקבלה ללימודים</h2>
+            <p>לא נדרש ניסיון בתכנות. נדרשת שליטה בסיסית במחשב ויכולת לעבוד עם ממשקים באנגלית.</p>
+          </div>
+          <div className="ort-date">
+            <p>פתיחת המחזור</p>
+            <b dir="ltr">28.2</b>
+            <p>יום ראשון, 17:30</p>
+            <Countdown />
+            <Cta location="date" />
+          </div>
+        </div>
+      </section>
 
       <section className="ort-section ort-why" aria-labelledby="why-title">
         <Vees className="ort-vees-start" />
@@ -298,12 +443,12 @@ const OrtAutomationCourse = () => (
         </div>
       </section>
 
-      <section className="ort-section ort-tint" aria-labelledby="skills-title">
+      <section className="ort-section" aria-labelledby="skills-title">
         <div className="ort-wrap">
           <h2 id="skills-title" className="ort-h2">
-            מה תדעו לעשות בסוף הקורס
+            נושאי לימוד עיקריים
           </h2>
-          <ul className="ort-skills">
+          <ul className="ort-skills ort-box">
             {skills.map((skill) => (
               <li key={skill}>
                 <Check size={22} aria-hidden="true" />
@@ -336,13 +481,42 @@ const OrtAutomationCourse = () => (
             למי הקורס מתאים
           </h2>
           <div className="ort-fit">
-            {audience.map((a) => (
+            {[audience[0], audience[2]].map((a) => (
               <div key={a.title}>
                 <h3>{a.title}</h3>
                 <p>{a.body}</p>
               </div>
             ))}
+            <div>
+              <h3>מה מומלץ להביא</h3>
+              <p>מחשב נייד, ומנוי לפחות לאחד מסוכני ה־AI:</p>
+              <ul className="ort-bring">
+                {agents.map((tool) => (
+                  <li key={tool}>
+                    <Logo tool={tool} />
+                    {tool === "openai" ? "OpenAI" : tools[tool].name}
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
+        </div>
+      </section>
+
+      <section id="where" className="ort-section" aria-labelledby="where-title">
+        <div className="ort-wrap">
+          <h2 id="where-title" className="ort-h2">
+            איפה לומדים
+          </h2>
+          <a className="ort-campus" href={MAPS} target="_blank" rel="noopener noreferrer">
+            <img src="/ort/kfar-saba.jpg" alt="מבנה מכללת אורט כפר סבא" width={325} height={145} loading="lazy" />
+            <span>
+              <b>מכללת אורט כפר סבא</b>
+              <span>{ADDRESS}</span>
+              <span>לימוד בכיתה בלבד</span>
+              <em>ניווט למכללה</em>
+            </span>
+          </a>
         </div>
       </section>
 
@@ -352,7 +526,7 @@ const OrtAutomationCourse = () => (
             שאלות ותשובות
           </h2>
           <div className="ort-faq">
-            {courseFaqs.map((f) => (
+            {faqs.map((f) => (
               <details key={f.q}>
                 <summary>
                   {f.q}
@@ -367,11 +541,14 @@ const OrtAutomationCourse = () => (
 
       <div className="ort-stripe" />
       <section id="contact" className="ort-contact" aria-labelledby="contact-title">
-        <div className="ort-wrap ort-narrow">
-          <h2 id="contact-title" className="ort-h2">
-            מתעניינים בלימודים?
-          </h2>
-          <p className="ort-lead">השאירו שם, טלפון ודואר אלקטרוני, ונחזור אליכם עם פרטי המחזור הקרוב.</p>
+        <div className="ort-wrap ort-contact-grid">
+          <div>
+            <h2 id="contact-title" className="ort-h2">
+              מתעניינים בלימודים?
+            </h2>
+            <p>מלאו את הטופס ונחזור אליכם בהקדם.</p>
+            <img className="ort-presenter" src="/ort/presenter.webp" alt="" width={800} height={1200} loading="lazy" />
+          </div>
           <div className="automation-page ort-form">
             <LeadForm site="courseOrt" />
           </div>
@@ -379,10 +556,15 @@ const OrtAutomationCourse = () => (
       </section>
     </main>
 
+    <SideTab />
+
     <footer className="ort-footer">
+      <Vees className="ort-vees-footer" />
       <div className="ort-wrap">
         <img src="/ort/logo.png" alt="מכללות אורט" width={124} height={50} />
-        <p>{COURSE_NAME}</p>
+        <p>
+          {COURSE_NAME} · {ADDRESS}
+        </p>
         <a href="/automation/privacy">מדיניות הפרטיות</a>
       </div>
     </footer>
