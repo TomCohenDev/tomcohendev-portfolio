@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-26",
+  "stories": [
+    {
+      "id": "openai-intel-mac-end",
+      "topic": "ai",
+      "headline": "OpenAI מפסיקה ב־15 בינואר לתמוך באפליקציית ChatGPT וב־Codex על מחשבי Mac עם מעבד Intel",
+      "summary": "מ־15 בינואר 2027 OpenAI לא תתמוך רשמית באפליקציית ChatGPT למחשב, ב־Codex CLI ובתוסף Codex לעורכי קוד על מחשבי Mac עם מעבד Intel. התקנות קיימות לא ינותקו, אבל החברה לא מתחייבת לתיקונים ולתאימות, והשינוי חל גם על מחשבים שהארגון מנהל, כולל סביבות Enterprise ו־Edu.",
+      "forBusiness": "כדאי לבדוק עכשיו ב־About This Mac אילו מחשבים בעסק עדיין עם Intel, ולהעביר משימות אוטומטיות של codex exec למחשב עם Apple silicon או לשרת Linux. מי שנשאר עם Intel יכול להמשיך להשתמש ב־ChatGPT בדפדפן.",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+      }
+    },
+    {
+      "id": "ethosia-israel-tech-workforce",
+      "topic": "business",
+      "headline": "Ethosia: מספר העובדים בהייטק הישראלי ירד בכ־12,000 בשנתיים, ו־9.8% מהחברות צמצמו גיוס בגלל AI",
+      "summary": "לפי הדוח השנתי של חברת ההשמה Ethosia, שפורסם ב־Globes, מספר העובדים בהייטק ירד מ־417,000 ב־2024 ל־405,100 ב־2026, למרות עלייה בגיוסי ההון. שיעור החברות שצמצמו גיוס בגלל AI עלה מכ־3% בסוף 2025 ל־9.8% באמצע 2026, ו־52% מהחברות כבר משתמשות בכלי AI בתהליכי העבודה.",
+      "forBusiness": "השוק מעדיף עובדים מנוסים שיודעים לעבוד עם כלים חדשים, ומשרות למתחילים מצטמצמות. לעסק קטן זה אומר שכדאי לתכנן מראש איך כלי AI ואוטומציה משתלבים בעבודה לפני שמגייסים, ולצפות לתחרות על אנשי מקצוע ותיקים.",
+      "source": {
+        "name": "Globes",
+        "url": "https://en.globes.co.il/en/article-1001568807"
+      },
+      "image": {
+        "url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1780493857/COT_Pic/Artboard_2_rjxapj.png",
+        "alt": "איור של אדם בחליפה עם תיק שהולך לעבר דלת חשוכה."
+      }
+    },
+    {
+      "id": "x-articles-free-users",
+      "topic": "business",
+      "headline": "ב־X כל המשתמשים יכולים עכשיו לפרסם מאמרים ארוכים, לא רק מנויים בתשלום",
+      "summary": "X פתחה את האפשרות לפרסם מאמרים ארוכים לכל המשתמשים, אחרי שמאז 2024 היא הייתה שמורה לארגונים מאומתים ולמנויי Premium+. מאמר יכול להכיל עד 25,000 תווים עם תמונות, GIF וסרטונים, ול־iOS יצא עורך מאמרים חדש, כש־Android אמור לקבל אותו בקרוב.",
+      "forBusiness": "עסק שמפרסם ב־X יכול לפרסם מדריך או עדכון מלא בתוך הפלטפורמה בלי לשלם על מנוי. אם הקהל שלכם לא נמצא ב־X, אין כאן סיבה לשנות כלום.",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/"
+      },
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
+        "alt": "הלוגו של X ליד מסך ההרשמה לרשת."
+      }
+    },
+    {
+      "id": "app-store-christmas-charts",
+      "topic": "mobile",
+      "headline": "בחג המולד אפליקציות נלוות למכשירים חדשים טיפסו לראש טבלאות ה־App Store",
+      "summary": "לפי 9to5Mac, בערב חג המולד בארה\"ב tonies, האפליקציה להפעלת נגן הסיפורים Toniebox, הייתה במקום החמישי באפליקציות החינמיות, ואפליקציות למסגרות תמונות דיגיטליות ולטבעת Oura הגיעו לעשירייה הראשונה. Netflix Game Controller, שהופכת את הטלפון לשלט למשחקים בטלוויזיה, הייתה במקום הראשון בבריטניה ובקנדה.",
+      "forBusiness": "מי שמוכר מוצר שצריך אפליקציה כדי להתחיל לעבוד צריך לוודא שההרשמה וההתקנה עובדות חלק בימים שבהם הרבה לקוחות פותחים את המוצר בבת אחת. האפליקציה היא החוויה הראשונה של הלקוח עם המוצר.",
+      "source": {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/"
+      },
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "סמל האפליקציה App Store."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "gotfriends-hiring-experience",
+      "topic": "business",
+      "text": "GotFriends: רק 0.9% מהמגויסים להייטק דרכה השנה היו בלי ניסיון, ועובדים עם כישורי AI גנרטיבי הרוויחו בממוצע 7%-8% יותר מעמיתיהם.",
+      "source": {
+        "name": "Globes",
+        "url": "https://en.globes.co.il/en/article-1001568701"
+      },
+      "image": {
+        "url": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1625669431/direct/shutterstock_450970201_zxn0mw.jpg",
+        "alt": "מועמדים בחליפות יושבים בשורה וממתינים לראיון."
+      }
+    },
+    {
+      "id": "antigravity-holiday-quota-reset",
+      "topic": "ai",
+      "text": "Google איפסה בערב חג המולד את מכסת Gemini ב־Antigravity לכל המשתמשים, ואפליקציית המובייל של Antigravity עדיין לא זמינה באיחוד האירופי, בבריטניה ובשווייץ.",
+      "source": {
+        "name": "9to5Google",
+        "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
+      },
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?resize=1200,628",
+        "alt": "מסך הפתיחה של Antigravity עם כובע סנטה על תיבת הכתיבה."
+      }
+    },
+    {
+      "id": "wordpress-upload-plugins-campaign",
+      "topic": "security",
+      "text": "קמפיין תקיפה סרק יותר מ־351,000 אתרי WordPress עם התוסף להעלאת קבצים של Contact Form 7, וגם אתרים עם Forminator ו־File Manager. כדאי לעדכן את התוספים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+        "alt": "הלוגו של WordPress על רקע קוד להעלאת קבצים."
+      }
+    },
+    {
+      "id": "ios-airdrop-certificate-flaw",
+      "topic": "security",
+      "text": "פרצה ב־iOS אפשרה לתוקף קרוב לשלוח לאייפון קובץ ב־AirDrop שנפתח בלי אישור. Apple תיקנה אותה ב־iOS 27.3.1, וכדאי לעדכן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg",
+        "alt": "הלוגו של Apple בנוי משורות קוד של AirDrop."
+      }
+    },
+    {
+      "id": "yotpo-breach-casio",
+      "topic": "security",
+      "text": "Casio אישרה שהפריצה לפלטפורמת השיווק Yotpo חשפה 1,350,867 רשומות של לקוחות החנויות שלה: שמות, כתובות מייל וטלפונים.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      }
+    },
+    {
+      "id": "adminer-pre-auth-rce",
+      "topic": "security",
+      "text": "Adminer 6.3.4 סוגרת פרצה קריטית שמאפשרת להריץ קוד בשרת בלי חשבון, דרך דף הכניסה. תמונת ה־Docker הרשמית עדיין הייתה עם גרסה פגיעה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+        "alt": "הלוגו של Adminer לצד הלוגו של Docker על רקע טבלה של מסד נתונים."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "clipilot",
+      "name": "Clipilot",
+      "text": "יוצר מודעות וידאו, סרטוני UGC עם אווטארים ומודעות תמונה מקישור למוצר, ומפרסם אותם אוטומטית ב־9 רשתות חברתיות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/clipilot"
+      },
+      "icon": "https://resize.imagekit.co/uhpJ3L9d9St7sSdL4xFAbX0RYy6hXcOHV0XoL-CYrPY/s:48:48/dpr:2/plain/s3://betalist-production/h77dltc4w8ijriqfisg1bofb6my4"
+    },
+    {
+      "id": "askify",
+      "name": "Askify",
+      "text": "עונה להודעות ולתגובות ב־Instagram לפי פרטי המוצרים והשאלות הנפוצות שלכם, ומתזמן פוסטים ו־Reels. תוכנית חינמית עם 100 תשובות בחודש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/askify"
+      },
+      "icon": "https://resize.imagekit.co/K4kPci0hZfUD2fPZSlHVRLurzWY9osH5ENTaRnr48kU/s:48:48/dpr:2/plain/s3://betalist-production/6hflnq3gmrdjzf9ab6clsxq3wzkg"
+    },
+    {
+      "id": "geomaps",
+      "name": "GeoMaps",
+      "text": "מציג רשומות מגיליון או מ־CRM כמו HubSpot ו־Pipedrive כנקודות על מפה, עם אזורי מכירה ותכנון מסלולים, בדפדפן, ב־iOS וב־Android.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/geomaps"
+      },
+      "icon": "https://resize.imagekit.co/7Dw0dpds90SjaKixuvAE0uH-IWXuFVs6i1WnuQQNPzw/s:48:48/dpr:2/plain/s3://betalist-production/nugunw00r6wat34g5o87g8am2672"
+    },
+    {
+      "id": "bello-bot",
+      "name": "Bello Bot",
+      "text": "עוזר AI שמתחבר למייל וליומן, שולח סיכום בוקר, מכין לפגישות וכותב טיוטות תשובה בלי לשלוח אותן. בבטא ציבורית.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/bello-bot"
+      },
+      "icon": "https://resize.imagekit.co/wLhNX7ZJwHrlyIFmhpxtkDswSVCb4vovClMChPO4lLU/s:48:48/dpr:2/plain/s3://betalist-production/wzsmmu6gn85d7x391zhg5zmjnbn3"
+    },
+    {
+      "id": "vibes-diy",
+      "name": "Vibes DIY",
+      "text": "הופך אפליקציה קטנה שנבנתה עם AI לאפליקציה עם קישור, שמירת נתונים, כניסת משתמשים ותשלומים ב־Stripe. Claude ו־ChatGPT יכולים לבנות בו דרך MCP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/vibes-diy"
+      },
+      "icon": "https://resize.imagekit.co/rb_YV19fAVZ_-r_Nfyw_gve7za8C0ZDquLX0sRNNahg/s:48:48/dpr:2/plain/s3://betalist-production/8tnhb0vqcsf3fi6nd85dnatmnaa3"
+    },
+    {
+      "id": "wobblehaus",
+      "name": "wobblehaus",
+      "text": "אחסון לכלים שסוכן קוד בונה: הסוכן מעלה את האפליקציה דרך MCP ומקבל קישור, עם כניסת משתמשים, מסד נתונים משותף ומשימות מתוזמנות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/wobblehaus"
+      },
+      "icon": "https://resize.imagekit.co/rCo7Q3jrrRPYc_Ap7KVhw7ESp7sWLKzAshfCrXG9d44/s:48:48/dpr:2/plain/s3://betalist-production/b903ti1h3v8t1pbw1eqp73q759o8"
+    },
+    {
+      "id": "konvextra",
+      "name": "Konvextra",
+      "text": "פלטפורמה להרצת AI, סוכנים ותהליכי אוטומציה על החומרה והענן שלכם, עם עורך חזותי לאוטומציה של כמה סוכנים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/konvextra"
+      },
+      "icon": "https://resize.imagekit.co/Bvo-f-47R-Ncfhrsd6LroYptIk_dX5zLzPeVB6tHRdg/s:48:48/dpr:2/plain/s3://betalist-production/yl0sko602kek6399qwbnl4n26fu4"
+    },
+    {
+      "id": "trufay",
+      "name": "Trufay",
+      "text": "מקום אחד שבו פרילנסרים שומרים מסמכים כמו תעודת עוסק וביטוח ומשתפים אותם עם חברות, וחברות מבקשות מסמכים ושולחות חוזים וחשבוניות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/trufay"
+      },
+      "icon": "https://resize.imagekit.co/xR9zbd2sXI2KTJu_d2tpuE-P0QoDJBozb2-nK7MjGgI/s:48:48/dpr:2/plain/s3://betalist-production/24co11behp6lsmv4xr8ornvvngku"
+    }
+  ]
+}
