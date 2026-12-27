@@ -1,8 +1,7 @@
 import { type ReactNode, useEffect, useId, useRef, useState } from "react";
-import { Loader2, Mail, MessageCircle, Phone, Quote } from "lucide-react";
+import { CircleCheck, Loader2, Mail, MessageCircle, Phone, Quote } from "lucide-react";
 import { track } from "@/lib/analytics";
 import { Squiggle } from "./Doodles";
-import { SentDoodle } from "./SentDoodle";
 import { CONTACT, LEAD_ENDPOINT, frequencyOptions } from "./content";
 import { SITES, type SiteKey } from "./sites";
 
@@ -144,13 +143,14 @@ export const LeadForm = ({
 
   if (status === "success") {
     return (
-      <div className="a-card text-center" role="status">
-        <SentDoodle className="mx-auto w-56 sm:w-64" />
-        {/* The doodle says it visually; the text stays for screen readers. */}
-        <h3 ref={successRef} tabIndex={-1} className="sr-only">
-          תודה{fields.fullName.trim() ? `, ${fields.fullName.trim().split(" ")[0]}` : ""}. הפנייה התקבלה.
+      <div className="a-card a-sent text-center" role="status">
+        <CircleCheck className="mx-auto h-11 w-11 text-[var(--a-accent)]" strokeWidth={1.75} aria-hidden="true" />
+        <h3 ref={successRef} tabIndex={-1} className="mt-4 text-2xl font-semibold text-[var(--a-ink)] outline-none">
+          הפרטים נשלחו
         </h3>
-        <p className="sr-only">קראתי את הפרטים ואחזור אליכם בהקדם, בערוץ שהשארתם, כדי לקבוע שיחה קצרה.</p>
+        <p className="mt-2 text-[16px] text-[var(--a-muted)]">
+          תודה{fields.fullName.trim() ? `, ${fields.fullName.trim().split(" ")[0]}` : ""}. {s.form.sentNote ?? "אחזור אליכם בהקדם."}
+        </p>
       </div>
     );
   }
@@ -160,6 +160,8 @@ export const LeadForm = ({
   const border = (name: FieldName) => (errors[name] ? "border-red-400/80" : "border-[var(--a-line)]");
   const describedBy = (name: FieldName, hint?: boolean) =>
     [hint ? id(`${name}-hint`) : "", errors[name] ? id(`${name}-error`) : ""].filter(Boolean).join(" ") || undefined;
+  // In the short form every field is required, so it carries no asterisks and no note about them.
+  const star = !contactOnly && <span aria-hidden="true">*</span>;
   const ErrorText = ({ name }: { name: FieldName }) =>
     errors[name] ? (
       <p id={id(`${name}-error`)} className="mt-1.5 text-[14px] text-red-300">
@@ -169,16 +171,26 @@ export const LeadForm = ({
 
   return (
     <form ref={formRef} onSubmit={onSubmit} noValidate className={`a-card space-y-6 ${inline ? "a-card-glow" : ""}`} aria-describedby={id("intro")}>
-      <p id={id("intro")} className={inline ? "sr-only" : "text-[14px] text-[var(--a-muted)]"}>
-        שדות שמסומנים ב־<span aria-hidden="true">*</span>
-        <span className="sr-only">כוכבית</span> הם חובה.
+      <p id={id("intro")} className={contactOnly ? "sr-only" : "text-[14px] text-[var(--a-muted)]"}>
+        {contactOnly ? (
+          "כל השדות הם חובה."
+        ) : (
+          <>
+            שדות שמסומנים ב־<span aria-hidden="true">*</span>
+            <span className="sr-only">כוכבית</span> הם חובה.
+          </>
+        )}
       </p>
 
-      <div className={inline ? "!mt-0 grid items-start gap-4 md:grid-cols-3" : "space-y-6"}>
-        <div className={contactOnly ? "" : "grid gap-6 sm:grid-cols-2"}>
+      <div
+        className={
+          inline ? "!mt-0 grid items-start gap-4 md:grid-cols-3" : contactOnly ? "!mt-0 grid gap-5 sm:grid-cols-2" : "space-y-6"
+        }
+      >
+        <div className={contactOnly ? (inline ? "" : "sm:col-span-2") : "grid gap-6 sm:grid-cols-2"}>
           <div>
             <label htmlFor={id("fullName")} className="text-[15px] font-semibold text-[var(--a-ink)]">
-              שם מלא <span aria-hidden="true">*</span>
+              שם מלא {star}
             </label>
             <input
               id={id("fullName")}
@@ -214,7 +226,7 @@ export const LeadForm = ({
 
         <div>
           <label htmlFor={id("contact")} className="text-[15px] font-semibold text-[var(--a-ink)]">
-            {contactOnly ? "טלפון" : "טלפון או דואר אלקטרוני"} <span aria-hidden="true">*</span>
+            {contactOnly ? "טלפון" : "טלפון או דואר אלקטרוני"} {star}
           </label>
           <input
             id={id("contact")}
@@ -241,7 +253,7 @@ export const LeadForm = ({
         {contactOnly ? (
           <div>
             <label htmlFor={id("tools")} className="text-[15px] font-semibold text-[var(--a-ink)]">
-              דואר אלקטרוני <span aria-hidden="true">*</span>
+              דואר אלקטרוני
             </label>
             <input
               id={id("tools")}
@@ -355,7 +367,7 @@ export const LeadForm = ({
               className="mt-1 h-[18px] w-[18px] flex-none accent-[#bf95f9]"
             />
             <span>
-              אני מאשר/ת שתחזרו אליי בנוגע לפנייה הזו. <span aria-hidden="true">*</span>
+              אני מאשר/ת שתחזרו אליי בנוגע לפנייה הזו. {star}
               <span className="mt-1 block text-[14px] text-[var(--a-muted)]">
                 הפרטים משמשים רק לטיפול בפנייה.{" "}
                 <a href="/automation/privacy" className="underline underline-offset-2 hover:text-[var(--a-ink)]">

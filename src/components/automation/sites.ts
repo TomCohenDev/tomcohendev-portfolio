@@ -14,6 +14,8 @@ type FormCopy = {
   showFrequency: boolean;
   businessLabel?: string;
   submitLabel?: string;
+  /** The line after "thank you" once the form is sent. */
+  sentNote?: string;
   /**
    * Asks only for name, phone and email, all required. The phone goes in `contact` and the email in `tools`,
    * so the lead worker and its table need no new column.
@@ -149,6 +151,7 @@ export const SITES: Record<SiteKey, Site> = {
       showFrequency: false,
       businessLabel: "תפקיד וסוג העסק",
       submitLabel: "השארת פרטים",
+      sentNote: "נחזור אליכם בהקדם.",
     },
   },
 };

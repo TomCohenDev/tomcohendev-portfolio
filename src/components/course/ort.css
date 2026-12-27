@@ -220,11 +220,14 @@ html:has(.ort) { scroll-behavior: smooth; }
   --a-line: #b9cde4;
   min-height: 0; background: transparent; color: var(--ink); font-family: inherit;
 }
-.ort .ort-form .a-card { background: #fff; border: 0; border-radius: 16px; padding: clamp(22px, 4vw, 36px); box-shadow: 0 40px 70px -40px rgb(0 6 20 / 0.9); }
-.ort .ort-form input:not([type="checkbox"]) { background: #fff; }
+.ort .ort-form .a-card { background: #fff; border: 0; border-top: 6px solid var(--azure); border-radius: 14px; padding: clamp(22px, 4vw, 36px); box-shadow: 0 40px 70px -40px rgb(0 6 20 / 0.9); }
+.ort .ort-form .a-sent { padding-block: 56px; }
+.ort .ort-form input:not([type="checkbox"]) { background: #f5f8fc; border-radius: 8px; }
+.ort .ort-form input:not([type="checkbox"]):focus { background: #fff; box-shadow: 0 0 0 4px rgb(0 161 237 / 0.22); }
 .ort .ort-form input[type="checkbox"] { accent-color: var(--navy); }
 .ort .ort-form p.text-red-300 { color: #b00020; }
-.ort .ort-form .a-btn-solid { background: var(--yellow); color: var(--ink); border-color: var(--yellow); border-radius: 8px; min-height: 56px; }
+.ort .ort-form .a-btn-solid { background: var(--yellow); color: var(--ink); border-color: var(--yellow); border-radius: 8px; min-height: 56px; font-weight: 700; }
+.ort .ort-form .a-btn-solid:hover:not(:disabled) { background: #ffc928; transform: none; }
 
 .ort-footer { position: relative; overflow: hidden; background: #fff; padding-block: 40px; }
 .ort-vees-footer { top: -20px; inset-inline-start: 0; }
