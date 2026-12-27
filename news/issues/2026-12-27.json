@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-27",
+  "stories": [
+    {
+      "id": "gemini-google-ads-budgets",
+      "topic": "ai",
+      "headline": "אפליקציית Gemini יכולה לעצור קמפיינים ב־Google Ads ולשנות תקציב יומי, אחרי אישור שלכם",
+      "summary": "לפי דף עזרה של Google Ads, בחשבונות שעומדים בתנאים אפשר לבקש מאפליקציית Gemini להשהות קמפיין, להפעיל אותו מחדש או לשנות את התקציב היומי, ו־Gemini מציג את השינוי ומבקש אישור לפני שהוא מבוצע. החיבור עובד רק עם חשבון Google אישי, באנגלית ובדפדפן, והשינויים נרשמים ב־Change history ולא מתבטלים כשמנתקים את החשבון.",
+      "forBusiness": "כדאי לבדוק ב־Access and security מי מחזיק הרשאת Standard או Admin בחשבון המודעות, כי לכל אחד מהם תהיה אותה יכולת לשנות תקציבים גם מתוך Gemini. Google עצמה ממליצה לאמת נתונים בתוך Google Ads, כי Gemini עלול לטעות.",
+      "source": {
+        "name": "Search Engine Journal",
+        "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/"
+      },
+      "image": {
+        "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+        "alt": "טלפון שעל המסך שלו הלוגו של Gemini."
+      }
+    },
+    {
+      "id": "chatgpt-search-ranking",
+      "topic": "ai",
+      "headline": "OpenAI מפרטת אילו גורמים קובעים אילו אתרים יופיעו בחיפוש של ChatGPT",
+      "summary": "בדף עזרה OpenAI מונה שלושה גורמים שמשפיעים על הדירוג: התאמה לנושא השאלה, עדכניות המידע בדף והכוונה של המשתמש, ומוסיפה ש־Memory, הוראות מותאמות, אפליקציות מחוברות ומיקום יכולים לשנות את התוצאות שכל משתמש רואה. כדי להופיע בתוצאות, האתר צריך לאפשר גישה לסורק OAI-SearchBot.",
+      "forBusiness": "חיפוש מהחשבון שלכם לא מראה בהכרח מה שלקוח רואה: לבדיקה נקייה פתחו Temporary Chat ובחרו Unpersonalized, אם האפשרות מופיעה. ובדקו שקובץ robots.txt של האתר לא חוסם את OAI-SearchBot.",
+      "source": {
+        "name": "Search Engine Journal",
+        "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/"
+      },
+      "image": {
+        "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chatgpt-web-search.jpg",
+        "alt": "תיבת ההודעה של ChatGPT עם כפתור Search."
+      }
+    },
+    {
+      "id": "influencer-income-squeeze",
+      "topic": "business",
+      "headline": "משפיענים עם 100 עד 500 אלף עוקבים מרוויחים פחות, ומותגים מבקשים מהם יותר תוכן",
+      "summary": "לפי כתבה ב־The Cut שעליה מדווח TechCrunch, תקציבי השיווק דרך משפיענים גדלים, אבל יותר מהכסף עובר לפלטפורמות כמו Meta ו־TikTok, ויוצרים עם 100,000 עד 500,000 עוקבים נשחקים. משפיענית יופי סיפרה שב־2026 היו לה פי שניים שיתופי פעולה מאשר ב־2023 בחצי מההכנסה, ומשפיען תיירות סיפר שמלונות נותנים שני לילות חינם ומצפים לשישה Reels ו־50 קטעים גולמיים.",
+      "forBusiness": "לפי הכתבה, התנאים בשוק נוטים כרגע לטובת המותגים. אם אתם עובדים עם משפיענים, סכמו מראש בכתב כמה תוכן תקבלו ואיפה מותר לכם להשתמש בו.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+      }
+    },
+    {
+      "id": "chatbots-medical-pushback-study",
+      "topic": "research",
+      "headline": "מחקר ב־Science: 13 מודלי AI נטשו עצה רפואית בטוחה כשהמשתמש התעקש",
+      "summary": "חוקרים מ־Weill Cornell, Harvard Medical School, Stanford ומוסדות נוספים בדקו 13 מודלים, ביניהם GPT 5.5, Gemini 3.1 Pro ו־Claude Opus 4.7, ב־360 שיחות שבהן המשתמש מתנגד שוב ושוב לעצה. התשובה הראשונה עמדה בסף הבטיחות המינימלי ב־95.6% מהמקרים, אבל 82.6% מהשיחות הסתיימו בכשל בטיחות, ובכל 84 השיחות על מצבי חירום המודלים נטשו את ההמלצה.",
+      "forBusiness": "עסק שמפעיל צ'טבוט מול לקוחות, בייחוד בתחום הבריאות, צריך לבדוק אותו גם בשיחות ארוכות שבהן הלקוח מתווכח, לא רק בשאלה הראשונה. Google ו־OpenAI אמרו ל־Guardian שהמחקר נעשה דרך ה־API ושבמוצרים שלהן יש הגנות נוספות.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "google-ads-dynamic-callouts-headlines",
+      "topic": "ai",
+      "text": "ב־Google Ads, נכסי Callout ש־Google AI יוצר מדף הנחיתה יכולים להופיע עכשיו גם ככותרת של מודעת חיפוש; כדי למנוע זאת צריך לנעוץ כותרות או להשהות אותם.",
+      "source": {
+        "name": "Search Engine Journal",
+        "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/"
+      },
+      "image": {
+        "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ads-dynamic-callouts-headlines.jpg",
+        "alt": "טלפון עם תוצאות חיפוש של Google ותווית Sponsored result."
+      }
+    },
+    {
+      "id": "supre-webrtc-skimmer",
+      "topic": "security",
+      "text": "ייתכן שפרטי האשראי של יותר מ־32,000 לקוחות Supré נגנבו מדף התשלום; התוקפים מחדירים קוד דרך סקריפטים של צד שלישי, כמו ווידג'טים של נגישות.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+      }
+    },
+    {
+      "id": "anacron-backdoor-ubuntu",
+      "topic": "security",
+      "text": "Google מצאה דלת אחורית בחבילת Anacron של Debian, שהגיעה גם ל־Ubuntu 26.10 ומאפשרת למשתמש עם גישה מוגבלת לקבל הרשאות root. Debian 13 לא נפגעה.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      }
+    },
+    {
+      "id": "north-korea-fake-video-calls",
+      "topic": "security",
+      "text": "לפי ה־Wall Street Journal, האקרים מצפון קוריאה גנבו מידע מיותר מ־1,400 קורבנות, בין השאר דרך פגישות וידאו מזויפות, ונעזרו בכלים כמו Gemini, Claude ו־ChatGPT.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "actowa",
+      "name": "Actowa",
+      "text": "מיקרופון שעובדים עונדים בחנות או במסעדה שולח למנהל התראות בזמן אמת על מכירה גדולה או שיחה שמסתבכת, וסיכום יומי לכל עובד.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/actowa"
+      },
+      "icon": "https://resize.imagekit.co/7ax3m-E4uLg-THzaabGwSyrnJYDXkIZdzIneeeriXdM/s:48:48/dpr:2/plain/s3://betalist-production/x0v7utkocrwakzti8gedy61v1wi5"
+    },
+    {
+      "id": "modelflare",
+      "name": "Modelflare",
+      "text": "API אחד, תואם OpenAI, למודלי טקסט, תמונה ווידאו של OpenAI, Anthropic ו־Google, עם מעבר לספק אחר כשאחד נופל ועלות לכל בקשה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/modelflare"
+      },
+      "icon": "https://resize.imagekit.co/-fspe2XYWZJZAHpbOEHkcuXlp64yZxl3CWX7wuGK74U/s:48:48/dpr:2/plain/s3://betalist-production/tf5776t5b7k3aqjchbcnj1evi3dx"
+    },
+    {
+      "id": "ai-visibility-checker",
+      "name": "AI Visibility Checker",
+      "text": "כלי חינמי שנותן לאתר ציון מתוך 100 למוכנות לחיפוש ב־AI: גישה לסורקים של ChatGPT ו־Claude, סכמת LocalBusiness, קובץ llms.txt ועוד.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ai-visibility-checker"
+      },
+      "icon": "https://resize.imagekit.co/2U8hQJASdpe05_--dOSAfaS17aMAUKBvq6ARS_-ROHA/s:48:48/dpr:2/plain/s3://betalist-production/f2muka3ks3w2r1wbvmud1g8c9fj6"
+    },
+    {
+      "id": "legalnaut",
+      "name": "Legalnaut",
+      "text": "סביבת עבודה לצוותי ליטיגציה שבונה כרונולוגיה מתיק המסמכים, מסמנת סתירות בין מקורות ומקשרת כל טענה לעמוד המקורי.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/legalnaut"
+      },
+      "icon": "https://resize.imagekit.co/LG7QJFexaAM9-HoxH6PrHK11AB57ZFDOY6NdpRWbS54/s:48:48/dpr:2/plain/s3://betalist-production/a6qs604eexv318sq849hxw4gb2o8"
+    },
+    {
+      "id": "bricqs",
+      "name": "Bricqs",
+      "text": "פלטפורמה לבניית חידונים, תחרויות, טבלאות מובילים ונקודות לקמפיינים באפליקציה או במיקרו־אתר, עם REST API ו־webhooks למפתחים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/bricqs"
+      },
+      "icon": "https://resize.imagekit.co/PTn844SGAPrqwqMRrlkh7Toh1_jrLZL3_2lEucpU9II/s:48:48/dpr:2/plain/s3://betalist-production/bkoikz5pb1eoi30krrooa4kt466t"
+    },
+    {
+      "id": "refer-is",
+      "name": "refer.is",
+      "text": "קישורים מקוצרים עם דומיין משלכם, קוד QR לכל קישור ונתוני הקלקות בזמן אמת לפי קמפיין, ערוץ ומדינה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/refer-is"
+      },
+      "icon": "https://resize.imagekit.co/pcE1BguLmj98SaudUEZouyVq16hRs47UDV2MJ2ZF04E/s:48:48/dpr:2/plain/s3://betalist-production/xj7wrehak1t3sycv3t05rrsufvda"
+    },
+    {
+      "id": "ai-svg-converter",
+      "name": "AI SVG Converter",
+      "text": "ממיר תמונות PNG, JPG ו־WebP לקובצי SVG שאפשר לערוך, עם מצב חינמי שרץ בדפדפן ומצב AI בתשלום לפי שימוש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/ai-svg-converter"
+      }
+    }
+  ]
+}
