@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-28",
+  "stories": [
+    {
+      "id": "prompt-injection-support-inbox-test",
+      "topic": "research",
+      "headline": "ניסוי: מיילים מנומסים עקפו גלאי פריצה ושכנעו עוזר AI בתיבת שירות לחשוף קוד פנימי",
+      "summary": "בניסוי שפורסם ב־Towards Data Science נבדקו שלושה גלאי prompt injection בקוד פתוח מול 79 מיילים לתיבת שירות לקוחות בדויה, שבה עוזר AI ממיין, מסכם ומנסח תשובות. מתקפות ישירות נחסמו כמעט תמיד, אבל מתוך 15 בקשות מנומסות, כמו עובד חדש שמבקש קוד פנימי, הגלאים חסמו רק 6 עד 9, והמודל מסר את הקוד בכל 45 ההרצות.",
+      "forBusiness": "אם אתם מחברים AI לתיבת info או support, אל תשימו בהנחיות שלו קודים, סיסמאות או כללים פנימיים: מה שהמודל לא רואה, הוא לא יכול למסור. תנו לו רק לנסח טיוטות, ושעובד יאשר כל פעולה.",
+      "source": {
+        "name": "Towards Data Science",
+        "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/"
+      },
+      "image": {
+        "url": "https://assets.insightmediagroup.io/media/1797947928451_4m98ub.jpg",
+        "alt": "מנעול מתכת מונח על מקלדת של מחשב נייד."
+      }
+    },
+    {
+      "id": "microsoft-photos-ai-agents",
+      "topic": "ai",
+      "headline": "Microsoft: סוכני AI כתבו את רוב הממשק החדש של Photos, ועכשיו הם עובדים גם על OneDrive",
+      "summary": "לפי Digital Trends, Jeff Teper מ־Microsoft אישר שהממשק של Gallery באפליקציית Photos ב־Windows 11 נבנה ברובו בעזרת סוכני קוד, תחילה Claude Code ואחר כך GitHub Copilot, והוא כבר מותקן במאות מיליוני מחשבים. הצוותים של OneDrive ו־SharePoint משתמשים בסוכנים לאיתור תקלות, לתיקונים ולבדיקות, ואדם עדיין מאשר כל שינוי לפני שהוא יוצא.",
+      "forBusiness": "גם ב־Microsoft הסוכנים החזירו באגים שכבר תוקנו, והצוות נאלץ להוסיף בדיקות אוטומטיות. אם אתם בונים אפליקציה עם AI, בקשו בדיקות כאלה כחלק מהעבודה.",
+      "source": {
+        "name": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/microsoft-ai-agents-coding-onedrive-sharepoint-windows-11/"
+      },
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Microsoft-Office-Apps-Outlook-Word-OneDrive-Excel-Onenote-PowerPoint-ShadePoint-Teams.jpg",
+        "alt": "מסך עם רשימת האפליקציות של Microsoft, ובהן OneDrive ו־SharePoint."
+      }
+    },
+    {
+      "id": "gemini-cryptanalysis-safeguards",
+      "topic": "ai",
+      "headline": "Google חוסמת שימוש ב־Gemini לפיצוח הצפנה, ומשאירה פתוחה עבודה הגנתית",
+      "summary": "Google DeepMind מתחילה להפעיל במודלים Gemini Carbon ו־Neon מנגנונים שנועדו למנוע שימוש בהם לפיצוח שיטות הצפנה נפוצות, ותעדכן את מדיניות השימוש האסור שלה בהתאם. לדבריה, מעבר להצפנה עמידה למחשבים קוונטיים, סקירות אבטחה ולימוד אקדמי של קריפטוגרפיה ימשיכו לעבוד, אבל היא מודה שיהיו גם סירובים מיותרים.",
+      "forBusiness": "לרוב העסקים אין כאן מה לעשות. מי שבונה כלי אבטחה על Gemini צריך לבדוק שהבקשות שלו לא נחסמות.",
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "image": {
+        "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-rj",
+        "alt": "כרטיס עם הסמל של Gemini וכותרת ההודעה על מנגנוני ההגנה."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "yougov-ai-pessimism-west",
+      "topic": "research",
+      "text": "סקר YouGov בשש מדינות במערב, כולל ארה\"ב ובריטניה: בין 39% ל־53% פסימיים לגבי AI, ורק בין 17% ל־24% אופטימיים.",
+      "source": {
+        "name": "Mashable",
+        "url": "https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "jotic",
+      "name": "Jotic",
+      "text": "שולח ללקוחות תזכורות מנומסות במייל על חשבוניות באיחור, בחמש שפות, עד שהן משולמות; מתחבר ל־Stripe או מקבל קובץ CSV.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/jotic"
+      },
+      "icon": "https://resize.imagekit.co/AW8ZXoIebTnEKm1OIGIx7pP83vc6vr55FShFpSFVJDI/s:80:80/dpr:2/plain/s3://betalist-production/hf2mqvzu6qz3yhal956myaublvru"
+    },
+    {
+      "id": "numberline",
+      "name": "Numberline",
+      "text": "מרכזיה וירטואלית לעסקים קטנים: מספר מקומי, תפריט שלוחות, תא קולי עם תמליל וסיכום AI, ותיבה משותפת ל־SMS ול־WhatsApp.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/numberline"
+      },
+      "icon": "https://resize.imagekit.co/EX6iF0IqZ7aZIBWdYf2CC7sz1iIvTApWggguadAp70U/s:80:80/dpr:2/plain/s3://betalist-production/7clwca74h0dn0ukw97glw75rwrkb"
+    },
+    {
+      "id": "dubmeet",
+      "name": "Dubmeet",
+      "text": "שיחות וידאו בדפדפן עם תרגום קולי חי ב־41 שפות: כל משתתף מדבר בשפה שלו ושומע את האחרים בשפה שלו, בתשלום לפי שימוש.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/dubmeet"
+      },
+      "icon": "https://resize.imagekit.co/UOP3mvkzy0W1NmqL-OJwpEzB-y32KraPUPYTQBt13GA/s:80:80/dpr:2/plain/s3://betalist-production/1bxl7xpysizrt2yhjd0p0rtmwtac"
+    },
+    {
+      "id": "hypecrowd",
+      "name": "HypeCrowd",
+      "text": "עוקב אחרי מודעות של מתחרים ב־Facebook וב־Instagram, מראה אילו מהמודעות שלכם מוכרות בעלות הנמוכה ביותר ועוזר ליצור חדשות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/hypecrowd"
+      },
+      "icon": "https://resize.imagekit.co/cvKAshkHzYhaDQw5JI7cu5LLn0z7AWosj-Rn69PI9l0/s:80:80/dpr:2/plain/s3://betalist-production/dnrz5h4zu6na3xv0k1ze99taa7bh"
+    },
+    {
+      "id": "aria-ads",
+      "name": "Aria Ads",
+      "text": "רשת פרסום לאפליקציות AI: מציגה למשתמשים בחינם המלצה אחת מסומנת על מוצר ליד התשובה, כדי לכסות את עלות המודל.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/aria-ads"
+      },
+      "icon": "https://resize.imagekit.co/cKP6PQs10WJqpw0jQEjZeM4N4Lj56NMMC6cK_MQRlr4/s:80:80/dpr:2/plain/s3://betalist-production/ctmykcqcp6x9tllewkd7l3facpxf"
+    },
+    {
+      "id": "kaupr",
+      "name": "Kaupr",
+      "text": "מתעד לאורך זמן את האתרים של חברות: באילו כלים הן משתמשות, משרות, מודעות ושינויי מחיר, עם גישה דרך MCP מ־Claude ו־ChatGPT.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/kaupr"
+      },
+      "icon": "https://resize.imagekit.co/cdKcVIMTxoQ35Xe6bvAtrX18pH4s_HnRNfjtvZzphMg/s:80:80/dpr:2/plain/s3://betalist-production/89s62xjzt9w4aqhb9lzgdc0r12ni"
+    },
+    {
+      "id": "aesop",
+      "name": "Aesop",
+      "text": "תוכנת כתיבה חינמית לפרויקטים ארוכים: תכנון על לוחות וכרטיסים, תצוגה של כל הטקסט ברצף וייצוא ל־EPUB, DOCX ו־PDF.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/aesop"
+      },
+      "icon": "https://resize.imagekit.co/4R5c1UahavDimGxCF1tcD_cYEH8sEXI45xo9KCO7zAw/s:80:80/dpr:2/plain/s3://betalist-production/jfdzy8jp679q6r2hjoejvpbi03rl"
+    }
+  ]
+}
