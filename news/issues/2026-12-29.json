@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "id": "codex-cloud-iphone-previews",
+      "topic": "mobile",
+      "headline": "ב־Codex Cloud אפשר עכשיו לבנות אפליקציית iPhone ולנסות אותה בתצוגה חיה, גם מהטלפון",
+      "summary": "OpenAI הוסיפה ל־Codex Cloud תצוגה מקדימה חיה של אפליקציות ל־iPhone ול־iPad: מתארים בצ'אט את האפליקציה, מנסים אותה בדפדפן ליד השיחה ומבקשים שינויים, גם מתוך ChatGPT ב־iPhone. התכונה זמינה למנויי ChatGPT Plus, Pro ו־Business עם גישה ל־Codex Cloud, והתצוגה תומכת רק בחלק מ־SwiftUI.",
+      "forBusiness": "זו דרך זולה להראות לצוות או ללקוח איך אפליקציה תיראה לפני שמשקיעים בפיתוח. כדי שהאפליקציה תגיע לטלפונים ול־App Store עדיין צריך Mac עם Xcode ומפתח שיבנה, יחתום ויפרסם.",
+      "source": {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+      },
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "משחק סנובורד בתצוגה מקדימה, ומתחתיו תיבת צ'אט עם הבקשה להוסיף סלטות למשחק."
+      }
+    },
+    {
+      "id": "gmail-send-as-stays",
+      "topic": "automation",
+      "headline": "Gmail משאירה את \"Send as\" לכתובות חיצוניות, אבל Gmailify ומשיכת מייל ב־POP נסגרים בינואר",
+      "summary": "Google עדכנה שאחרי משוב ממשתמשים, אפשר יהיה להמשיך לשלוח מ־Gmail ומ־Google Workspace בשם כתובות אחרות, כולל דומיין של העסק ושרת SMTP חיצוני, ומי שכבר הגדיר זאת לא צריך לעשות כלום. Gmailify ומשיכת מייל מחשבונות אחרים ב־POP ב־Gmail לדפדפן ייסגרו בינואר 2027, בלי תאריך מדויק.",
+      "forBusiness": "אם Gmail בדפדפן מושך אצלכם מייל מתיבה של ספק אחר דרך POP, בדקו עכשיו את החלופה, למשל העברה אוטומטית מהתיבה הישנה. שליחה בשם הכתובת של העסק תמשיך לעבוד כמו היום.",
+      "source": {
+        "name": "Google",
+        "url": "https://support.google.com/mail/answer/17101213"
+      }
+    },
+    {
+      "id": "play-store-offer-ribbons",
+      "topic": "mobile",
+      "headline": "Google Play מציגה סימון של מבצע מנוי פעיל בדף האפליקציה, גם למי שעוד לא התקין",
+      "summary": "בגרסה 54.7 של חנות Google Play, מ־28 בדצמבר, דפי האפליקציות מציגים סרט של מבצע פעיל על מנוי, כדי שמשתמשים יראו אותו לפני שהם מתקינים. באותו עדכון אפשר גם לשדרג אחסון ב־Google One דרך החיוב של Google Play, ישר מההתראה על אחסון.",
+      "forBusiness": "אם יש לכם אפליקציה עם מנוי ב־Android, מבצע שתגדירו יכול להופיע כבר בדף בחנות ולמשוך משתמשים חדשים. Google מציינת שתכונות ברשימה הזו לא תמיד זמינות מיד לכולם.",
+      "source": {
+        "name": "9to5Google",
+        "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/"
+      },
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "טלפון שמציג את דף Google Play services בחנות Google Play."
+      }
+    },
+    {
+      "id": "claude-desktop-device-test",
+      "topic": "ai",
+      "headline": "Anthropic אישרה שאפליקציית Claude למחשב אספה פרטי מכשיר בניסוי, ואומרת שהפסיקה אותו",
+      "summary": "לפי פוסט ב־X מ־26 בדצמבר, מודול באפליקציית Claude ל־Windows הריץ 153 שאילתות על המחשב ויצר דוח של 136 שדות, ובהם מזהי מכשיר, הגדרות רשת ואבטחה ונתוני פעילות של מקלדת ועכבר, ומאוחר יותר נמצא דבר דומה גם ב־Mac. עובד של Anthropic כתב שזה היה ניסוי בחלק מהחשבונות לזיהוי חוות חשבונות ומכירה חוזרת של גישה, שהוא לא קרא שיחות ושהניסוי הופסק.",
+      "forBusiness": "אם העובדים שלכם מתקינים אפליקציות AI על מחשבי העבודה, כדאי לדעת מה הן אוספות מהמכשיר ולא רק מהשיחות. Anthropic עוד לא פרסמה פירוט טכני, ולכן אין כרגע צעד מסוים לעשות מעבר לעדכון האפליקציה ולמעקב.",
+      "source": {
+        "name": "Search Engine Journal",
+        "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/"
+      },
+      "image": {
+        "url": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/anthropic-surveillance-502.jpg",
+        "alt": "מחשב נייד שמסכו מציג את דף הבית של Claude, בגוונים ירוקים."
+      }
+    },
+    {
+      "id": "ai-junior-programmers-hiring",
+      "topic": "research",
+      "headline": "מחקר של MIT ו־Microsoft: חברות טכנולוגיה שמשתמשות ב־AI גייסו הרבה פחות מתכנתים מתחילים",
+      "summary": "לפי מחקר של MIT ו־Microsoft שמובא ב־TechCrunch, חברות טכנולוגיה שמשתמשות בכלי AI גייסו הרבה פחות מתכנתים בתחילת דרכם, בזמן שגיוס של בכירים נשמר, ובתפקידים עם פחות קוד, כמו תחזוקת שרתים ורשתות, הגיוס לא נפגע. באותה כתבה: מאגר הפרצות הלאומי בארה\"ב פרסם מינואר עד נובמבר יותר מ־107,000 רשומות על פרצות תוכנה, יותר מכפול מכל 2025.",
+      "forBusiness": "עסק שמגייס מפתחים צפוי למצוא יותר מתחילים פנויים, אבל כדאי לבדוק איך הם עובדים עם כלי AI. ובגלל קצב הפרצות, עדכוני אבטחה לתוכנות שאתם מריצים צריכים להיות שגרה ולא משימה לפעם בכמה חודשים.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "citrix-cem-breach",
+      "topic": "security",
+      "text": "Citrix: תוקף העתיק נתוני לקוחות מ־Citrix Endpoint Management בענן. החברה מבקשת מכל לקוחות השירות להחליף סיסמאות, מפתחות API ותעודות שהוגדרו בו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+        "alt": "הלוגו של Citrix לצד דף אדום עם פרטי אירוע אבטחה מושחרים."
+      }
+    },
+    {
+      "id": "mailcow-sogo-flaw",
+      "topic": "security",
+      "text": "פרצה ב־SOGo, שפועל כברירת מחדל ב־mailcow, מנוצלת בתקיפות ויכולה לחשוף כל תיבה בשרת. התיקון רק בגרסה 2026-12b, גם למי שכבר עדכן החודש.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+        "alt": "הלוגו של mailcow ליד תיבת דואר עם סימן אזהרה."
+      }
+    },
+    {
+      "id": "halopsa-hosted-offline",
+      "topic": "security",
+      "text": "Halo הורידה מהאוויר את כל שרתי HaloPSA המתארחים אחרי פרסום קוד שמריץ פקודות בלי התחברות. ללקוחות עם שרת משלהם עוד אין תיקון; ההמלצה היא לחסום בחומת האש.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+        "alt": "דף הסטטוס של Halo עם הודעה על פרצת יום אפס."
+      }
+    },
+    {
+      "id": "mistral-vibe-sandboxes",
+      "topic": "security",
+      "text": "Mistral AI: פורץ נכנס לחלק מסביבות העבודה של Vibe שנוצרו ב־3 וב־4 בנובמבר, ואולי ראה קוד וקבצים של לקוחות. החברה ממליצה להחליף סודות ששמרו בהן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+        "alt": "הלוגו של Mistral AI ליד הכיתוב על גישה לא מורשית ל־Vibe."
+      }
+    },
+    {
+      "id": "google-search-on-a-budget",
+      "topic": "ai",
+      "text": "Google: חיפושים של \"on a budget\" הגיעו לשיא של כל הזמנים ב־2026. בארה\"ב אפשר לחבר את Google Wallet ל־AI Mode בחיפוש כדי לתכנן הוצאות.",
+      "source": {
+        "name": "Google",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.width-1300.png",
+        "alt": "קופת חיסכון עם מטבעות ושורת חיפוש של AI Mode בין הספרות של 2027."
+      }
+    },
+    {
+      "id": "merchant-center-ai-insights",
+      "topic": "ai",
+      "text": "Google Research: התכונה AI insights ב־Google Merchant Center מקבצת מיליוני חיפושי קניות לנושאים בעזרת מודלי שפה, עם הגנת פרטיות, במאות קטגוריות של קמעונאות.",
+      "source": {
+        "name": "Google Research",
+        "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "attrikit",
+      "name": "AttriKit",
+      "text": "מראה אילו קמפיינים ב־Meta וב־TikTok מביאים הכנסות ממנויים באפליקציות iOS ו־Android. 2,000 התקנות בחודש בחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/attrikit"
+      },
+      "icon": "https://resize.imagekit.co/N0yIXXQPTIQWuDrEDFGio6faucMxfRF4uYVgDxu7jcM/s:48:48/dpr:2/plain/s3://betalist-production/g18vphe72ha7ma5rp8x54rr0b8g2"
+    },
+    {
+      "id": "holdsync",
+      "name": "HoldSync",
+      "text": "חוסם זמן תפוס בין יומן העבודה, היומן האישי ויומן המשפחה בלי לחשוף כותרות ומיקומים, ומוצא זמן פנוי בכולם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/holdsync"
+      },
+      "icon": "https://resize.imagekit.co/7Zcm22kWYMyWSipBsenUVQmY46OWbd61Yeh-zQrVMgY/s:44:44/dpr:2/plain/s3://betalist-production/561qzkhxf971895e9o3j6p1phryo"
+    },
+    {
+      "id": "cleverpage",
+      "name": "Cleverpage",
+      "text": "מערכת ניהול אתרים למעצבים ולסוכנויות: AI בונה את אתר הלקוח מתיאור בצ'אט, והלקוח מקבל כניסה לעריכת טקסטים ותמונות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/cleverpage"
+      },
+      "icon": "https://resize.imagekit.co/aztSCpo813WfbPi9nEWLSca45d9mOMUtvOhbjxofoWM/s:48:48/dpr:2/plain/s3://betalist-production/o7inukicrm773y29x7siaijb6ijk"
+    },
+    {
+      "id": "karie-ai",
+      "name": "Karie AI",
+      "text": "סוכן AI לשירות לקוחות שעונה במייל, בצ'אט באתר וברשתות, ומחובר ל־Stripe כדי לטפל בבקשות החזר וביטולים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/karie-ai"
+      },
+      "icon": "https://resize.imagekit.co/uXpipOicqX2Cfn8PPjwakjTpO3kgjUMrCiCdySIp7Mg/s:48:48/dpr:2/plain/s3://betalist-production/ljudej814gnzgcz7a5vcdybdmfuh"
+    },
+    {
+      "id": "anyrival",
+      "name": "AnyRival",
+      "text": "דוח על מקורות התנועה של אתר מתחרה: מילות מפתח, דפים מובילים ומחירים, בתשלום לפי שימוש ובלי מנוי חודשי.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/anyrival"
+      },
+      "icon": "https://resize.imagekit.co/-PIrx-VQD7KrnlstX_gCfMnov6DpD9vPwQtKCj7dKjQ/s:48:48/dpr:2/plain/s3://betalist-production/q81blihkksfippoa17g5cgon3s3w"
+    },
+    {
+      "id": "latent",
+      "name": "Latent",
+      "text": "חיפוש בספריית התמונות ב־Mac לפי תיאור במילים, עם AI שרץ על המחשב ועובד בלי אינטרנט אחרי הורדת המודל.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/latent"
+      },
+      "icon": "https://resize.imagekit.co/iwIivRwW5CfMINP8xnt1VhHhxieS6Y9uW-TSicrJHv8/s:48:48/dpr:2/plain/s3://betalist-production/ziv0j0qva1j3tgxrroa988qwnnkv"
+    },
+    {
+      "id": "nextaction",
+      "name": "NextAction",
+      "text": "אפליקציית רשת לניהול משימות בשיטת GTD: תיבת איסוף, מיון לרשימות, סינון לפי הקשר וסקירה שבועית מודרכת.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/nextaction"
+      },
+      "icon": "https://resize.imagekit.co/GfY3IMV-5sinfIxeG9l3wx2xWv68mxE-yLK9zcgsZOA/s:48:48/dpr:2/plain/s3://betalist-production/64dydhsyb4iemqcietygozxidpbd"
+    }
+  ]
+}
