@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-30",
+  "stories": [
+    {
+      "id": "android-post-quantum-tls",
+      "topic": "mobile",
+      "headline": "Android עוברת להצפנה עמידה למחשבים קוונטיים, ושרתים של אפליקציות צריכים להתכונן",
+      "summary": "Google מפעילה במכשירי Android 12 ומעלה, עד ינואר 2027, החלפת מפתחות היברידית (X25519MLKEM768) כברירת המחדל בחיבורי TLS 1.3, ובינואר השינוי יגיע גם ל־HttpsURLConnection ול־OkHttp דרך עדכוני המערכת של Google Play. זמן קצר אחרי Chrome, שמתוכנן למרץ 2027, Android תפסיק לסמוך על תעודות שורש וביניים ציבוריות מסוג ECDSA P-256.",
+      "forBusiness": "אם יש לכם אפליקציית Android, בקשו מהמפתח או מספק השרת לבדוק שהשרתים, ה־CDN וחומות האש תומכים ב־TLS 1.3 כמו שצריך ושהתעודה לא נשענת על שרשרת P-256 ציבורית. המשתמשים עצמם לא צריכים לעשות כלום.",
+      "source": {
+        "name": "Android Developers",
+        "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+      },
+      "image": {
+        "url": "https://developer.android.com/static/blog/assets/Strapi_12_28_26_1_c4a6059682_GxRNt.webp",
+        "alt": "איור של מגן ירוק עם סימן וי ומנעול כחול על רקע של רכיבים אלקטרוניים."
+      }
+    },
+    {
+      "id": "apple-account-age-california-live",
+      "topic": "mobile",
+      "headline": "Apple מתחילה לבקש אישור גיל בחשבונות חדשים בקליפורניה, כבר מ־29 בדצמבר",
+      "summary": "לפי עמוד תמיכה חדש של Apple, בחשבונות Apple שנפתחים בקליפורניה מ־29 בדצמבר 2026, מבוגרים צריכים לאשר שהם בני 18 ומעלה כדי להוריד או לקנות אפליקציות בדירוג 18+, ומי שמתחת ל־18 צריך אישור של מבוגר וחברות בקבוצת Family Sharing. קבוצת הגיל של המשתמש נמסרת למפתחים שמבקשים אותה כדי לעמוד בחוק המקומי, ואי אפשר לכבות זאת.",
+      "forBusiness": "אם יש לכם אפליקציה בדירוג 18+ או קהל בארה\"ב, צפו שמשתמשים חדשים בקליפורניה יעברו שלב אישור לפני ההורדה. כדאי לוודא שהאפליקציה יודעת לקבל את קבוצת הגיל מ־Apple, אם החוק חל עליכם.",
+      "source": {
+        "name": "Apple",
+        "url": "https://support.apple.com/en-us/149442"
+      },
+      "continues": {
+        "date": "2026-12-24",
+        "id": "apple-age-assurance-california",
+        "headline": "Apple: מ־1 בינואר אפליקציות יקבלו אוטומטית את קבוצת הגיל של משתמשים חדשים בקליפורניה"
+      }
+    },
+    {
+      "id": "claude-fraud-test-removed",
+      "topic": "ai",
+      "headline": "Anthropic הסירה מ־Claude את ניסוי איסוף פרטי המכשיר, שלא רץ בחשבונות Team ו־Enterprise",
+      "summary": "לפי Anthropic, הניסוי רץ ב־Claude Desktop בין 15 ל־27 בדצמבר בפחות מ־10% מחשבונות Free, Pro, Max ו־Ultra, ואסף בין השאר מזהי מכשיר, פרטי חומרה, מצב הצפנת הדיסק והאנטי־וירוס, שימוש ב־VPN והאם המחשב מנוהל בידי מעסיק. החברה אומרת שלא נקראו שיחות או מסמכים ושהנתונים נמחקים, ושגם באפליקציות ל־iOS ול־Android ניסוי דומה כובה והקוד יוסר בעדכון הבא.",
+      "forBusiness": "אם עובדים משתמשים ב־Claude בחשבון אישי על מחשב העבודה, ודאו שהאפליקציה מעודכנת (בערוץ הרגיל: גרסה 20.3155.2 ומעלה). בחשבונות Team ו־Enterprise ובחשבונות API הניסוי לא רץ, כך שאין צעד נוסף.",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      "continues": {
+        "date": "2026-12-29",
+        "id": "claude-desktop-device-test",
+        "headline": "Anthropic אישרה שאפליקציית Claude למחשב אספה פרטי מכשיר בניסוי, ואומרת שהפסיקה אותו"
+      }
+    },
+    {
+      "id": "hermes-mobile-app",
+      "topic": "ai",
+      "headline": "Nous Research השיקה אפליקציה ל־iPhone לניהול סוכן ה־AI Hermes שרץ על השרת שלכם",
+      "summary": "אחרי בטא ב־TestFlight מסוף אוקטובר, אפליקציית Hermes Mobile זמינה עכשיו בחינם ב־App Store, ומאפשרת לשלוח משימות לסוכן Hermes Agent, לעקוב אחריהן, לאשר שימוש בכלים ולהמשיך מהטלפון שיחות שהתחילו במחשב. Hermes Agent הוא סוכן בקוד פתוח שאפשר להריץ על מחשב או שרת משלכם, והאפליקציה דורשת iOS 26 או iPadOS 26.",
+      "forBusiness": "למי שמריץ סוכן AI על שרת של העסק, זו דרך לאשר פעולות ולקבל התראות בלי לשבת מול המחשב. לפי 9to5Mac, בארה\"ב מנויי Hermes Cloud וקרדיטים שנקנים בתוך האפליקציה עולים עד 60% יותר מאשר ישירות אצל Nous Research.",
+      "source": {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/"
+      },
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "צילום מסך של אפליקציית Hermes באייפון, עם רשימת מחשבים מחוברים וסוכן בענן."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "n8n-2-50-21",
+      "topic": "automation",
+      "text": "n8n 2.50.21: ניקוי גרסאות ישנות של תהליכי עבודה (pruning) מוחק עכשיו גם גרסאות שנשמרו דרך MCP.",
+      "source": {
+        "name": "n8n releases",
+        "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21"
+      }
+    },
+    {
+      "id": "papercut-patches-released",
+      "topic": "security",
+      "text": "PaperCut שחררה את גרסאות 26.0.8 ו־25.0.15 ל־NG ו־MF, שסוגרות שבע פרצות; החברה ממליצה לעדכן ולבדוק כל שרת לסימני חדירה, גם שרתים שכבר עודכנו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+        "alt": "דף מודפס ירוק עם הלוגו של PaperCut ומספרי הגרסאות המתוקנות."
+      }
+    },
+    {
+      "id": "sonicwall-sma1000-exploited",
+      "topic": "security",
+      "text": "CISA: פרצת עקיפת הזדהות (9.8) במכשירי SonicWall SMA 1000 מנוצלת בתקיפות ומאפשרת למי שמגיע לממשק הניהול לשנות הגדרות אבטחה.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
+        "alt": "איור של מכשירי רשת עם הלוגו של SonicWall."
+      }
+    },
+    {
+      "id": "laravel-livewire-rce",
+      "topic": "security",
+      "text": "Livewire 4.4.14 ל־Laravel סוגרת פרצה קריטית בגרסאות 4.3.2 עד 4.4.13, שמאפשרת להריץ קוד PHP בשרת בלי התחברות דרך רכיב עם WithPagination.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "superfunnel",
+      "name": "SuperFunnel",
+      "text": "סוכן AI שבונה דפי נחיתה, שאלונים וטפסים למודעות, מסמן בעיות שפוגעות בהמרות ומריץ בדיקות A/B, באישור שלכם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/superfunnel"
+      },
+      "icon": "https://resize.imagekit.co/-OfDLG3CdxZz3TpYSbRzPrMhB-jMlAbBeiQq-iu6o5Q/s:48:48/dpr:2/plain/s3://betalist-production/o4u74sntbw7v98erio83tr50c350"
+    },
+    {
+      "id": "briefcase",
+      "name": "Briefcase",
+      "text": "כלי חינמי לקבלנים ולנותני שירותי בית: שולחים ללקוח קישור להצעת מחיר, והוא מאשר את העבודה ומשלם באותו דף.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/briefcase"
+      },
+      "icon": "https://resize.imagekit.co/vfSeOlQVt1NG_Jh49CLyhbgToH3pOgIdksePIDcB3MU/s:48:48/dpr:2/plain/s3://betalist-production/yrbi3gy1fkbg1r3y6pfhusfcybko"
+    },
+    {
+      "id": "handshakr",
+      "name": "Handshakr",
+      "text": "דרכון עסקי לסוכני AI: מה העסק מוכר כעובדות מובנות, עם הוכחה ותאריך תפוגה לכל טענה, דרך API ושרת MCP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/handshakr"
+      },
+      "icon": "https://resize.imagekit.co/jM2eDySzrFa02uiFxGk9dYpt3fhdUOpBraGjnHbJfeE/s:48:48/dpr:2/plain/s3://betalist-production/d4suns1lm2b4beniti4ka3sn6ioh"
+    },
+    {
+      "id": "filesokay",
+      "name": "FilesOkay",
+      "text": "כלים מקוונים לעבודה עם קבצים וסביבת ענן מוצפנת לקבצים גדולים של הצוות, עם REST API ושרת MCP, ב־39 שפות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/filesokay"
+      },
+      "icon": "https://resize.imagekit.co/4Hn7CVOKMGgqtvAGOw37R1DatQ4Xw-WaNaaHNygcmos/s:48:48/dpr:2/plain/s3://betalist-production/4bvbqw4wnkuz7ujtjv6ppmdlmxu3"
+    },
+    {
+      "id": "yum",
+      "name": "yum",
+      "text": "מנוע חיפוש להשראת עיצוב: מתארים מה מחפשים ומקבלים מסכים מאתרים ואפליקציות אמיתיים, עם צבעים, גופנים ושרת MCP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/yum-2"
+      },
+      "icon": "https://resize.imagekit.co/kaz3YaWQt_8MD109glKbz2CIfuHZqhLEHkWDSVUBF3M/s:48:48/dpr:2/plain/s3://betalist-production/xbpebfj4iufsln8dwthuq5fs1u1g"
+    },
+    {
+      "id": "fostera",
+      "name": "Fostera",
+      "text": "עוזר AI עם זיכרון שאפשר לקרוא, לתקן ולמחוק, שעובד עם Gmail, Calendar ו־Drive ולא שולח או משנה דבר בלי אישור.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/fostera"
+      },
+      "icon": "https://resize.imagekit.co/g4dlTQM0rCW5G76obV1cEEn8268BSLnVvFfdVBCrVRU/s:48:48/dpr:2/plain/s3://betalist-production/t9kpuclexpufnhbxbjliswdwkrqg"
+    },
+    {
+      "id": "kanti-tts",
+      "name": "Kanti TTS",
+      "text": "מודל קוד פתוח להמרת טקסט לדיבור באנגלית, ששוקל 254KB כולל המנוע ורץ על מעבד בלבד, גם על בקר זעיר כמו ESP32.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104266"
+      },
+      "icon": "https://kantiai.com/apple-touch-icon.png"
+    }
+  ]
+}
