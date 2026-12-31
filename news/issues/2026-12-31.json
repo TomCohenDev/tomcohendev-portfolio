@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-31",
+  "stories": [
+    {
+      "id": "google-ads-certification-pause",
+      "topic": "business",
+      "headline": "Google Ads תשהה מינואר חשבונות שמפרסמים בתחום מוגבל בלי האישור הנדרש",
+      "summary": "Google מרחיבה את מדיניות השהיית החשבונות: חשבון שמריץ מודעות בתחום שדורש אישור או אימות, בלי שקיבל אותו, יושהה, ולא רק בתחום ההימורים כמו עד היום. האכיפה מתחילה בינואר 2027 ותתפרס בהדרגה בשבועות שאחריו, ומחיקה או עריכה של המודעות לא תחזיר חשבון מושהה לפעולה.",
+      "forBusiness": "אם אתם מפרסמים מוצר או שירות שבו Google דורשת אישור מראש (certification), בדקו את המודעות עכשיו. עד 30 בינואר 2027 צריך להסיר אותן או להגיש בקשה לאישור, כי אחרי השהיה החשבון חוזר לפעול רק כשהאישור מתקבל.",
+      "source": {
+        "name": "Google Ads",
+        "url": "https://support.google.com/adspolicy/answer/19018884?hl=en"
+      }
+    },
+    {
+      "id": "gemini-docs-popups-off",
+      "topic": "ai",
+      "headline": "כך מכבים את חלונית ה־Gemini שקופצת ב־Google Docs, ואת שאר הכלים החכמים",
+      "summary": "ב־TechCrunch מסבירים איך מסתירים את התיבה \"write with Gemini\" שמופיעה בתחתית מסמכים ב־Google Docs: בתפריט Gemini בוחרים \"bottom bar preferences\" ומכבים את הסרגל. כדי לכבות את הכלים החכמים בכל Google Workspace בבת אחת, נכנסים בהגדרות Gmail ל־\"See all settings\" ומשם ל־\"Google Workspace smart features\".",
+      "forBusiness": "אם החלונית מפריעה לעובדים לכתוב, זה תיקון של דקה. שימו לב שכיבוי כל הכלים החכמים מבטל גם דברים שימושיים, למשל אירועים ביומן ש־Gmail יוצר לבד ממיילים של אישורי טיסה.",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      }
+    },
+    {
+      "id": "antigravity-app-million-downloads",
+      "topic": "ai",
+      "headline": "אפליקציית Google Antigravity עברה מיליון הורדות ב־Google Play, פחות משבועיים אחרי ההשקה",
+      "summary": "האפליקציה של Google לעבודה עם סוכני ה־AI של Antigravity מהטלפון הוצגה ב־21 בדצמבר, ולפי Google Play יש לה כבר יותר ממיליון הורדות, דירוג 4.3 והמקום השישי בטבלת אפליקציות הפרודוקטיביות החינמיות. במקביל Google הוסיפה לסוכנים המרוחקים בדפדפן אפליקציות MCP אינטראקטיביות, כמו לוחות נתונים ותצוגות מקדימות, במקום תשובות של טקסט גולמי.",
+      "forBusiness": "אם מפתח בונה בשבילכם תוכנה עם Antigravity, הוא יכול לעבוד מול הסוכנים גם מהטלפון. לעסק שלא בונה תוכנה אין כאן מה לעשות כרגע.",
+      "source": {
+        "name": "9to5Google",
+        "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/"
+      },
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-million.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "דף האפליקציה Google Antigravity ב־Google Play, עם יותר ממיליון הורדות ודירוג 4.3."
+      }
+    },
+    {
+      "id": "gmail-android-settings-redesign",
+      "topic": "mobile",
+      "headline": "Gmail ל־Android מקבלת מסך הגדרות חדש, מחולק לשש קבוצות",
+      "summary": "Google עיצבה מחדש את מסך ההגדרות של Gmail ל־Android בסגנון Material 3 Expressive, וכל ההגדרות מסודרות עכשיו בשש קטגוריות עם אייקון לכל פריט, למשל \"Compose and reply\" עם המענה האוטומטי לחופשה והחתימה בנייד. לפי 9to5Google העיצוב זמין במלואו מגרסה 2026.12.07, מגיע גם ל־iOS ולא מוריד אף אפשרות.",
+      "forBusiness": "אין מה לעשות. אם עובדים שואלים איפה המענה האוטומטי או החתימה באפליקציה, הם נמצאים עכשיו תחת \"Compose and reply\".",
+      "source": {
+        "name": "9to5Google",
+        "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/"
+      },
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gmail-1.jpg?quality=82&strip=all&resize=1200,628",
+        "alt": "יד מחזיקה טלפון שעל המסך שלו הלוגו של Gmail."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "zoho-customer-data-breach",
+      "topic": "security",
+      "text": "Zoho: תוקפים השתלטו על חשבונות של שני עובדים והעתיקו פרטי לקוחות, חשבוניות וחוזים. החברה מבקשת לאמת כל בקשה לשלם לחשבון בנק אחר.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+        "alt": "הלוגו של Zoho ליד רשימת רשומות לקוחות וסימן אזהרה."
+      }
+    },
+    {
+      "id": "37signals-basecamp-key-leak",
+      "topic": "security",
+      "text": "37signals: מפתח פנימי שפורסם בטעות בקוד ציבורי חשף פרטים מכ־76,000 חשבונות Basecamp ו־HEY, כולל 4 ספרות אחרונות של כרטיס. סיסמאות לא נחשפו.",
+      "source": {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      }
+    },
+    {
+      "id": "unifi-os-critical-patches",
+      "topic": "security",
+      "text": "Ubiquiti שחררה עדכונים ל־UniFi OS שסוגרים 10 פרצות, בהן פרצות קריטיות בדירוג עד 9.6 ועקיפת הזדהות בנתבים ובחומות אש. אין עדיין עדות לניצול.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+        "alt": "נתב רשת עם כבלים מחוברים והלוגו של UniFi."
+      }
+    },
+    {
+      "id": "fake-it-support-synkloader",
+      "topic": "security",
+      "text": "Unit 42: תוקפים שמתחזים לתמיכה טכנית בצ'אט ובשיחות שכנעו עובדים להריץ כלי שליטה מרחוק, והוציאו יותר מ־43GB מארגון אחד בכ־80 דקות.",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      },
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg",
+        "alt": "מחשב בשיחת וידאו, וקבצים שזורמים ממנו לשרת בענן."
+      }
+    },
+    {
+      "id": "n8n-3-8-4",
+      "topic": "automation",
+      "text": "n8n 3.8.4 (בטא): ה־Assistant שבונה תהליכי עבודה יכול עכשיו לבטל בעצמו משימות שהוא מריץ ברקע.",
+      "source": {
+        "name": "n8n releases",
+        "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "hawkeye",
+      "name": "HawkEye",
+      "text": "ניטור לאתרים, API, משימות cron ו־DNS: בודק שוב לפני התראה, מזהיר לפני שתעודת SSL או דומיין פגים, ומתחבר ל־Slack ול־Teams.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/hawkeye"
+      },
+      "icon": "https://resize.imagekit.co/EoecWx5bCturNijZsRleUyMGLrNSHpTCn6zXI7F59Bg/s:44:44/dpr:2/plain/s3://betalist-production/8fi6z6rvzz63wjg1pbkjyb04iehd"
+    },
+    {
+      "id": "trita",
+      "name": "Trita",
+      "text": "מרכז במקום אחד נתוני מכירות, מלאי, ספקים ותפעול, ומאפשר לשאול שאלות ולקבל המלצות מסוכני AI על מלאי ומוצרים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/trita"
+      },
+      "icon": "https://resize.imagekit.co/yD2PtLbGNXsp1xrGjUpD7LIo37C5SnTgPD2bJ3vSB8I/s:48:48/dpr:2/plain/s3://betalist-production/abo3pqz58gt4mt5lhsgntqt7u2ba"
+    },
+    {
+      "id": "suggestapi",
+      "name": "SuggestAPI",
+      "text": "שכבה לפני מנוע החיפוש הקיים, כמו Algolia או Shopify, שהופכת בקשה בשפה חופשית לסינונים מובנים, בלי להחליף את האינדקס.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/suggestapi"
+      },
+      "icon": "https://resize.imagekit.co/MoKqtAPzIrWOA9ayBo4DGD1QxpuBxiJT91J8KT18tOg/s:48:48/dpr:2/plain/s3://betalist-production/w94j0avhuwfieuycrhtp1c2qybjj"
+    },
+    {
+      "id": "getsolved",
+      "name": "Getsolved",
+      "text": "ערכת כלים לכתיבה: בדיקת עובדות, בדיקת מקורות וגלאי טקסט של AI שמסמן משפטים חשודים ומסביר למה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/getsolved"
+      },
+      "icon": "https://resize.imagekit.co/Ay5JoiBFLuqNbMXio3mbMwE3nco_Pzz-fTMebIz6OrE/s:48:48/dpr:2/plain/s3://betalist-production/cuvyibt70t3ubedyf9lv8e4rg1qj"
+    },
+    {
+      "id": "lava",
+      "name": "Lava",
+      "text": "אפליקציית כתיבה שקטה ל־Mac ול־Windows שנפתחת משורת התפריטים, שומרת קובצי Markdown ולא דורשת חשבון.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/diamondoctopus"
+      },
+      "icon": "https://resize.imagekit.co/9yK5vUiuVYK0YHZ1ewU5g9LD-pCh7zQhoP96Zzc47tU/s:48:48/dpr:2/plain/s3://betalist-production/bmnrrbjp2k2gwj9827rd499fb7kg"
+    }
+  ]
+}
