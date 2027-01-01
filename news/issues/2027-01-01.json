@@ -1,0 +1,199 @@
+{
+  "date": "2027-01-01",
+  "stories": [
+    {
+      "id": "grok-5-beta",
+      "topic": "ai",
+      "headline": "SpaceX משיקה את Grok 5 בבטא, עם מחירי API מוזלים ב־50% בזמן הבטא",
+      "summary": "SpaceX Super Intelligence השיקה ב־31 בדצמבר את Grok 5 בגרסת בטא, מודל לתכנות, הנדסה ועבודה משרדית, ומי שרוצה לנסות מגיש בקשה להצטרף. לפי החברה הוא קיבל 60 במדד של Artificial Analysis, לעומת 34 ל־Grok 4.7, עדיין מתחת ל־Claude Opus 5.6 (65) ול־GPT-6.3 Astra (61).",
+      "forBusiness": "לפי SpaceX, במבחן של שאלות על מסמכים ארגוניים משימה ב־Grok 5 עולה כ־40% פחות מאשר ב־Gemini 4 Neon, כך שמי שמריץ אוטומציות על מסמכים דרך API יכול לבדוק אותו. זו גרסת בטא, אז כדאי לנסות קודם על הנתונים שלכם ולא להעביר אליו תהליכים חשובים.",
+      "source": {
+        "name": "SpaceX Super Intelligence",
+        "url": "https://spacexsi.com/news/grok-5"
+      },
+      "image": {
+        "url": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+        "alt": "הכיתוב GROK 5 על רקע שחור עם קו עולה בכחול ובאדום."
+      }
+    },
+    {
+      "id": "california-browser-opt-out",
+      "topic": "business",
+      "headline": "חוק בקליפורניה: כל דפדפן צריך לאפשר לבקש מאתרים לא למכור את המידע של הגולש",
+      "summary": "חוק SB 566 בקליפורניה, שנכנס לתוקף עם תחילת 2027, מחייב חברות שמפתחות דפדפן ועומדות בספים של חוק הפרטיות CCPA לכלול הגדרה ששולחת לאתרים אות אוטומטי נגד מכירה או שיתוף של מידע אישי. Chrome, Safari, Firefox ו־Edge כבר הוסיפו אותה כבויה, ו־Brave ו־DuckDuckGo מפעילים אותה מראש.",
+      "forBusiness": "אתר או חנות שמוכרים ללקוחות בקליפורניה ומשתמשים בפיקסלים של פרסום צריכים לבדוק עם מי שמנהל את האתר שהוא מזהה את האות (Global Privacy Control) ופועל לפיו. עסק שלא פונה ללקוחות שם לא צריך לעשות דבר כרגע.",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+      },
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
+        "alt": "אייקונים של דפדפנים על מסך טלפון, ביניהם Chrome, Firefox ו־DuckDuckGo."
+      }
+    },
+    {
+      "id": "river-1-base-open-weights",
+      "topic": "ai",
+      "headline": "River משחררת מודל AI פתוח ענק, ומציעה לחברות לאמן עליו מודל משלהן",
+      "summary": "River פרסמה ב־31 בדצמבר את River-1-Base, מודל בסיס עם משקלות פתוחים ב־Hugging Face, בגודל 2.66 טריליון פרמטרים ועם חלון הקשר של מיליון טוקנים. לפי החברה צוות של ארבעה אנשים בנה אותו בכ־60 יום, והיא מעריכה את עלות האימון בכ־7.5 מיליון דולר לפי מחיר שוק לדוגמה.",
+      "forBusiness": "זה מודל בסיס ולא צ'אטבוט מוכן, ולרוב העסקים הקטנים אין מה לעשות איתו עכשיו. River מציעה לאמן עליו מודל מותאם בענן שלה או בשרתים של הלקוח, עם אפשרות להוריד את המשקלות, וזה רלוונטי לחברות שרוצות מודל בבעלותן.",
+      "source": {
+        "name": "River",
+        "url": "https://river.ai/river-1-base"
+      },
+      "image": {
+        "url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+        "alt": "גרף של River שמשווה את River-1-Base למודלים פתוחים אחרים לפי כוח החישוב באימון."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "supabase-credential-attacks",
+      "topic": "security",
+      "text": "Supabase מדווחת על עלייה חדה בתקיפות אוטומטיות על מסכי התחברות באפליקציות שלה, וממליצה להפעיל MFA, Passkeys, CAPTCHA והגנה מסיסמאות שדלפו.",
+      "source": {
+        "name": "Supabase",
+        "url": "https://supabase.com/blog/five-minute-security-checks"
+      },
+      "image": {
+        "url": "https://supabase.com/images/blog/2027-01-01-five-minute-security-checks/og.png",
+        "alt": "הלוגו של Supabase מחובר בקו מקווקו לאייקון של מנעול."
+      }
+    },
+    {
+      "id": "zerotier-breach",
+      "topic": "security",
+      "text": "ZeroTier: פורצים נכנסו למערכות שלה בין 18 ל־22 בדצמבר. החברה ממליצה ללקוחות ליצור את הרשתות מחדש, להעביר אליהן את המכשירים ולהגדיר מחדש את ה־MFA.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg",
+        "alt": "הלוגו של ZeroTier ליד דמות בקפוצ'ון על רקע שחור."
+      }
+    },
+    {
+      "id": "apple-boringssl-https-tool",
+      "topic": "security",
+      "text": "פורסם כלי שמראה איך תוקף באותה רשת יכול לקרוא תעבורת HTTPS ממכשירי Apple שלא קיבלו את העדכונים של 21 בדצמבר. כדאי לוודא שכל המכשירים מעודכנים.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+      }
+    },
+    {
+      "id": "nist-p256-ed25519-deprecated",
+      "topic": "security",
+      "text": "NIST הוציאה משימוש את P-256 ו־Ed25519, ואחרי 31 בדצמבר 2027 הם לא יאושרו לחתימות חדשות ולהחלפת מפתחות. חתימות קיימות אפשר עדיין לאמת.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg",
+        "alt": "סמל ה־NSA בתוך מפתח שמתפרק לפיקסלים."
+      }
+    },
+    {
+      "id": "israel-utility-prices-2027",
+      "topic": "business",
+      "text": "מ־1 בינואר: החשמל מתייקר בכ־2.17% למשק בית ממוצע, המים ב־5.8% בממוצע והארנונה ב־3.05%, והבנזין עולה ל־7.77 שקל לליטר.",
+      "source": {
+        "name": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/wave-of-price-rises-and-tax-hikes-takes-effect-driving-costs-for-israelis-in-2027/"
+      }
+    },
+    {
+      "id": "wealth-declarations-online-only",
+      "topic": "business",
+      "text": "מ־1 בינואר 2027 מגישים הצהרות הון לרשות המסים רק באופן מקוון; הצהרה סרוקה או על נייר כבר לא מתקבלת.",
+      "source": {
+        "name": "Ynetnews",
+        "url": "https://www.ynetnews.com/article/y1uolq6q5"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "uptimewire",
+      "name": "UptimeWire",
+      "text": "ניטור לאתרים: זמינות, תעודות SSL, דומיינים, DNS והגדרות מייל, עם התראה רק אחרי שהתקלה אושרה. אתר אחד בחינם, גם ב־iOS וב־Android.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/uptimewire"
+      },
+      "icon": "https://resize.imagekit.co/NE_BuFnfdZpvm_MJcDdpifnvHPjkie8MKm91X0uNy5E/s:48:48/dpr:2/plain/s3://betalist-production/n41hdleozn00jngvf2oxlqykoioj"
+    },
+    {
+      "id": "billionsend",
+      "name": "BillionSend",
+      "text": "פלטפורמה לשליחת מיילים שיווקיים, אוטומציות ומיילים טרנזקציוניים מעל AWS SES, עם REST API, webhooks ו־SMTP.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/billionsend"
+      },
+      "icon": "https://resize.imagekit.co/pynXlWmzE7kZHlCXrHixMh8-gtGMFcq4iDXfJ5SBsvw/s:48:48/dpr:2/plain/s3://betalist-production/j8eyqcxqjjz04dfl9emlrt8ywj29"
+    },
+    {
+      "id": "nexus-knowledge-base",
+      "name": "Nexus",
+      "text": "אפליקציה למחשב שקוראת את Gmail, Outlook ו־Teams ובונה מאגר ידע של התחייבויות, פרויקטים ואנשים, עם סיכום יומי של מה הבטחתם ומה חייבים לכם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/decimaworks"
+      },
+      "icon": "https://resize.imagekit.co/yLIXxBpG_mftlPkwcICswvBDVKC4mLnZLHsHf0qPxu8/s:48:48/dpr:2/plain/s3://betalist-production/p9ukhgmwpc5rw2iqxj12sgot96kw"
+    },
+    {
+      "id": "navi-ly",
+      "name": "navi.ly",
+      "text": "קישורים מקוצרים, קודי QR שאפשר לשנות אחרי ההדפסה ודפי link-in-bio, עם נתוני הקלקות לפי מדינה, מכשיר ומקור.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/navi-ly"
+      },
+      "icon": "https://resize.imagekit.co/QRoo4imyHgRDCpiU3LinjnTeEUMoATBK0UpvLaY3Pkk/s:48:48/dpr:2/plain/s3://betalist-production/i7xesl9ih9fwbddufke9qp8c9w9w"
+    },
+    {
+      "id": "willflock",
+      "name": "willFlock",
+      "text": "מוצא זמן לפגישה לקבוצה באזורי זמן שונים דרך קישור אחד, גם עם לקוחות מחברות אחרות, בלי הרשמה ובחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/willflock"
+      },
+      "icon": "https://resize.imagekit.co/t4pj0w470MUoHJrFRArCILLSxDIbQ47wB0u29XlDqbQ/s:48:48/dpr:2/plain/s3://betalist-production/icbtfpzcfismwle0g6e0twq4gh2o"
+    },
+    {
+      "id": "remipop",
+      "name": "Remipop",
+      "text": "יוצר סרטונים קצרים ומודעות מתמונות מוצר ומתבניות בעזרת AI, לרשתות החברתיות, בלי עריכה מורכבת.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/remipop"
+      },
+      "icon": "https://resize.imagekit.co/cgrMvBp8u3eU7j2LAfLR9VVTUlCkF2DRd0OFM853BD0/s:48:48/dpr:2/plain/s3://betalist-production/iou0nnwfgzivzr3t0wqip0mrwm7v"
+    },
+    {
+      "id": "dm-samurai",
+      "name": "DM Samurai",
+      "text": "מערכת קוד פתוח לסוחרי רכב משומש ולמוסכים: מלאי, עסקאות, הלוואות, הזמנות תיקון וחשבוניות, על שרת משלכם עם Docker.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/dm-samurai"
+      },
+      "icon": "https://resize.imagekit.co/6jtFRdKUy8HfFiW43wVNnOaeq5U09eNpZCbtaC4BR3M/s:48:48/dpr:2/plain/s3://betalist-production/ci7145b4gdau5lrtl6ibgbzixhms"
+    },
+    {
+      "id": "picgrep",
+      "name": "picgrep",
+      "text": "כלי שורת פקודה שמחפש בתמונות מקומיות לפי אובייקטים, טקסט (OCR) ותיאור, למשל חשבוניות סרוקות עם מספר חשבונית, בלי אינטרנט.",
+      "source": {
+        "name": "Show HN",
+        "url": "https://news.ycombinator.com/item?id=51129845"
+      }
+    }
+  ]
+}
