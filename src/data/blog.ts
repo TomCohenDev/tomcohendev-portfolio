@@ -3,6 +3,28 @@ import type { Post } from "../components/content/mock";
 /** Published articles only. Mock posts remain on their existing noindex demo URLs. */
 export const publishedPosts: Post[] = [
   {
+    slug: "sidon",
+    title: "אל תקנו מיקרופון מקצועי: איך לנקות הקלטה מהטלפון עם Sidon, בחינם ועל המחשב שלכם",
+    description: "Sidon הוא מודל קוד פתוח שמשחזר דיבור מהקלטה רועשת או מהקלטת טלפון. מה הוא עושה, ברישיון של מי, איך מריצים אותו על כרטיס NVIDIA במחשב עם Windows, הסקריפט המלא, והמגבלות.",
+    date: "2027-01-01",
+    readMinutes: 4,
+    tags: ["AI", "וידאו", "מדריך"],
+    cover: "code",
+    image: "/blog/sidon-cover.webp",
+    body: [],
+  },
+  {
+    slug: "sidon-en",
+    title: "Don't Buy a Professional Microphone: Clean Up a Phone Recording with Sidon, Free and on Your Own PC",
+    description: "Sidon is an open-source model that restores speech from a noisy or phone recording. What it does, its licenses, how to run it on an NVIDIA GPU under Windows, the full script, and its limits.",
+    date: "2027-01-01",
+    readMinutes: 4,
+    tags: ["AI", "Video", "English"],
+    cover: "code",
+    image: "/blog/sidon-cover.webp",
+    body: [],
+  },
+  {
     slug: "voice-restoration",
     title: "שכחתי את המיקרופון: איך שחזרתי את הקול של פרסומת שצולמה באייפון",
     description: "הקלטה מאייפון, רחוק מהפה ובחדר עם אקו. איך שחזרתי את הקול עם Sidon, מודל קוד פתוח, איך בדקתי אילו מילים השתנו, והקוד שהרצתי.",
@@ -423,7 +445,7 @@ export const publishedPosts: Post[] = [
 ];
 
 /** English translations are reachable only from their Hebrew article, so they stay out of the index and RSS. */
-const translationSlugs = new Set(["voice-restoration-en", "superpowers-en", "bye-gym-apps-en", "chronos-3-en", "class-in-the-feed-en", "lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
+const translationSlugs = new Set(["sidon-en", "voice-restoration-en", "superpowers-en", "bye-gym-apps-en", "chronos-3-en", "class-in-the-feed-en", "lead-madbir-en", "nykma-start-en", "ai-security-en", "nykma-en", "black-october-en", "t3-kitshn-en", "lazarus-backdoor-en", "teach-site-en", "lead-machine-en", "interactive-slides-en", "agent-builder-shutdown-en", "own-base44-en", "nykma-guide-en", "interactive-slides-app-en"]);
 export const listedPosts = publishedPosts.filter((post) => !translationSlugs.has(post.slug));
 
 export const blogTags = [...new Set(listedPosts.flatMap((post) => post.tags))];
