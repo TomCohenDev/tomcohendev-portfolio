@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-02",
+  "stories": [
+    {
+      "id": "claude-sift-chat-titles",
+      "topic": "ai",
+      "headline": "Anthropic: כותרות של שיחות ב־Claude נשלחו בטעות לחברת Sift במשך יותר משנתיים",
+      "summary": "Anthropic גילתה שכותרות של שיחות, פרויקטים ו־artifacts ב־Claude באתר ובאפליקציה למחשב נשלחו מיוני 2024 עד דצמבר 2026 ל־Sift, ספק שהיא מעסיקה לזיהוי חשבונות מזויפים, ובמקרים מעטים נשלח גם מיקום מאפליקציית המובייל. לדבריה שיחות מלאות לא נשלחו, וגם לא כותרות מה־API או מ־Claude Code בטרמינל, ו־Sift מוחקת את המידע.",
+      "forBusiness": "כותרת של שיחה יכולה לצטט את הפרומפט מילה במילה, אז כדאי לבדוק אילו נושאים רגישים עלו בשיחות של העובדים עם Claude. באפליקציית המובייל צריך גרסה 1.260709 ומעלה, ובאתר ובאפליקציה למחשב לרענן לשוניות ולהפעיל את Claude מחדש.",
+      "source": {
+        "name": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+      },
+      "continues": {
+        "date": "2026-12-30",
+        "id": "claude-fraud-test-removed",
+        "headline": "Anthropic הסירה מ־Claude את ניסוי איסוף פרטי המכשיר, שלא רץ בחשבונות Team ו־Enterprise"
+      }
+    },
+    {
+      "id": "chatgpt-desktop-code-diffs",
+      "topic": "ai",
+      "headline": "אפליקציית ChatGPT למחשב שלחה ל־OpenAI שינויי קוד מקומיים, גם כשהאנליטיקה כובתה",
+      "summary": "חברת האבטחה Mooth מצאה שבשיחה בתוך תיקיית Git, האפליקציה שלחה עד 1MB של שינויים שלא נשמרו ב־commit וקבצים שלא במעקב, גם כשאימון המודל והאנליטיקה היו כבויים. OpenAI אמרה שמדובר בבאג מיוני 2026, שהתכונה הושבתה ושהמידע שהגיע לשרתים שלה נמחק.",
+      "forBusiness": "אם עובדים אצלכם על קוד עם אפליקציית ChatGPT למחשב בחשבון Free, Plus, Pro או Team, כדאי להחליף מפתחות וסיסמאות ששמורים בקבצים בתיקיות הפרויקט. ה־codex CLI הנפרד וחשבונות Enterprise עם Zero Data Retention לא הושפעו.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      }
+    },
+    {
+      "id": "us-state-ai-laws-2027",
+      "topic": "ai",
+      "headline": "חוקי AI חדשים בארה\"ב מ־1 בינואר: קולורדו מחייבת הסבר על החלטות אוטומטיות",
+      "summary": "בקולורדו, חברה שמשתמשת בטכנולוגיה אוטומטית שמשפיעה מהותית על החלטה, למשל בהלוואות, בביטוח או בהעסקה, צריכה לתת למי שנפגע הסבר בשפה פשוטה תוך 30 יום ולאפשר בדיקה מחדש על ידי אדם. בניו יורק, בקולורדו ובאורגון נכנסו לתוקף גם כללים לצ'אטבוטים מול קטינים, כמו הערכת גיל המשתמש והגבלות על צ'אטבוט שמציג את עצמו כאדם.",
+      "forBusiness": "עסק ישראלי שמפעיל צ'אטבוט או כלי AI שמחליט על לקוחות בארה\"ב צריך לבדוק אם החוקים האלה חלים עליו. לעסקים שעובדים רק בישראל אין מה לעשות כרגע.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "alt": "קולאז' של פסל הצדק עם הרבה ידיים."
+      }
+    }
+  ],
+  "flashes": [
+    {
+      "id": "zapier-looker-breach",
+      "topic": "security",
+      "text": "Zapier: תוקף שהשתמש בחשבון של עובד שלף נתוני לקוחות והגדרות Zaps בין מרץ ליולי 2026. מפתחות API שהוזנו ישירות בצעדי Zap נחשבים חשופים וצריך להחליף אותם.",
+      "source": {
+        "name": "Zapier",
+        "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+      }
+    },
+    {
+      "id": "ios-27-d0wnp0ur",
+      "topic": "security",
+      "text": "ערכת תקיפה חדשה מנצלת פרצה ב־Safari באייפונים עם iOS 27 עד 27.2.1 דרך אתרים פרוצים, בלי שהמשתמש לוחץ על כלום. התיקון ב־iOS 27.3, וכדאי לעדכן.",
+      "source": {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+      },
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+        "alt": "אייפון עם לוגו של Apple משובש, על רקע קוד בדפדפן."
+      }
+    },
+    {
+      "id": "plaud-recordings-breach",
+      "topic": "security",
+      "text": "Plaud, יצרנית מכשירי הקלטה עם AI, הודיעה שפורץ ניגש להקלטות, לתמלולים ולסיכומים של חלק מהלקוחות. החברה פונה ישירות למי שנפגע.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+        "alt": "מכשיר ההקלטה Plaud Note Pro."
+      }
+    },
+    {
+      "id": "foxit-admin-console-breach",
+      "topic": "security",
+      "text": "Foxit: תוקפים ניצלו פרצה ב־Foxit Admin Console והגיעו להגדרות חיבור וסודות של לקוחות. מי שמחבר אותו ל־Microsoft Entra צריך לבטל את ה־client secret של האפליקציה.",
+      "source": {
+        "name": "Foxit",
+        "url": "https://www.foxit.com/support/security-advisories/"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "beepo",
+      "name": "Beepo",
+      "text": "הופך אירועים מ־Stripe, Shopify ו־GitHub להתראות בטלפון, עם כפתורים להחזר תשלום או לאישור צעד של סוכן AI. 5,000 אירועים בחודש בחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/beepo"
+      },
+      "icon": "https://resize.imagekit.co/ZnGgc5mSgQx4ppnKOo5dwtdQbynPxCWeZrjhT9F_XeU/s:48:48/dpr:2/plain/s3://betalist-production/vh28lkajjn4r0m4nsg2i7499vwly"
+    },
+    {
+      "id": "zentor",
+      "name": "Zentor",
+      "text": "עוזר AI לעצמאים ולצוותים קטנים שעונה למיילים שגרתיים, קובע פגישות ורודף אחרי חשבוניות מ־Gmail או Outlook, ועוצר לשאול כשמשהו חורג מהכללים.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/zentor"
+      },
+      "icon": "https://resize.imagekit.co/UD6Z7plr5JVAAwZbgbvJF1vS3eS_YrVKo58GoltjdfU/s:48:48/dpr:2/plain/s3://betalist-production/fr44fu91jhpeimlj0dzx8upvndur"
+    },
+    {
+      "id": "upscrape",
+      "name": "Upscrape",
+      "text": "API ושרת MCP שמחזירים נתונים ציבוריים מיותר מ־80 פלטפורמות, כמו מחירים ב־Amazon ועסקים ב־Google Maps, בתשלום רק על קריאה שהצליחה.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/upscrape"
+      },
+      "icon": "https://resize.imagekit.co/toYbOkBAnp7kse8y320RpKzkT1Tb5ts0e32r8jR40_c/s:48:48/dpr:2/plain/s3://betalist-production/mpewj2aznvz97sswqmpdp5yvux6o"
+    },
+    {
+      "id": "orbitwrite",
+      "name": "Orbitwrite",
+      "text": "תכנון, תזמון ומדידה של פוסטים ב־X, LinkedIn, Instagram, Threads ו־YouTube, עם אישורים של הצוות ובדיקה מול הכללים של כל רשת.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/orbitwrite"
+      },
+      "icon": "https://resize.imagekit.co/67CowP3BWrZ6VNRB9v7hd1KeDGD2S3M7dW3IPiyPN1U/s:48:48/dpr:2/plain/s3://betalist-production/qq1g3n2i06mg76d6b2d2bx7b1abd"
+    },
+    {
+      "id": "vladz-ai",
+      "name": "VladZ.ai",
+      "text": "סורק אתר בכ־30 שניות בלי הרשמה, ומסמן מפתחות API חשופים, מעקב לפני הסכמה, קישורים שבורים וטעינה איטית במובייל.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/vladz-ai"
+      },
+      "icon": "https://resize.imagekit.co/mbh0WqHhi0LVjitINObFvMCmWAyvOXr4QSgUuuY0cUw/s:48:48/dpr:2/plain/s3://betalist-production/hgmo6wkwozdpbjv1akuif3tjtiy5"
+    },
+    {
+      "id": "kwizai",
+      "name": "KwizAI",
+      "text": "יוצר חידון חי מנושא, מ־PDF או מסרטון YouTube, והמשתתפים מצטרפים מהטלפון עם קוד או QR בלי אפליקציה. חינם, ב־10 שפות.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/kwizai"
+      },
+      "icon": "https://resize.imagekit.co/unfFx4tDqrQ7oXCy5vkg0AGj-qhwnrJ6KbGHiPrufqc/s:48:48/dpr:2/plain/s3://betalist-production/ijz8arv9h9fj4g9c98am3npvrxq3"
+    },
+    {
+      "id": "compsapi",
+      "name": "CompsAPI",
+      "text": "API שמחזיר במה נמכרו בפועל פריטים ב־eBay, Vinted, Mercari ועוד, עם היסטוריה של עד שלוש שנים. 100 בקשות בחודש בחינם.",
+      "source": {
+        "name": "BetaList",
+        "url": "https://betalist.com/startups/compsapi"
+      },
+      "icon": "https://resize.imagekit.co/W4hQxclfv338qFXKb0-hPJ21dDZaOgwdRuiExjA3TMQ/s:48:48/dpr:2/plain/s3://betalist-production/u4nvc1dzgrc11r2dx57oh8a5z8w9"
+    }
+  ]
+}
